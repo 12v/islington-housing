@@ -1,0 +1,318 @@
+{
+  "source": "rightmove",
+  "scraped_at": "2026-12-01T13:02:59.896791+00:00",
+  "postcode": "N7 8EF",
+  "id": 95989365,
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "numberOfImages": 14,
+  "numberOfFloorplans": 1,
+  "numberOfVirtualTours": 0,
+  "summary": "Two bedrooms. Two bathrooms. 24 hour concierge. Residents gym. 3rd floor with lift. Balcony. Communal gardens. Approx 770 sq ft",
+  "displayAddress": "Buckler Court, Eden Grove, London, N7, ",
+  "countryCode": "GB",
+  "ukCountry": "England",
+  "location": {
+    "latitude": 51.550962,
+    "longitude": -0.114865
+  },
+  "images": [
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/54857b1ea/95989365/54857b1ea5f672a95ec2db2ecb0dd08b_max_476x317.jpeg",
+      "url": "property-photo/54857b1ea/95989365/54857b1ea5f672a95ec2db2ecb0dd08b.jpeg",
+      "caption": "Reception Room"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/caedc5cc3/95989365/caedc5cc356939f1ee4b2c5e7cb4ab8a_max_476x317.jpeg",
+      "url": "property-photo/caedc5cc3/95989365/caedc5cc356939f1ee4b2c5e7cb4ab8a.jpeg",
+      "caption": "Balcony"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f53b67739/95989365/f53b67739868c68c52de96a4476a62ba_max_476x317.jpeg",
+      "url": "property-photo/f53b67739/95989365/f53b67739868c68c52de96a4476a62ba.jpeg",
+      "caption": "Kitchen"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c6086ae19/95989365/c6086ae194a81b7dc5d0c01c27487916_max_476x317.jpeg",
+      "url": "property-photo/c6086ae19/95989365/c6086ae194a81b7dc5d0c01c27487916.jpeg",
+      "caption": "Bedroom One"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7a1105560/95989365/7a1105560b1bfd54698eb36ba3e16303_max_476x317.jpeg",
+      "url": "property-photo/7a1105560/95989365/7a1105560b1bfd54698eb36ba3e16303.jpeg",
+      "caption": "Ensuite"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b14b55068/95989365/b14b55068f833bd36358cf8d71ef76c2_max_476x317.jpeg",
+      "url": "property-photo/b14b55068/95989365/b14b55068f833bd36358cf8d71ef76c2.jpeg",
+      "caption": "Bedroom Two"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/09b2df89c/95989365/09b2df89ce28efc90c471ef1a05bc09f_max_476x317.jpeg",
+      "url": "property-photo/09b2df89c/95989365/09b2df89ce28efc90c471ef1a05bc09f.jpeg",
+      "caption": "Bathroom"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7c1f3c712/95989365/7c1f3c7121451fe10c48cbaa7b4d26b2_max_476x317.jpeg",
+      "url": "property-photo/7c1f3c712/95989365/7c1f3c7121451fe10c48cbaa7b4d26b2.jpeg",
+      "caption": "Concierge"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/26ddc2a84/95989365/26ddc2a843be140891829be84c6ae67c_max_476x317.jpeg",
+      "url": "property-photo/26ddc2a84/95989365/26ddc2a843be140891829be84c6ae67c.jpeg",
+      "caption": "Communal Garden"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/eb5ca8dff/95989365/eb5ca8dff59e838101c8c10f72675b57_max_476x317.jpeg",
+      "url": "property-photo/eb5ca8dff/95989365/eb5ca8dff59e838101c8c10f72675b57.jpeg",
+      "caption": "External"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3c9d10361/95989365/3c9d103618d665c7c0c19665f5541d1f_max_476x317.jpeg",
+      "url": "property-photo/3c9d10361/95989365/3c9d103618d665c7c0c19665f5541d1f.jpeg",
+      "caption": "Residents Gym"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fff5c6fbc/95989365/fff5c6fbcc66ad1bc70d9b70b58cf14e_max_476x317.jpeg",
+      "url": "property-photo/fff5c6fbc/95989365/fff5c6fbcc66ad1bc70d9b70b58cf14e.jpeg",
+      "caption": "Residents Gym"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7472a2d2a/95989365/7472a2d2a0b042914500a40837529d03_max_476x317.jpeg",
+      "url": "property-photo/7472a2d2a/95989365/7472a2d2a0b042914500a40837529d03.jpeg",
+      "caption": "Residents Gym"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/717af326e/95989365/717af326e16e2c69b94a0edd2830d68e_max_476x317.jpeg",
+      "url": "property-photo/717af326e/95989365/717af326e16e2c69b94a0edd2830d68e.jpeg",
+      "caption": "Residents Gym"
+    }
+  ],
+  "propertySubType": "Apartment",
+  "tenure": {
+    "tenureType": null
+  },
+  "letAvailableDate": "2027-01-21T00:00:00Z",
+  "listingUpdate": {
+    "listingUpdateReason": "new",
+    "listingUpdateDate": "2026-11-30T19:44:04Z"
+  },
+  "price": {
+    "amount": 2700,
+    "frequency": "monthly",
+    "currencyCode": "GBP",
+    "displayPrices": [
+      {
+        "displayPrice": "\u00a32,700 pcm",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32.7k"
+      },
+      {
+        "displayPrice": "\u00a3623 pw",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32.7k"
+      }
+    ]
+  },
+  "premiumListing": false,
+  "featuredProperty": false,
+  "commercialSearchProminenceSelected": false,
+  "customer": {
+    "branchId": 262028,
+    "brandPlusLogoURI": "/partner-logo/30149150-PRODUCTS_LOGO-1766064553.png",
+    "contactTelephone": "020 4538 5421",
+    "branchDisplayName": "Tyers Yan Management, London",
+    "branchName": "London",
+    "brandTradingName": "Tyers Yan Management",
+    "branchLandingPageUrl": "/estate-agents/agent/Tyers-Yan-Management/London-262028.html",
+    "development": false,
+    "mediaServerUrl": "https://media.rightmove.co.uk:443",
+    "showReducedProperties": true,
+    "hasBrandPlus": true,
+    "commercial": false,
+    "showOnMap": true,
+    "enhancedListing": false,
+    "buildToRentListing": false,
+    "developmentContent": null,
+    "buildToRent": false,
+    "buildToRentBenefits": [],
+    "updateDate": "2026-03-16T09:42:15Z",
+    "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/30149150-PRODUCTS_LOGO-1766064553.png",
+    "primaryBrandColour": null,
+    "premiumListingFeatures": [
+      "KEY_FEATURES",
+      "VIDEO",
+      "LARGER_LISTING",
+      "MAP"
+    ]
+  },
+  "distance": null,
+  "transactionType": "rent",
+  "productLabel": {
+    "productLabelText": null,
+    "spotlightLabel": false
+  },
+  "commercial": false,
+  "development": false,
+  "residential": true,
+  "students": false,
+  "auction": false,
+  "feesApply": true,
+  "feesApplyText": null,
+  "displaySize": "770 sq. ft.",
+  "showOnMap": true,
+  "propertyUrl": "/properties/95989365#/?channel=RES_LET",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=95989365",
+  "staticMapUrl": null,
+  "channel": "RENT",
+  "firstVisibleDate": "2026-11-30T19:38:34Z",
+  "keywords": [],
+  "tags": [],
+  "keywordMatchType": "no_keyword",
+  "saved": false,
+  "hidden": false,
+  "onlineViewingsAvailable": false,
+  "lozengeModel": {
+    "matchingLozenges": []
+  },
+  "streetView": {
+    "showStreetView": true
+  },
+  "enquiredTimestamp": null,
+  "updateDate": "2026-11-30T20:13:00Z",
+  "enquiryAddedTimestamp": null,
+  "enquiryCalledTimestamp": null,
+  "reviews": null,
+  "keyFeatures": [
+    {
+      "order": 1,
+      "description": "Two double bedrooms",
+      "htmlDescription": "Two double bedrooms"
+    },
+    {
+      "order": 2,
+      "description": "Two bathrooms",
+      "htmlDescription": "Two bathrooms"
+    },
+    {
+      "order": 3,
+      "description": "3rd floor with lift",
+      "htmlDescription": "3rd floor with lift"
+    },
+    {
+      "order": 4,
+      "description": "24 hour concierge",
+      "htmlDescription": "24 hour concierge"
+    },
+    {
+      "order": 5,
+      "description": "Residents gym",
+      "htmlDescription": "Residents gym"
+    },
+    {
+      "order": 6,
+      "description": "Balcony",
+      "htmlDescription": "Balcony"
+    },
+    {
+      "order": 7,
+      "description": "Communal garden",
+      "htmlDescription": "Communal garden"
+    },
+    {
+      "order": 8,
+      "description": "Moments from transport links",
+      "htmlDescription": "Moments from transport links"
+    },
+    {
+      "order": 9,
+      "description": "Approx. 770 sq ft",
+      "htmlDescription": "Approx. 770 sq ft"
+    }
+  ],
+  "enhancedListing": false,
+  "propertyImages": {
+    "images": [
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/54857b1ea/95989365/54857b1ea5f672a95ec2db2ecb0dd08b_max_476x317.jpeg",
+        "url": "property-photo/54857b1ea/95989365/54857b1ea5f672a95ec2db2ecb0dd08b.jpeg",
+        "caption": "Reception Room"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/caedc5cc3/95989365/caedc5cc356939f1ee4b2c5e7cb4ab8a_max_476x317.jpeg",
+        "url": "property-photo/caedc5cc3/95989365/caedc5cc356939f1ee4b2c5e7cb4ab8a.jpeg",
+        "caption": "Balcony"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f53b67739/95989365/f53b67739868c68c52de96a4476a62ba_max_476x317.jpeg",
+        "url": "property-photo/f53b67739/95989365/f53b67739868c68c52de96a4476a62ba.jpeg",
+        "caption": "Kitchen"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c6086ae19/95989365/c6086ae194a81b7dc5d0c01c27487916_max_476x317.jpeg",
+        "url": "property-photo/c6086ae19/95989365/c6086ae194a81b7dc5d0c01c27487916.jpeg",
+        "caption": "Bedroom One"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7a1105560/95989365/7a1105560b1bfd54698eb36ba3e16303_max_476x317.jpeg",
+        "url": "property-photo/7a1105560/95989365/7a1105560b1bfd54698eb36ba3e16303.jpeg",
+        "caption": "Ensuite"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b14b55068/95989365/b14b55068f833bd36358cf8d71ef76c2_max_476x317.jpeg",
+        "url": "property-photo/b14b55068/95989365/b14b55068f833bd36358cf8d71ef76c2.jpeg",
+        "caption": "Bedroom Two"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/09b2df89c/95989365/09b2df89ce28efc90c471ef1a05bc09f_max_476x317.jpeg",
+        "url": "property-photo/09b2df89c/95989365/09b2df89ce28efc90c471ef1a05bc09f.jpeg",
+        "caption": "Bathroom"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7c1f3c712/95989365/7c1f3c7121451fe10c48cbaa7b4d26b2_max_476x317.jpeg",
+        "url": "property-photo/7c1f3c712/95989365/7c1f3c7121451fe10c48cbaa7b4d26b2.jpeg",
+        "caption": "Concierge"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/26ddc2a84/95989365/26ddc2a843be140891829be84c6ae67c_max_476x317.jpeg",
+        "url": "property-photo/26ddc2a84/95989365/26ddc2a843be140891829be84c6ae67c.jpeg",
+        "caption": "Communal Garden"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/eb5ca8dff/95989365/eb5ca8dff59e838101c8c10f72675b57_max_476x317.jpeg",
+        "url": "property-photo/eb5ca8dff/95989365/eb5ca8dff59e838101c8c10f72675b57.jpeg",
+        "caption": "External"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3c9d10361/95989365/3c9d103618d665c7c0c19665f5541d1f_max_476x317.jpeg",
+        "url": "property-photo/3c9d10361/95989365/3c9d103618d665c7c0c19665f5541d1f.jpeg",
+        "caption": "Residents Gym"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fff5c6fbc/95989365/fff5c6fbcc66ad1bc70d9b70b58cf14e_max_476x317.jpeg",
+        "url": "property-photo/fff5c6fbc/95989365/fff5c6fbcc66ad1bc70d9b70b58cf14e.jpeg",
+        "caption": "Residents Gym"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7472a2d2a/95989365/7472a2d2a0b042914500a40837529d03_max_476x317.jpeg",
+        "url": "property-photo/7472a2d2a/95989365/7472a2d2a0b042914500a40837529d03.jpeg",
+        "caption": "Residents Gym"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/717af326e/95989365/717af326e16e2c69b94a0edd2830d68e_max_476x317.jpeg",
+        "url": "property-photo/717af326e/95989365/717af326e16e2c69b94a0edd2830d68e.jpeg",
+        "caption": "Residents Gym"
+      }
+    ],
+    "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/54857b1ea/95989365/54857b1ea5f672a95ec2db2ecb0dd08b_max_476x317.jpeg",
+    "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/54857b1ea/95989365/54857b1ea5f672a95ec2db2ecb0dd08b_max_296x197.jpeg"
+  },
+  "formattedBranchName": " by Tyers Yan Management, London",
+  "addedOrReduced": "Added yesterday",
+  "formattedDistance": "",
+  "heading": "",
+  "propertyTypeFullDescription": "2 bedroom apartment",
+  "displayStatus": "",
+  "isRecent": true,
+  "hasBrandPlus": true
+}

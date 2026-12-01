@@ -1,0 +1,263 @@
+{
+  "source": "rightmove",
+  "scraped_at": "2026-12-01T11:01:02.887437+00:00",
+  "postcode": "N1 3PD",
+  "id": 95966187,
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "numberOfImages": 9,
+  "numberOfFloorplans": 1,
+  "numberOfVirtualTours": 0,
+  "summary": "FURNISHED one double bedroom flat with patio terrace located in the basement of this commercial property on Essex Road N1. The property is ideally located for local shops, restaurants, bus routes and several stations including Essex Road mainline station and Highbury & Islington and Angel und...",
+  "displayAddress": "Essex Road, Islington, N1",
+  "countryCode": "GB",
+  "ukCountry": "England",
+  "location": {
+    "latitude": 51.544303,
+    "longitude": -0.089374
+  },
+  "images": [
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8085abefb/95966187/8085abefb3f67c34aa7b6fafa63804a4_max_476x317.jpeg",
+      "url": "property-photo/8085abefb/95966187/8085abefb3f67c34aa7b6fafa63804a4.jpeg",
+      "caption": "Living room with kitchen 2"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8af611d43/95966187/8af611d431940552490a328085732508_max_476x317.png",
+      "url": "property-photo/8af611d43/95966187/8af611d431940552490a328085732508.png",
+      "caption": "Terrace"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a9e85a183/95966187/a9e85a183afc2d9411408c67b9802eec_max_476x317.jpeg",
+      "url": "property-photo/a9e85a183/95966187/a9e85a183afc2d9411408c67b9802eec.jpeg",
+      "caption": "Living room with kitchen"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3fb4c1428/95966187/3fb4c14286ffe5bd82d4e527a70df6a8_max_476x317.jpeg",
+      "url": "property-photo/3fb4c1428/95966187/3fb4c14286ffe5bd82d4e527a70df6a8.jpeg",
+      "caption": "Kitchen"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/acf790de9/95966187/acf790de9ae7c3e2bbf813d83f63c03d_max_476x317.jpeg",
+      "url": "property-photo/acf790de9/95966187/acf790de9ae7c3e2bbf813d83f63c03d.jpeg",
+      "caption": "Bedroom"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/450c69df6/95966187/450c69df6ba3acd33ce24243c607f3e0_max_476x317.jpeg",
+      "url": "property-photo/450c69df6/95966187/450c69df6ba3acd33ce24243c607f3e0.jpeg",
+      "caption": "Bedroom"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bc43134bb/95966187/bc43134bbecdcdc99e9e8a73985109ca_max_476x317.png",
+      "url": "property-photo/bc43134bb/95966187/bc43134bbecdcdc99e9e8a73985109ca.png",
+      "caption": "Cloak room"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fdca47ae7/95966187/fdca47ae7e4aba75a58554510ff6e420_max_476x317.jpeg",
+      "url": "property-photo/fdca47ae7/95966187/fdca47ae7e4aba75a58554510ff6e420.jpeg",
+      "caption": "Shower"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a79b31f82/95966187/a79b31f82c6efffe9040e2f84dd2bc33_max_476x317.jpeg",
+      "url": "property-photo/a79b31f82/95966187/a79b31f82c6efffe9040e2f84dd2bc33.jpeg",
+      "caption": "Front Aspect"
+    }
+  ],
+  "propertySubType": "Flat",
+  "tenure": {
+    "tenureType": null
+  },
+  "letAvailableDate": "2027-02-20T00:00:00Z",
+  "listingUpdate": {
+    "listingUpdateReason": "new",
+    "listingUpdateDate": "2026-11-30T11:52:06Z"
+  },
+  "price": {
+    "amount": 1800,
+    "frequency": "monthly",
+    "currencyCode": "GBP",
+    "displayPrices": [
+      {
+        "displayPrice": "\u00a31,800 pcm",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a31.8k"
+      },
+      {
+        "displayPrice": "\u00a3415 pw",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a31.8k"
+      }
+    ]
+  },
+  "premiumListing": true,
+  "featuredProperty": false,
+  "commercialSearchProminenceSelected": false,
+  "customer": {
+    "branchId": 9316,
+    "brandPlusLogoURI": "/partner-logo/59673-LOGO-1765965187.jpeg",
+    "contactTelephone": "020 3727 7654",
+    "branchDisplayName": "Anthony Webb Estate Agents, Palmers Green",
+    "branchName": "Palmers Green",
+    "brandTradingName": "Anthony Webb Estate Agents",
+    "branchLandingPageUrl": "/estate-agents/agent/Anthony-Webb-Estate-Agents/Palmers-Green-9316.html",
+    "development": false,
+    "mediaServerUrl": "https://media.rightmove.co.uk:443",
+    "showReducedProperties": true,
+    "hasBrandPlus": true,
+    "commercial": false,
+    "showOnMap": true,
+    "enhancedListing": false,
+    "buildToRentListing": false,
+    "developmentContent": null,
+    "buildToRent": false,
+    "buildToRentBenefits": [],
+    "updateDate": "2026-11-12T15:38:37Z",
+    "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/59673-LOGO-1765965187.jpeg",
+    "primaryBrandColour": null,
+    "premiumListingFeatures": [
+      "KEY_FEATURES",
+      "VIDEO",
+      "LARGER_LISTING",
+      "MAP"
+    ]
+  },
+  "distance": null,
+  "transactionType": "rent",
+  "productLabel": {
+    "productLabelText": "Premium Listing",
+    "spotlightLabel": false
+  },
+  "commercial": false,
+  "development": false,
+  "residential": true,
+  "students": false,
+  "auction": false,
+  "feesApply": true,
+  "feesApplyText": "There are some additional fess that may be applicable throughout your tenancy such as:<br />\nPermitted Payment \u2013 Change of Sharer: \u00a350 (\u00a341.67+VAT)<br />\nPermitted Payment \u2013 Variation or Novation of Contract (change needed in the contract): \u00a350 (\u00a341.67+VAT)<br />\nPermitted Payment \u2013 Early Termination / Surrender of Tenancy: \u00a350 (\u00a341.67+VAT)<br />\nPermitted Payment \u2013 Loss of Keys or Security Device: Cost of Keys / Security Device<br />\nPermitted Payment \u2013 Late Payment of Ren: 3% per annum above Bank of England base rate<br />\nPermitted Payment - Holding Deposit - Refundable (subject to certain conditions in our Notes for Tenants) unless the tenant agrees that it can be used towards the tenancy deposit or first rent payment: Equivalent on one weeks\u2019 rent<br />\nPlease note: Utilities, communication services and council tax not included in rent, unless otherwise specified<br />\nRefundable Holding deposit - (maximum one week\u2019s rent). Refundable (subject to certain conditions as stated in our Notes for Tenants) unless the tenant agrees that it can be used towards the tenancy deposit or first rent payment.<br />\nAnthony Webb are members of the following redress and client money protection schemes:<br />\n<strong>The Property Ombudsman</strong>\u00a0(TPO) scheme has been providing consumers and property agents with an alternative dispute resolution service for 27 years and provides consumers with a free, impartial and independent alternative dispute resolution service.<br />\n<strong>Client Money Protect</strong>\u00a0is a client money protection membership scheme designed to protect client money held by property agents and professionals.<br />\n\u00a0",
+  "displaySize": "538 sq. ft.",
+  "showOnMap": true,
+  "propertyUrl": "/properties/95966187#/?channel=RES_LET",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=95966187",
+  "staticMapUrl": null,
+  "channel": "RENT",
+  "firstVisibleDate": "2026-11-30T11:46:31Z",
+  "keywords": [],
+  "tags": [],
+  "keywordMatchType": "no_keyword",
+  "saved": false,
+  "hidden": false,
+  "onlineViewingsAvailable": false,
+  "lozengeModel": {
+    "matchingLozenges": []
+  },
+  "streetView": {
+    "showStreetView": true
+  },
+  "enquiredTimestamp": null,
+  "updateDate": "2026-12-01T05:31:51Z",
+  "enquiryAddedTimestamp": null,
+  "enquiryCalledTimestamp": null,
+  "reviews": null,
+  "keyFeatures": [
+    {
+      "order": 1,
+      "description": "One double bedroom",
+      "htmlDescription": "One double bedroom"
+    },
+    {
+      "order": 2,
+      "description": "Basement flat",
+      "htmlDescription": "Basement flat"
+    },
+    {
+      "order": 3,
+      "description": "Newly refurbished",
+      "htmlDescription": "Newly refurbished"
+    },
+    {
+      "order": 4,
+      "description": "Spacious living/kitchen space",
+      "htmlDescription": "Spacious living/kitchen space"
+    },
+    {
+      "order": 5,
+      "description": "Modern kitchen with appliances",
+      "htmlDescription": "Modern kitchen with appliances"
+    },
+    {
+      "order": 6,
+      "description": "Double glazing/gas central heating",
+      "htmlDescription": "Double glazing/gas central heating"
+    },
+    {
+      "order": 7,
+      "description": "Patio/terrace",
+      "htmlDescription": "Patio/terrace"
+    },
+    {
+      "order": 8,
+      "description": "Modern shower+w.c",
+      "htmlDescription": "Modern shower+w.c"
+    }
+  ],
+  "enhancedListing": false,
+  "propertyImages": {
+    "images": [
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8085abefb/95966187/8085abefb3f67c34aa7b6fafa63804a4_max_476x317.jpeg",
+        "url": "property-photo/8085abefb/95966187/8085abefb3f67c34aa7b6fafa63804a4.jpeg",
+        "caption": "Living room with kitchen 2"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8af611d43/95966187/8af611d431940552490a328085732508_max_476x317.png",
+        "url": "property-photo/8af611d43/95966187/8af611d431940552490a328085732508.png",
+        "caption": "Terrace"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a9e85a183/95966187/a9e85a183afc2d9411408c67b9802eec_max_476x317.jpeg",
+        "url": "property-photo/a9e85a183/95966187/a9e85a183afc2d9411408c67b9802eec.jpeg",
+        "caption": "Living room with kitchen"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3fb4c1428/95966187/3fb4c14286ffe5bd82d4e527a70df6a8_max_476x317.jpeg",
+        "url": "property-photo/3fb4c1428/95966187/3fb4c14286ffe5bd82d4e527a70df6a8.jpeg",
+        "caption": "Kitchen"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/acf790de9/95966187/acf790de9ae7c3e2bbf813d83f63c03d_max_476x317.jpeg",
+        "url": "property-photo/acf790de9/95966187/acf790de9ae7c3e2bbf813d83f63c03d.jpeg",
+        "caption": "Bedroom"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/450c69df6/95966187/450c69df6ba3acd33ce24243c607f3e0_max_476x317.jpeg",
+        "url": "property-photo/450c69df6/95966187/450c69df6ba3acd33ce24243c607f3e0.jpeg",
+        "caption": "Bedroom"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bc43134bb/95966187/bc43134bbecdcdc99e9e8a73985109ca_max_476x317.png",
+        "url": "property-photo/bc43134bb/95966187/bc43134bbecdcdc99e9e8a73985109ca.png",
+        "caption": "Cloak room"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fdca47ae7/95966187/fdca47ae7e4aba75a58554510ff6e420_max_476x317.jpeg",
+        "url": "property-photo/fdca47ae7/95966187/fdca47ae7e4aba75a58554510ff6e420.jpeg",
+        "caption": "Shower"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a79b31f82/95966187/a79b31f82c6efffe9040e2f84dd2bc33_max_476x317.jpeg",
+        "url": "property-photo/a79b31f82/95966187/a79b31f82c6efffe9040e2f84dd2bc33.jpeg",
+        "caption": "Front Aspect"
+      }
+    ],
+    "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8085abefb/95966187/8085abefb3f67c34aa7b6fafa63804a4_max_476x317.jpeg",
+    "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8085abefb/95966187/8085abefb3f67c34aa7b6fafa63804a4_max_296x197.jpeg"
+  },
+  "formattedBranchName": " by Anthony Webb Estate Agents, Palmers Green",
+  "addedOrReduced": "Added yesterday",
+  "formattedDistance": "",
+  "heading": "",
+  "propertyTypeFullDescription": "1 bedroom flat",
+  "displayStatus": "",
+  "isRecent": true,
+  "hasBrandPlus": true
+}
