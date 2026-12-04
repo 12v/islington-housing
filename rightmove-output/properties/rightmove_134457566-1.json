@@ -1,0 +1,213 @@
+{
+  "source": "rightmove",
+  "scraped_at": "2026-12-04T00:09:06.229393+00:00",
+  "postcode": "N7 0LG",
+  "id": 134457566,
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "numberOfImages": 6,
+  "numberOfFloorplans": 1,
+  "numberOfVirtualTours": 0,
+  "summary": "A beautifully presented one-bedroom flat set within an attractive period conversion and newly refurbished throughout to a high standard. The property benefits from a bright open-plan kitchen and reception room, a well-proportioned double bedroom and a contemporary bathroom. Further fea...",
+  "displayAddress": "Camden Road, Islington, London, N7",
+  "countryCode": "GB",
+  "ukCountry": "England",
+  "location": {
+    "latitude": 51.552233,
+    "longitude": -0.124646
+  },
+  "images": [
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/42039a7bf/134457566/42039a7bf6fed0287d7a4342df9615bf_max_476x317.jpeg",
+      "url": "property-photo/42039a7bf/134457566/42039a7bf6fed0287d7a4342df9615bf.jpeg",
+      "caption": "Picture No. 02"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7c8eb123f/134457566/7c8eb123f7e29c23fcdc6ef8ecb6ea9a_max_476x317.jpeg",
+      "url": "property-photo/7c8eb123f/134457566/7c8eb123f7e29c23fcdc6ef8ecb6ea9a.jpeg",
+      "caption": "Picture No. 04"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/26e6b6ac6/134457566/26e6b6ac6c8b4584af9d8a1989ebded4_max_476x317.jpeg",
+      "url": "property-photo/26e6b6ac6/134457566/26e6b6ac6c8b4584af9d8a1989ebded4.jpeg",
+      "caption": "Picture No. 07"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f820dfb4d/134457566/f820dfb4dd0e740a876a7c6b891c51d3_max_476x317.jpeg",
+      "url": "property-photo/f820dfb4d/134457566/f820dfb4dd0e740a876a7c6b891c51d3.jpeg",
+      "caption": "Picture No. 03"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/42c6c2797/134457566/42c6c2797f850280e397e22c1caf3a0c_max_476x317.jpeg",
+      "url": "property-photo/42c6c2797/134457566/42c6c2797f850280e397e22c1caf3a0c.jpeg",
+      "caption": "Picture No. 05"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2eabef1b6/134457566/2eabef1b60585f5de0e8d891107aad30_max_476x317.jpeg",
+      "url": "property-photo/2eabef1b6/134457566/2eabef1b60585f5de0e8d891107aad30.jpeg",
+      "caption": "Picture No. 01"
+    }
+  ],
+  "propertySubType": "Apartment",
+  "tenure": {
+    "tenureType": null
+  },
+  "letAvailableDate": "2027-01-08T00:00:00Z",
+  "listingUpdate": {
+    "listingUpdateReason": "new",
+    "listingUpdateDate": "2026-12-02T10:47:19Z"
+  },
+  "price": {
+    "amount": 1900,
+    "frequency": "monthly",
+    "currencyCode": "GBP",
+    "displayPrices": [
+      {
+        "displayPrice": "\u00a31,900 pcm",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a31.9k"
+      },
+      {
+        "displayPrice": "\u00a3438 pw",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a31.9k"
+      }
+    ]
+  },
+  "premiumListing": false,
+  "featuredProperty": false,
+  "commercialSearchProminenceSelected": false,
+  "customer": {
+    "branchId": 54616,
+    "brandPlusLogoURI": "/partner-logo/6981562-PRODUCTS_LOGO-1766066515.jpeg",
+    "contactTelephone": "020 3909 9690",
+    "branchDisplayName": "Drivers & Norris, Islington- Lettings",
+    "branchName": "Islington- Lettings",
+    "brandTradingName": "Drivers & Norris",
+    "branchLandingPageUrl": "/estate-agents/agent/Drivers-and-Norris/Islington--Lettings-54616.html",
+    "development": false,
+    "mediaServerUrl": "https://media.rightmove.co.uk:443",
+    "showReducedProperties": true,
+    "hasBrandPlus": true,
+    "commercial": false,
+    "showOnMap": true,
+    "enhancedListing": false,
+    "buildToRentListing": false,
+    "developmentContent": null,
+    "buildToRent": false,
+    "buildToRentBenefits": [],
+    "updateDate": "2026-11-01T03:35:36Z",
+    "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/6981562-PRODUCTS_LOGO-1766066515.jpeg",
+    "primaryBrandColour": null,
+    "premiumListingFeatures": [
+      "KEY_FEATURES",
+      "VIDEO",
+      "LARGER_LISTING",
+      "MAP"
+    ]
+  },
+  "distance": null,
+  "transactionType": "rent",
+  "productLabel": {
+    "productLabelText": null,
+    "spotlightLabel": false
+  },
+  "commercial": false,
+  "development": false,
+  "residential": true,
+  "students": false,
+  "auction": false,
+  "feesApply": true,
+  "feesApplyText": null,
+  "displaySize": "",
+  "showOnMap": true,
+  "propertyUrl": "/properties/134457566#/?channel=RES_LET",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=134457566",
+  "staticMapUrl": null,
+  "channel": "RENT",
+  "firstVisibleDate": "2023-05-04T18:18:01Z",
+  "keywords": [],
+  "tags": [],
+  "keywordMatchType": "no_keyword",
+  "saved": false,
+  "hidden": false,
+  "onlineViewingsAvailable": false,
+  "lozengeModel": {
+    "matchingLozenges": []
+  },
+  "streetView": {
+    "showStreetView": true
+  },
+  "enquiredTimestamp": null,
+  "updateDate": "2026-12-02T19:40:14Z",
+  "enquiryAddedTimestamp": null,
+  "enquiryCalledTimestamp": null,
+  "reviews": null,
+  "keyFeatures": [
+    {
+      "order": 1,
+      "description": "- Newly refurbished",
+      "htmlDescription": "- Newly refurbished"
+    },
+    {
+      "order": 2,
+      "description": "- Wood fooring",
+      "htmlDescription": "- Wood fooring"
+    },
+    {
+      "order": 3,
+      "description": "- Period conversion",
+      "htmlDescription": "- Period conversion"
+    },
+    {
+      "order": 4,
+      "description": "- Communal garden",
+      "htmlDescription": "- Communal garden"
+    }
+  ],
+  "enhancedListing": false,
+  "propertyImages": {
+    "images": [
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/42039a7bf/134457566/42039a7bf6fed0287d7a4342df9615bf_max_476x317.jpeg",
+        "url": "property-photo/42039a7bf/134457566/42039a7bf6fed0287d7a4342df9615bf.jpeg",
+        "caption": "Picture No. 02"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7c8eb123f/134457566/7c8eb123f7e29c23fcdc6ef8ecb6ea9a_max_476x317.jpeg",
+        "url": "property-photo/7c8eb123f/134457566/7c8eb123f7e29c23fcdc6ef8ecb6ea9a.jpeg",
+        "caption": "Picture No. 04"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/26e6b6ac6/134457566/26e6b6ac6c8b4584af9d8a1989ebded4_max_476x317.jpeg",
+        "url": "property-photo/26e6b6ac6/134457566/26e6b6ac6c8b4584af9d8a1989ebded4.jpeg",
+        "caption": "Picture No. 07"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f820dfb4d/134457566/f820dfb4dd0e740a876a7c6b891c51d3_max_476x317.jpeg",
+        "url": "property-photo/f820dfb4d/134457566/f820dfb4dd0e740a876a7c6b891c51d3.jpeg",
+        "caption": "Picture No. 03"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/42c6c2797/134457566/42c6c2797f850280e397e22c1caf3a0c_max_476x317.jpeg",
+        "url": "property-photo/42c6c2797/134457566/42c6c2797f850280e397e22c1caf3a0c.jpeg",
+        "caption": "Picture No. 05"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2eabef1b6/134457566/2eabef1b60585f5de0e8d891107aad30_max_476x317.jpeg",
+        "url": "property-photo/2eabef1b6/134457566/2eabef1b60585f5de0e8d891107aad30.jpeg",
+        "caption": "Picture No. 01"
+      }
+    ],
+    "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/42039a7bf/134457566/42039a7bf6fed0287d7a4342df9615bf_max_476x317.jpeg",
+    "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/42039a7bf/134457566/42039a7bf6fed0287d7a4342df9615bf_max_296x197.jpeg"
+  },
+  "formattedBranchName": " by Drivers & Norris, Islington- Lettings",
+  "addedOrReduced": "Added on 02/12/2026",
+  "formattedDistance": "",
+  "heading": "",
+  "propertyTypeFullDescription": "1 bedroom apartment",
+  "displayStatus": "",
+  "isRecent": false,
+  "hasBrandPlus": true
+}

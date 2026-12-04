@@ -1,0 +1,253 @@
+{
+  "source": "rightmove",
+  "scraped_at": "2026-12-03T21:53:38.977016+00:00",
+  "postcode": "N1 1PN",
+  "id": 96128391,
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "numberOfImages": 9,
+  "numberOfFloorplans": 1,
+  "numberOfVirtualTours": 0,
+  "summary": "Superb one bedroom apartment located on this fantastic tree lined road in the heart of Islington ideal for vibrant Upper Street.",
+  "displayAddress": "Barnsbury Street, \nIslington, N1",
+  "countryCode": "GB",
+  "ukCountry": "England",
+  "location": {
+    "latitude": 51.541162,
+    "longitude": -0.104015
+  },
+  "images": [
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5cf4bfae0/96128391/5cf4bfae03ce6711502d5d7da82150f9_max_476x317.jpeg",
+      "url": "property-photo/5cf4bfae0/96128391/5cf4bfae03ce6711502d5d7da82150f9.jpeg",
+      "caption": "Reception 1"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5344cfa0f/96128391/5344cfa0fd4584346fb0fdf73b888ce4_max_476x317.jpeg",
+      "url": "property-photo/5344cfa0f/96128391/5344cfa0fd4584346fb0fdf73b888ce4.jpeg",
+      "caption": "Kitchen 1"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/27c6bc8ea/96128391/27c6bc8ea39aafacd05760c7e76dc639_max_476x317.jpeg",
+      "url": "property-photo/27c6bc8ea/96128391/27c6bc8ea39aafacd05760c7e76dc639.jpeg",
+      "caption": "Bedroom"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/81899a5e6/96128391/81899a5e6e0f1b96f003ffe3b2120a8b_max_476x317.jpeg",
+      "url": "property-photo/81899a5e6/96128391/81899a5e6e0f1b96f003ffe3b2120a8b.jpeg",
+      "caption": "Bathroom"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d6c69fefa/96128391/d6c69fefa2952f42413d01691314e29d_max_476x317.jpeg",
+      "url": "property-photo/d6c69fefa/96128391/d6c69fefa2952f42413d01691314e29d.jpeg",
+      "caption": "Garden 2"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a1f40011c/96128391/a1f40011c24c55e24e1807a653d3905c_max_476x317.jpeg",
+      "url": "property-photo/a1f40011c/96128391/a1f40011c24c55e24e1807a653d3905c.jpeg",
+      "caption": "External"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a84c6acd0/96128391/a84c6acd0f0b3373372dcae09c93aa84_max_476x317.jpeg",
+      "url": "property-photo/a84c6acd0/96128391/a84c6acd0f0b3373372dcae09c93aa84.jpeg",
+      "caption": "Reception 2"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/021fe3c1b/96128391/021fe3c1bda656a29690b5c2ba6a6f67_max_476x317.jpeg",
+      "url": "property-photo/021fe3c1b/96128391/021fe3c1bda656a29690b5c2ba6a6f67.jpeg",
+      "caption": "Kitchen 2"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/9c254a37a/96128391/9c254a37a16cdb7e75eae91706680909_max_476x317.jpeg",
+      "url": "property-photo/9c254a37a/96128391/9c254a37a16cdb7e75eae91706680909.jpeg",
+      "caption": "Garden 1"
+    }
+  ],
+  "propertySubType": "Flat",
+  "tenure": {
+    "tenureType": null
+  },
+  "letAvailableDate": "2026-12-11T00:00:00Z",
+  "listingUpdate": {
+    "listingUpdateReason": "new",
+    "listingUpdateDate": "2026-12-03T16:36:05Z"
+  },
+  "price": {
+    "amount": 2750,
+    "frequency": "monthly",
+    "currencyCode": "GBP",
+    "displayPrices": [
+      {
+        "displayPrice": "\u00a32,750 pcm",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32.8k"
+      },
+      {
+        "displayPrice": "\u00a3635 pw",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32.8k"
+      }
+    ]
+  },
+  "premiumListing": false,
+  "featuredProperty": false,
+  "commercialSearchProminenceSelected": false,
+  "customer": {
+    "branchId": 26207,
+    "brandPlusLogoURI": "/partner-logo/27011-PRODUCTS_LOGO-1766056097.jpeg",
+    "contactTelephone": "020 3872 5359",
+    "branchDisplayName": "Chestertons, Islington",
+    "branchName": "Islington",
+    "brandTradingName": "Chestertons",
+    "branchLandingPageUrl": "/estate-agents/agent/Chestertons/Islington-26207.html",
+    "development": false,
+    "mediaServerUrl": "https://media.rightmove.co.uk:443",
+    "showReducedProperties": true,
+    "hasBrandPlus": true,
+    "commercial": false,
+    "showOnMap": true,
+    "enhancedListing": false,
+    "buildToRentListing": false,
+    "developmentContent": null,
+    "buildToRent": false,
+    "buildToRentBenefits": [],
+    "updateDate": "2026-08-14T13:07:54Z",
+    "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/27011-PRODUCTS_LOGO-1766056097.jpeg",
+    "primaryBrandColour": "#671e75",
+    "premiumListingFeatures": [
+      "KEY_FEATURES",
+      "VIDEO",
+      "LARGER_LISTING",
+      "MAP"
+    ]
+  },
+  "distance": null,
+  "transactionType": "rent",
+  "productLabel": {
+    "productLabelText": null,
+    "spotlightLabel": false
+  },
+  "commercial": false,
+  "development": false,
+  "residential": true,
+  "students": false,
+  "auction": false,
+  "feesApply": true,
+  "feesApplyText": "\nTENANCY INFORMATION<br />\n<br />\nClient money protection (CMP) provided by PropertyMark. <br />\nOmbudsman services provided by the Property Redress Scheme <br />\n<br />\nRules for how fees will be charged for Housing Act Tenancies are different to how fees will be charged for Non-Housing Act Tenancies (NHA). All our fees and charges are shown including VAT.<br />\n<br />\nHOUSING ACT TENANCIES<br />\n<br />\nHolding deposit Equivalent of one weeks rent.<br />\n<br />\nChanging tenancy documents once signed \u00a350, or any reasonable costs incurred if these are higher than \u00a350. This will include but is not limited to where you request to vary the terms of the tenancy agreement, request consent for a pet, or where one or more tenant wishes to be released from their contract by finding a replacement tenant, an additional tenant added or a tenant removed.<br />\n<br />\nDeposit: annual rent less than \u00a350,000 Equivalent to five weeks' rent / annual rent \u00a350,000 or more Equivalent to six weeks' rent<br />\n<br />\nEarly termination (at landlord s discretion) All costs incurred by the landlord for allowing early termination including the agent's existing or re-letting fees<br />\n<br />\nStamp Duty Land Tax Payable on tenancies where the rent exceeds \u00a3125,000<br />\n<br />\nLate, unpaid, returned rent payments 3% above the base rate of Bank of England per annum, calculated daily<br />\n<br />\nLost keys Any cost for the replacement of keys, fobs, security devices or associated items<br />\n<br />\nNON-HOUSING ACT TENANCIES (NHA)<br />\n<br />\nTenancy Agreement Fee: \u00a3360<br />\n<br />\nReference checks: \u00a360 per reference<br />\n<br />\nDeposit Usually equivalent to six weeks rent.<br />\n<br />\nRight to Rent: \u00a330 per person per check (as required)<br />\n<br />\nCheck-in and/or out from \u00a3120 to \u00a3500 approx. depending on the size of the property. Check your tenancy agreement to confirm who is responsible for paying this charge<br />\n<br />\nLate/unpaid/returned rent payments: \u00a330 per week late payment charge and 3% above the base rate of Bank of England per annum, calculated daily<br />\n<br />\nTenant Swap: \u00a3420 administration fee + references<br />\n<br />\nRenewal: \u00a3210 for each renewal.<br />\n<br />\nChanging tenancy documents once signed: \u00a3150 <br />\n<br />\nEarly termination (at landlord s discretion) All costs incurred by the landlord for allowing early termination including the agent's existing or re-letting fees<br />\n<br />\nStamp Duty Land Tax payable on tenancies where the rent exceeds \u00a3125,000\n",
+  "displaySize": "574 sq. ft.",
+  "showOnMap": true,
+  "propertyUrl": "/properties/96128391#/?channel=RES_LET",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=96128391",
+  "staticMapUrl": null,
+  "channel": "RENT",
+  "firstVisibleDate": "2026-12-03T16:30:06Z",
+  "keywords": [],
+  "tags": [],
+  "keywordMatchType": "no_keyword",
+  "saved": false,
+  "hidden": false,
+  "onlineViewingsAvailable": false,
+  "lozengeModel": {
+    "matchingLozenges": []
+  },
+  "streetView": {
+    "showStreetView": true
+  },
+  "enquiredTimestamp": null,
+  "updateDate": "2026-12-03T17:15:30Z",
+  "enquiryAddedTimestamp": null,
+  "enquiryCalledTimestamp": null,
+  "reviews": null,
+  "keyFeatures": [
+    {
+      "order": 1,
+      "description": "Short Let - Bills Included",
+      "htmlDescription": "Short Let - Bills Included"
+    },
+    {
+      "order": 2,
+      "description": "Spacious Double Bedroom",
+      "htmlDescription": "Spacious Double Bedroom"
+    },
+    {
+      "order": 3,
+      "description": "Excellent Location",
+      "htmlDescription": "Excellent Location"
+    },
+    {
+      "order": 4,
+      "description": "Bright And Spacious Throughout",
+      "htmlDescription": "Bright And Spacious Throughout"
+    },
+    {
+      "order": 5,
+      "description": "Garden",
+      "htmlDescription": "Garden"
+    },
+    {
+      "order": 6,
+      "description": "Close to Angel and Highbury & Islington Stations",
+      "htmlDescription": "Close to Angel and Highbury & Islington Stations"
+    }
+  ],
+  "enhancedListing": false,
+  "propertyImages": {
+    "images": [
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5cf4bfae0/96128391/5cf4bfae03ce6711502d5d7da82150f9_max_476x317.jpeg",
+        "url": "property-photo/5cf4bfae0/96128391/5cf4bfae03ce6711502d5d7da82150f9.jpeg",
+        "caption": "Reception 1"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5344cfa0f/96128391/5344cfa0fd4584346fb0fdf73b888ce4_max_476x317.jpeg",
+        "url": "property-photo/5344cfa0f/96128391/5344cfa0fd4584346fb0fdf73b888ce4.jpeg",
+        "caption": "Kitchen 1"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/27c6bc8ea/96128391/27c6bc8ea39aafacd05760c7e76dc639_max_476x317.jpeg",
+        "url": "property-photo/27c6bc8ea/96128391/27c6bc8ea39aafacd05760c7e76dc639.jpeg",
+        "caption": "Bedroom"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/81899a5e6/96128391/81899a5e6e0f1b96f003ffe3b2120a8b_max_476x317.jpeg",
+        "url": "property-photo/81899a5e6/96128391/81899a5e6e0f1b96f003ffe3b2120a8b.jpeg",
+        "caption": "Bathroom"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d6c69fefa/96128391/d6c69fefa2952f42413d01691314e29d_max_476x317.jpeg",
+        "url": "property-photo/d6c69fefa/96128391/d6c69fefa2952f42413d01691314e29d.jpeg",
+        "caption": "Garden 2"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a1f40011c/96128391/a1f40011c24c55e24e1807a653d3905c_max_476x317.jpeg",
+        "url": "property-photo/a1f40011c/96128391/a1f40011c24c55e24e1807a653d3905c.jpeg",
+        "caption": "External"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a84c6acd0/96128391/a84c6acd0f0b3373372dcae09c93aa84_max_476x317.jpeg",
+        "url": "property-photo/a84c6acd0/96128391/a84c6acd0f0b3373372dcae09c93aa84.jpeg",
+        "caption": "Reception 2"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/021fe3c1b/96128391/021fe3c1bda656a29690b5c2ba6a6f67_max_476x317.jpeg",
+        "url": "property-photo/021fe3c1b/96128391/021fe3c1bda656a29690b5c2ba6a6f67.jpeg",
+        "caption": "Kitchen 2"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/9c254a37a/96128391/9c254a37a16cdb7e75eae91706680909_max_476x317.jpeg",
+        "url": "property-photo/9c254a37a/96128391/9c254a37a16cdb7e75eae91706680909.jpeg",
+        "caption": "Garden 1"
+      }
+    ],
+    "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5cf4bfae0/96128391/5cf4bfae03ce6711502d5d7da82150f9_max_476x317.jpeg",
+    "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5cf4bfae0/96128391/5cf4bfae03ce6711502d5d7da82150f9_max_296x197.jpeg"
+  },
+  "formattedBranchName": " by Chestertons, Islington",
+  "addedOrReduced": "Added today",
+  "formattedDistance": "",
+  "heading": "",
+  "propertyTypeFullDescription": "1 bedroom flat",
+  "displayStatus": "",
+  "isRecent": true,
+  "hasBrandPlus": true
+}

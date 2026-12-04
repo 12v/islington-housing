@@ -1,0 +1,232 @@
+{
+  "source": "rightmove",
+  "scraped_at": "2026-12-03T21:44:50.952831+00:00",
+  "postcode": "N1 0UN",
+  "id": 96030933,
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "numberOfImages": 10,
+  "numberOfFloorplans": 1,
+  "numberOfVirtualTours": 0,
+  "summary": "Attractive one bedroom apartment set in Kings Cross",
+  "displayAddress": "Wheeler Gardens, London, N1 0",
+  "countryCode": "GB",
+  "ukCountry": "England",
+  "location": {
+    "latitude": 51.39806,
+    "longitude": 0.0189
+  },
+  "images": [
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1dd118e2a/96030933/1dd118e2aefaaaf979e88f4ae657d08e_max_476x317.jpeg",
+      "url": "property-photo/1dd118e2a/96030933/1dd118e2aefaaaf979e88f4ae657d08e.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/435c032ae/96030933/435c032aef190b00180915c7162447cf_max_476x317.jpeg",
+      "url": "property-photo/435c032ae/96030933/435c032aef190b00180915c7162447cf.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1d53d594d/96030933/1d53d594d72c63389fa7cb27b193f6f3_max_476x317.jpeg",
+      "url": "property-photo/1d53d594d/96030933/1d53d594d72c63389fa7cb27b193f6f3.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4de171e0b/96030933/4de171e0b08734abd343bbda9dbb2b99_max_476x317.jpeg",
+      "url": "property-photo/4de171e0b/96030933/4de171e0b08734abd343bbda9dbb2b99.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/34e9fd112/96030933/34e9fd1120e079e177a65de7328da256_max_476x317.jpeg",
+      "url": "property-photo/34e9fd112/96030933/34e9fd1120e079e177a65de7328da256.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/134858ca6/96030933/134858ca6bf30799b4ef4b81809a0863_max_476x317.jpeg",
+      "url": "property-photo/134858ca6/96030933/134858ca6bf30799b4ef4b81809a0863.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c74b7526d/96030933/c74b7526daf8839b60e6790fd6a726cd_max_476x317.jpeg",
+      "url": "property-photo/c74b7526d/96030933/c74b7526daf8839b60e6790fd6a726cd.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/763370cdd/96030933/763370cdd5cceb694572d430358d11f6_max_476x317.jpeg",
+      "url": "property-photo/763370cdd/96030933/763370cdd5cceb694572d430358d11f6.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b50d65216/96030933/b50d652163784d27f60da07ba19ef729_max_476x317.jpeg",
+      "url": "property-photo/b50d65216/96030933/b50d652163784d27f60da07ba19ef729.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/397fefac3/96030933/397fefac399f4b660106d3775177fe74_max_476x317.jpeg",
+      "url": "property-photo/397fefac3/96030933/397fefac399f4b660106d3775177fe74.jpeg",
+      "caption": null
+    }
+  ],
+  "propertySubType": "Apartment",
+  "tenure": {
+    "tenureType": null
+  },
+  "letAvailableDate": "2027-01-05T00:00:00Z",
+  "listingUpdate": {
+    "listingUpdateReason": "new",
+    "listingUpdateDate": "2026-12-01T17:57:05Z"
+  },
+  "price": {
+    "amount": 2750,
+    "frequency": "monthly",
+    "currencyCode": "GBP",
+    "displayPrices": [
+      {
+        "displayPrice": "\u00a32,750 pcm",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32.8k"
+      },
+      {
+        "displayPrice": "\u00a3635 pw",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32.8k"
+      }
+    ]
+  },
+  "premiumListing": false,
+  "featuredProperty": false,
+  "commercialSearchProminenceSelected": false,
+  "customer": {
+    "branchId": 301292,
+    "brandPlusLogoURI": "/partner-logo/44167178-PRODUCTS_LOGO-1774630043714.jpg",
+    "contactTelephone": "020 4652 9469",
+    "branchDisplayName": "Kay & Co, London",
+    "branchName": "London",
+    "brandTradingName": "Kay & Co",
+    "branchLandingPageUrl": "/estate-agents/agent/Kay-and-Co/London-301292.html",
+    "development": false,
+    "mediaServerUrl": "https://media.rightmove.co.uk:443",
+    "showReducedProperties": true,
+    "hasBrandPlus": true,
+    "commercial": false,
+    "showOnMap": true,
+    "enhancedListing": false,
+    "buildToRentListing": false,
+    "developmentContent": null,
+    "buildToRent": false,
+    "buildToRentBenefits": [],
+    "updateDate": "2026-08-17T10:42:42Z",
+    "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/44167178-PRODUCTS_LOGO-1774630043714.jpg",
+    "primaryBrandColour": null,
+    "premiumListingFeatures": [
+      "KEY_FEATURES",
+      "VIDEO",
+      "LARGER_LISTING",
+      "MAP"
+    ]
+  },
+  "distance": null,
+  "transactionType": "rent",
+  "productLabel": {
+    "productLabelText": null,
+    "spotlightLabel": false
+  },
+  "commercial": false,
+  "development": false,
+  "residential": true,
+  "students": false,
+  "auction": false,
+  "feesApply": true,
+  "feesApplyText": null,
+  "displaySize": "515 sq. ft.",
+  "showOnMap": true,
+  "propertyUrl": "/properties/96030933#/?channel=RES_LET",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=96030933",
+  "staticMapUrl": null,
+  "channel": "RENT",
+  "firstVisibleDate": "2026-12-01T17:51:27Z",
+  "keywords": [],
+  "tags": [],
+  "keywordMatchType": "no_keyword",
+  "saved": false,
+  "hidden": false,
+  "onlineViewingsAvailable": false,
+  "lozengeModel": {
+    "matchingLozenges": []
+  },
+  "streetView": {
+    "showStreetView": true
+  },
+  "enquiredTimestamp": null,
+  "updateDate": "2026-12-03T09:52:34Z",
+  "enquiryAddedTimestamp": null,
+  "enquiryCalledTimestamp": null,
+  "reviews": null,
+  "keyFeatures": [],
+  "enhancedListing": false,
+  "propertyImages": {
+    "images": [
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1dd118e2a/96030933/1dd118e2aefaaaf979e88f4ae657d08e_max_476x317.jpeg",
+        "url": "property-photo/1dd118e2a/96030933/1dd118e2aefaaaf979e88f4ae657d08e.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/435c032ae/96030933/435c032aef190b00180915c7162447cf_max_476x317.jpeg",
+        "url": "property-photo/435c032ae/96030933/435c032aef190b00180915c7162447cf.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1d53d594d/96030933/1d53d594d72c63389fa7cb27b193f6f3_max_476x317.jpeg",
+        "url": "property-photo/1d53d594d/96030933/1d53d594d72c63389fa7cb27b193f6f3.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4de171e0b/96030933/4de171e0b08734abd343bbda9dbb2b99_max_476x317.jpeg",
+        "url": "property-photo/4de171e0b/96030933/4de171e0b08734abd343bbda9dbb2b99.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/34e9fd112/96030933/34e9fd1120e079e177a65de7328da256_max_476x317.jpeg",
+        "url": "property-photo/34e9fd112/96030933/34e9fd1120e079e177a65de7328da256.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/134858ca6/96030933/134858ca6bf30799b4ef4b81809a0863_max_476x317.jpeg",
+        "url": "property-photo/134858ca6/96030933/134858ca6bf30799b4ef4b81809a0863.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c74b7526d/96030933/c74b7526daf8839b60e6790fd6a726cd_max_476x317.jpeg",
+        "url": "property-photo/c74b7526d/96030933/c74b7526daf8839b60e6790fd6a726cd.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/763370cdd/96030933/763370cdd5cceb694572d430358d11f6_max_476x317.jpeg",
+        "url": "property-photo/763370cdd/96030933/763370cdd5cceb694572d430358d11f6.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b50d65216/96030933/b50d652163784d27f60da07ba19ef729_max_476x317.jpeg",
+        "url": "property-photo/b50d65216/96030933/b50d652163784d27f60da07ba19ef729.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/397fefac3/96030933/397fefac399f4b660106d3775177fe74_max_476x317.jpeg",
+        "url": "property-photo/397fefac3/96030933/397fefac399f4b660106d3775177fe74.jpeg",
+        "caption": null
+      }
+    ],
+    "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1dd118e2a/96030933/1dd118e2aefaaaf979e88f4ae657d08e_max_476x317.jpeg",
+    "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1dd118e2a/96030933/1dd118e2aefaaaf979e88f4ae657d08e_max_296x197.jpeg"
+  },
+  "formattedBranchName": " by Kay & Co, London",
+  "addedOrReduced": "Added on 01/12/2026",
+  "formattedDistance": "",
+  "heading": "",
+  "propertyTypeFullDescription": "1 bedroom apartment",
+  "displayStatus": "",
+  "isRecent": false,
+  "hasBrandPlus": true
+}
