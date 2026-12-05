@@ -1,0 +1,248 @@
+{
+  "source": "rightmove",
+  "scraped_at": "2026-12-05T03:48:59.160322+00:00",
+  "postcode": "N1 1RU",
+  "id": 96117660,
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "numberOfImages": 7,
+  "numberOfFloorplans": 0,
+  "numberOfVirtualTours": 0,
+  "summary": "We are pleased to offer this fantastic high-quality 2nd floor 1 bedroom flat situated in a superb location in Islington and within minutes from Highbury & Islington tube station. The property is offered furnished, neutrally decorated throughout, immaculate condition with wood flooring and luxury ...",
+  "displayAddress": "Upper street, Islington",
+  "countryCode": "GB",
+  "ukCountry": "England",
+  "location": {
+    "latitude": 51.545327,
+    "longitude": -0.103549
+  },
+  "images": [
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b6213c190/96117660/b6213c19083927024f72e5c7d71cb172_max_476x317.png",
+      "url": "property-photo/b6213c190/96117660/b6213c19083927024f72e5c7d71cb172.png",
+      "caption": "Living Room"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/db686d6e6/96117660/db686d6e6d2455e79a93f0108d0450a2_max_476x317.png",
+      "url": "property-photo/db686d6e6/96117660/db686d6e6d2455e79a93f0108d0450a2.png",
+      "caption": "Living Room"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3c339d3de/96117660/3c339d3deb53d760b3857232db83be39_max_476x317.png",
+      "url": "property-photo/3c339d3de/96117660/3c339d3deb53d760b3857232db83be39.png",
+      "caption": "Kitchen"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f5c0fdd04/96117660/f5c0fdd044aed44c053c300967bff0cb_max_476x317.png",
+      "url": "property-photo/f5c0fdd04/96117660/f5c0fdd044aed44c053c300967bff0cb.png",
+      "caption": "Bedroom"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f35a89aea/96117660/f35a89aea7ceba7affea7ab6aa5daaf3_max_476x317.png",
+      "url": "property-photo/f35a89aea/96117660/f35a89aea7ceba7affea7ab6aa5daaf3.png",
+      "caption": "Bathroom"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3923a6c6f/96117660/3923a6c6f051ae363a269aba4c082679_max_476x317.png",
+      "url": "property-photo/3923a6c6f/96117660/3923a6c6f051ae363a269aba4c082679.png",
+      "caption": "Bedroom"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/35c97b29e/96117660/35c97b29ee7e2631502dc012916c587d_max_476x317.png",
+      "url": "property-photo/35c97b29e/96117660/35c97b29ee7e2631502dc012916c587d.png",
+      "caption": "Living Room"
+    }
+  ],
+  "propertySubType": "Flat",
+  "tenure": {
+    "tenureType": null
+  },
+  "letAvailableDate": "2027-02-16T00:00:00Z",
+  "listingUpdate": {
+    "listingUpdateReason": "new",
+    "listingUpdateDate": "2026-12-03T13:15:06Z"
+  },
+  "price": {
+    "amount": 2150,
+    "frequency": "monthly",
+    "currencyCode": "GBP",
+    "displayPrices": [
+      {
+        "displayPrice": "\u00a32,150 pcm",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32.2k"
+      },
+      {
+        "displayPrice": "\u00a3496 pw",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32.2k"
+      }
+    ]
+  },
+  "premiumListing": false,
+  "featuredProperty": false,
+  "commercialSearchProminenceSelected": false,
+  "customer": {
+    "branchId": 237116,
+    "brandPlusLogoURI": "/partner-logo/26177996-PRODUCTS_LOGO-1766068012.jpeg",
+    "contactTelephone": "020 7354 0505",
+    "branchDisplayName": "Living Space Estate Agents, Islington",
+    "branchName": "Islington",
+    "brandTradingName": "Living Space Estate Agents",
+    "branchLandingPageUrl": "/estate-agents/agent/Living-Space-Estate-Agents/Islington-237116.html",
+    "development": false,
+    "mediaServerUrl": "https://media.rightmove.co.uk:443",
+    "showReducedProperties": true,
+    "hasBrandPlus": true,
+    "commercial": false,
+    "showOnMap": true,
+    "enhancedListing": false,
+    "buildToRentListing": false,
+    "developmentContent": null,
+    "buildToRent": false,
+    "buildToRentBenefits": [],
+    "updateDate": "2026-11-01T03:26:28Z",
+    "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/26177996-PRODUCTS_LOGO-1766068012.jpeg",
+    "primaryBrandColour": null,
+    "premiumListingFeatures": [
+      "KEY_FEATURES",
+      "VIDEO",
+      "LARGER_LISTING",
+      "MAP"
+    ]
+  },
+  "distance": null,
+  "transactionType": "rent",
+  "productLabel": {
+    "productLabelText": null,
+    "spotlightLabel": false
+  },
+  "commercial": false,
+  "development": false,
+  "residential": true,
+  "students": false,
+  "auction": false,
+  "feesApply": true,
+  "feesApplyText": null,
+  "displaySize": "",
+  "showOnMap": true,
+  "propertyUrl": "/properties/96117660#/?channel=RES_LET",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=96117660",
+  "staticMapUrl": null,
+  "channel": "RENT",
+  "firstVisibleDate": "2026-12-03T13:08:07Z",
+  "keywords": [],
+  "tags": [],
+  "keywordMatchType": "no_keyword",
+  "saved": false,
+  "hidden": false,
+  "onlineViewingsAvailable": false,
+  "lozengeModel": {
+    "matchingLozenges": []
+  },
+  "streetView": {
+    "showStreetView": true
+  },
+  "enquiredTimestamp": null,
+  "updateDate": "2026-12-03T13:15:06Z",
+  "enquiryAddedTimestamp": null,
+  "enquiryCalledTimestamp": null,
+  "reviews": null,
+  "keyFeatures": [
+    {
+      "order": 1,
+      "description": "Flat - Furnished",
+      "htmlDescription": "Flat - Furnished"
+    },
+    {
+      "order": 2,
+      "description": "1 Bed",
+      "htmlDescription": "1 Bed"
+    },
+    {
+      "order": 3,
+      "description": "1 Bathroom",
+      "htmlDescription": "1 Bathroom"
+    },
+    {
+      "order": 4,
+      "description": "Shower",
+      "htmlDescription": "Shower"
+    },
+    {
+      "order": 5,
+      "description": "Energy Rating : D",
+      "htmlDescription": "Energy Rating : D"
+    },
+    {
+      "order": 6,
+      "description": "No special accessibility",
+      "htmlDescription": "No special accessibility"
+    },
+    {
+      "order": 7,
+      "description": "No Parking",
+      "htmlDescription": "No Parking"
+    },
+    {
+      "order": 8,
+      "description": "Washing Machine",
+      "htmlDescription": "Washing Machine"
+    },
+    {
+      "order": 9,
+      "description": "Gas Central Heating",
+      "htmlDescription": "Gas Central Heating"
+    }
+  ],
+  "enhancedListing": false,
+  "propertyImages": {
+    "images": [
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b6213c190/96117660/b6213c19083927024f72e5c7d71cb172_max_476x317.png",
+        "url": "property-photo/b6213c190/96117660/b6213c19083927024f72e5c7d71cb172.png",
+        "caption": "Living Room"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/db686d6e6/96117660/db686d6e6d2455e79a93f0108d0450a2_max_476x317.png",
+        "url": "property-photo/db686d6e6/96117660/db686d6e6d2455e79a93f0108d0450a2.png",
+        "caption": "Living Room"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3c339d3de/96117660/3c339d3deb53d760b3857232db83be39_max_476x317.png",
+        "url": "property-photo/3c339d3de/96117660/3c339d3deb53d760b3857232db83be39.png",
+        "caption": "Kitchen"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f5c0fdd04/96117660/f5c0fdd044aed44c053c300967bff0cb_max_476x317.png",
+        "url": "property-photo/f5c0fdd04/96117660/f5c0fdd044aed44c053c300967bff0cb.png",
+        "caption": "Bedroom"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f35a89aea/96117660/f35a89aea7ceba7affea7ab6aa5daaf3_max_476x317.png",
+        "url": "property-photo/f35a89aea/96117660/f35a89aea7ceba7affea7ab6aa5daaf3.png",
+        "caption": "Bathroom"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3923a6c6f/96117660/3923a6c6f051ae363a269aba4c082679_max_476x317.png",
+        "url": "property-photo/3923a6c6f/96117660/3923a6c6f051ae363a269aba4c082679.png",
+        "caption": "Bedroom"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/35c97b29e/96117660/35c97b29ee7e2631502dc012916c587d_max_476x317.png",
+        "url": "property-photo/35c97b29e/96117660/35c97b29ee7e2631502dc012916c587d.png",
+        "caption": "Living Room"
+      }
+    ],
+    "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b6213c190/96117660/b6213c19083927024f72e5c7d71cb172_max_476x317.png",
+    "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b6213c190/96117660/b6213c19083927024f72e5c7d71cb172_max_296x197.png"
+  },
+  "formattedBranchName": " by Living Space Estate Agents, Islington",
+  "addedOrReduced": "Added on 03/12/2026",
+  "heading": "",
+  "formattedDistance": "",
+  "propertyTypeFullDescription": "1 bedroom flat",
+  "displayStatus": "",
+  "isRecent": false,
+  "hasBrandPlus": true
+}

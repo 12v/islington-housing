@@ -1,0 +1,248 @@
+{
+  "source": "rightmove",
+  "scraped_at": "2026-12-05T04:31:46.285871+00:00",
+  "postcode": "N1 9LG",
+  "id": 96132792,
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "numberOfImages": 7,
+  "numberOfFloorplans": 1,
+  "numberOfVirtualTours": 0,
+  "summary": "SHORT LET - A unique and characterful warehouse conversion, ideally located just moments from Angel Underground Station and the vibrant amenities of Upper Street. The property boasts contemporary fittings throughout, complemented by impressive south facing views across London, offering stylish ci...",
+  "displayAddress": "Pentonville Road London N1",
+  "countryCode": "GB",
+  "ukCountry": "England",
+  "location": {
+    "latitude": 51.53129,
+    "longitude": -0.11223
+  },
+  "images": [
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7ebda5f2a/96132792/7ebda5f2ab70545d0d8a8d97d01307e7_max_476x317.jpeg",
+      "url": "property-photo/7ebda5f2a/96132792/7ebda5f2ab70545d0d8a8d97d01307e7.jpeg",
+      "caption": "Reception"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2bd9d6991/96132792/2bd9d6991d407e6be2b310b097cd775e_max_476x317.jpeg",
+      "url": "property-photo/2bd9d6991/96132792/2bd9d6991d407e6be2b310b097cd775e.jpeg",
+      "caption": "Reception"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8c784e9c0/96132792/8c784e9c0212ec93a3a1507dcdf66db7_max_476x317.jpeg",
+      "url": "property-photo/8c784e9c0/96132792/8c784e9c0212ec93a3a1507dcdf66db7.jpeg",
+      "caption": "Kitchen"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c05b77461/96132792/c05b77461df9ebe82828303dad77a703_max_476x317.jpeg",
+      "url": "property-photo/c05b77461/96132792/c05b77461df9ebe82828303dad77a703.jpeg",
+      "caption": "Bedroom"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5bbd0a2fd/96132792/5bbd0a2fd1cda70fd7233020a77702da_max_476x317.jpeg",
+      "url": "property-photo/5bbd0a2fd/96132792/5bbd0a2fd1cda70fd7233020a77702da.jpeg",
+      "caption": "Bedroom"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c42c850b9/96132792/c42c850b9a49e74c726531bb926a96ff_max_476x317.jpeg",
+      "url": "property-photo/c42c850b9/96132792/c42c850b9a49e74c726531bb926a96ff.jpeg",
+      "caption": "Shower Room"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/326928cc6/96132792/326928cc6ef576728c6dafd4c2125bd8_max_476x317.jpeg",
+      "url": "property-photo/326928cc6/96132792/326928cc6ef576728c6dafd4c2125bd8.jpeg",
+      "caption": "View"
+    }
+  ],
+  "propertySubType": "Apartment",
+  "tenure": {
+    "tenureType": null
+  },
+  "letAvailableDate": "2026-12-22T00:00:00Z",
+  "listingUpdate": {
+    "listingUpdateReason": "new",
+    "listingUpdateDate": "2026-12-03T18:39:05Z"
+  },
+  "price": {
+    "amount": 2800,
+    "frequency": "monthly",
+    "currencyCode": "GBP",
+    "displayPrices": [
+      {
+        "displayPrice": "\u00a32,800 pcm",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32.8k"
+      },
+      {
+        "displayPrice": "\u00a3646 pw",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32.8k"
+      }
+    ]
+  },
+  "premiumListing": false,
+  "featuredProperty": false,
+  "commercialSearchProminenceSelected": false,
+  "customer": {
+    "branchId": 43763,
+    "brandPlusLogoURI": "/partner-logo/16695795-PRODUCTS_LOGO-1766058375.jpeg",
+    "contactTelephone": "020 3866 5525",
+    "branchDisplayName": "Hamptons, Islington",
+    "branchName": "Islington",
+    "brandTradingName": "Hamptons",
+    "branchLandingPageUrl": "/estate-agents/agent/Hamptons/Islington-43763.html",
+    "development": false,
+    "mediaServerUrl": "https://media.rightmove.co.uk:443",
+    "showReducedProperties": true,
+    "hasBrandPlus": true,
+    "commercial": false,
+    "showOnMap": true,
+    "enhancedListing": false,
+    "buildToRentListing": false,
+    "developmentContent": null,
+    "buildToRent": false,
+    "buildToRentBenefits": [],
+    "updateDate": "2026-09-14T13:45:57Z",
+    "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/16695795-PRODUCTS_LOGO-1766058375.jpeg",
+    "primaryBrandColour": null,
+    "premiumListingFeatures": [
+      "KEY_FEATURES",
+      "VIDEO",
+      "LARGER_LISTING",
+      "MAP"
+    ]
+  },
+  "distance": null,
+  "transactionType": "rent",
+  "productLabel": {
+    "productLabelText": null,
+    "spotlightLabel": false
+  },
+  "commercial": false,
+  "development": false,
+  "residential": true,
+  "students": false,
+  "auction": false,
+  "feesApply": true,
+  "feesApplyText": "Tenancy information\n\nHamptons Fees and Charges in England\n\nPermitted charges in accordance with the Tenant Fee Act 2019 for ASSURED PERIODIC TENANCIES:\nHolding Deposit - Maximum one week s rent (may go on to form part of advance rent)\nFirst month s rent - In advance.\nTenancy Deposit - 5 weeks of agreed rent up to \u00a350k rent per annum or 6 weeks of rent over \u00a350k.\nEarly termination requested by the tenant - A charge not exceeding the financial loss experienced by the landlord.\nLate Rent - Interest charged at 3% above Bank of England base rate, when rent is more than 14 days late.\nLost key or security device - Equivalent to cost incurred.\nChanging the tenancy documents (after the commencement of the tenancy) - \u00a350 inc. VAT.\nNON HOUSING ACT TENANCY fees (not affected by the Tenant Fee Act 2019)\nA Non Housing Act Tenancy is formed when one of the following criteria is in place:\nThe annual rent exceeds \u00a3100,000.\nThe property is occupied by an entity (Company let) rather that an individual.\nThe property is not used as a main or primary home.\nThere is a Resident Landlord.\nTenancy Setup Fee - \u00a3360 inc VAT.\nCheck-in Fee checking into the property and reviewing inventory - Minimum of \u00a3130.80 inc VAT.\nEnhanced Reference Fee   Per Person \u00a360 inc VAT. Per Company \u00a3120 inc VAT\nTenancy Continuation - \u00a3300 inc VAT.\nChange of (Tenant) Householder - \u00a3300 inc VAT.\nEarly Termination Administration - \u00a3300 inc VAT.\nLate payment of rent - Interest will be charged at 3% above the Bank of England base rate.\nGuarantor Referencing Fee - \u00a360 inc VAT per person, \u00a3120 inc vat per company.\nStamp Duty Land Tax Payable on tenancies where the rent exceeds \u00a3125,000\nDuring the tenancy you may expect to pay:\nUtilities (gas, electricity, water)\nCouncil Tax\nBroadband, telephone, television licence\nSubscription to cable/satellite supplier\nInsurance (for your personal and own contents)\nGarden maintenance\nParking permits\n\nPlease note: The Initial Monies will be confirmed and must be paid by debit card or bank transfer. We are unable to accept cash.\nHamptons is a member of Propertymark and your monies are covered by the Propertymark Client Money Protection Scheme and a member of a redress scheme provided by The Property Ombudsman.\n",
+  "displaySize": "1 sq. ft.",
+  "showOnMap": true,
+  "propertyUrl": "/properties/96132792#/?channel=RES_LET",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=96132792",
+  "staticMapUrl": null,
+  "channel": "RENT",
+  "firstVisibleDate": "2026-12-03T18:33:25Z",
+  "keywords": [],
+  "tags": [],
+  "keywordMatchType": "no_keyword",
+  "saved": false,
+  "hidden": false,
+  "onlineViewingsAvailable": false,
+  "lozengeModel": {
+    "matchingLozenges": []
+  },
+  "streetView": {
+    "showStreetView": true
+  },
+  "enquiredTimestamp": null,
+  "updateDate": "2026-12-03T18:39:05Z",
+  "enquiryAddedTimestamp": null,
+  "enquiryCalledTimestamp": null,
+  "reviews": null,
+  "keyFeatures": [
+    {
+      "order": 1,
+      "description": "***AVAILABLE BETWEEN THREE TO SIX MONTHS ONLY***",
+      "htmlDescription": "***AVAILABLE BETWEEN THREE TO SIX MONTHS ONLY***"
+    },
+    {
+      "order": 2,
+      "description": "One Double Bedroom",
+      "htmlDescription": "One Double Bedroom"
+    },
+    {
+      "order": 3,
+      "description": "Modern Bathroom",
+      "htmlDescription": "Modern Bathroom"
+    },
+    {
+      "order": 4,
+      "description": "Warehouse Conversion",
+      "htmlDescription": "Warehouse Conversion"
+    },
+    {
+      "order": 5,
+      "description": "Wood Floors",
+      "htmlDescription": "Wood Floors"
+    },
+    {
+      "order": 6,
+      "description": "Lift Access",
+      "htmlDescription": "Lift Access"
+    },
+    {
+      "order": 7,
+      "description": "Private Juliet Style Balcony",
+      "htmlDescription": "Private Juliet Style Balcony"
+    },
+    {
+      "order": 8,
+      "description": "Bills Included",
+      "htmlDescription": "Bills Included"
+    },
+    {
+      "order": 9,
+      "description": "Council Tax - Band D",
+      "htmlDescription": "Council Tax - Band D"
+    }
+  ],
+  "enhancedListing": false,
+  "propertyImages": {
+    "images": [
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7ebda5f2a/96132792/7ebda5f2ab70545d0d8a8d97d01307e7_max_476x317.jpeg",
+        "url": "property-photo/7ebda5f2a/96132792/7ebda5f2ab70545d0d8a8d97d01307e7.jpeg",
+        "caption": "Reception"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2bd9d6991/96132792/2bd9d6991d407e6be2b310b097cd775e_max_476x317.jpeg",
+        "url": "property-photo/2bd9d6991/96132792/2bd9d6991d407e6be2b310b097cd775e.jpeg",
+        "caption": "Reception"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8c784e9c0/96132792/8c784e9c0212ec93a3a1507dcdf66db7_max_476x317.jpeg",
+        "url": "property-photo/8c784e9c0/96132792/8c784e9c0212ec93a3a1507dcdf66db7.jpeg",
+        "caption": "Kitchen"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c05b77461/96132792/c05b77461df9ebe82828303dad77a703_max_476x317.jpeg",
+        "url": "property-photo/c05b77461/96132792/c05b77461df9ebe82828303dad77a703.jpeg",
+        "caption": "Bedroom"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5bbd0a2fd/96132792/5bbd0a2fd1cda70fd7233020a77702da_max_476x317.jpeg",
+        "url": "property-photo/5bbd0a2fd/96132792/5bbd0a2fd1cda70fd7233020a77702da.jpeg",
+        "caption": "Bedroom"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c42c850b9/96132792/c42c850b9a49e74c726531bb926a96ff_max_476x317.jpeg",
+        "url": "property-photo/c42c850b9/96132792/c42c850b9a49e74c726531bb926a96ff.jpeg",
+        "caption": "Shower Room"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/326928cc6/96132792/326928cc6ef576728c6dafd4c2125bd8_max_476x317.jpeg",
+        "url": "property-photo/326928cc6/96132792/326928cc6ef576728c6dafd4c2125bd8.jpeg",
+        "caption": "View"
+      }
+    ],
+    "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7ebda5f2a/96132792/7ebda5f2ab70545d0d8a8d97d01307e7_max_476x317.jpeg",
+    "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7ebda5f2a/96132792/7ebda5f2ab70545d0d8a8d97d01307e7_max_296x197.jpeg"
+  },
+  "formattedBranchName": " by Hamptons, Islington",
+  "addedOrReduced": "Added on 03/12/2026",
+  "heading": "",
+  "formattedDistance": "",
+  "propertyTypeFullDescription": "1 bedroom apartment",
+  "displayStatus": "",
+  "isRecent": false,
+  "hasBrandPlus": true
+}

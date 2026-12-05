@@ -1,0 +1,268 @@
+{
+  "source": "rightmove",
+  "scraped_at": "2026-12-05T05:34:20.594077+00:00",
+  "postcode": "N4 3FS",
+  "id": 96138078,
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "numberOfImages": 9,
+  "numberOfFloorplans": 1,
+  "numberOfVirtualTours": 2,
+  "summary": "Reference Number: PR222180\nExperience the best of city living in this furnished 1-bedroom, 1-bathroom apartment in Finsbury Park, London. The bright and airy living area is furnished with contemporary pieces, creating a welcoming atmosphere. The modern kitchen is fully equipped with top-of-the-li...",
+  "displayAddress": "Finsbury Park \u2013 1 Bedroom Flat",
+  "countryCode": "GB",
+  "ukCountry": "England",
+  "location": {
+    "latitude": 51.564421,
+    "longitude": -0.107755
+  },
+  "images": [
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/30a5d8040/96138078/30a5d8040fc7ec03efb467cca8ceff75_max_476x317.jpeg",
+      "url": "property-photo/30a5d8040/96138078/30a5d8040fc7ec03efb467cca8ceff75.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1d1ce672f/96138078/1d1ce672f84f3baf2f57bc9861ef8143_max_476x317.jpeg",
+      "url": "property-photo/1d1ce672f/96138078/1d1ce672f84f3baf2f57bc9861ef8143.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/675c60581/96138078/675c6058177baaa157331a9c65889578_max_476x317.jpeg",
+      "url": "property-photo/675c60581/96138078/675c6058177baaa157331a9c65889578.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/cc27a2abf/96138078/cc27a2abfccd41f7c0d2ae0e54337a43_max_476x317.jpeg",
+      "url": "property-photo/cc27a2abf/96138078/cc27a2abfccd41f7c0d2ae0e54337a43.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/15795208a/96138078/15795208aa0befbcc98b81362d972fa8_max_476x317.jpeg",
+      "url": "property-photo/15795208a/96138078/15795208aa0befbcc98b81362d972fa8.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a3db1a4a5/96138078/a3db1a4a570322f6840c0d9ff30c2a15_max_476x317.jpeg",
+      "url": "property-photo/a3db1a4a5/96138078/a3db1a4a570322f6840c0d9ff30c2a15.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8116391e9/96138078/8116391e950705e1749054e3264b51d5_max_476x317.jpeg",
+      "url": "property-photo/8116391e9/96138078/8116391e950705e1749054e3264b51d5.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2f3c5fa1d/96138078/2f3c5fa1dc454d4b856e4e756f1396ca_max_476x317.jpeg",
+      "url": "property-photo/2f3c5fa1d/96138078/2f3c5fa1dc454d4b856e4e756f1396ca.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/527de4c2c/96138078/527de4c2c0408f523982c0eae30b3788_max_476x317.jpeg",
+      "url": "property-photo/527de4c2c/96138078/527de4c2c0408f523982c0eae30b3788.jpeg",
+      "caption": null
+    }
+  ],
+  "propertySubType": "Flat",
+  "tenure": {
+    "tenureType": null
+  },
+  "letAvailableDate": "2026-12-07T00:00:00Z",
+  "listingUpdate": {
+    "listingUpdateReason": "new",
+    "listingUpdateDate": "2026-12-04T08:16:04Z"
+  },
+  "price": {
+    "amount": 554,
+    "frequency": "weekly",
+    "currencyCode": "GBP",
+    "displayPrices": [
+      {
+        "displayPrice": "\u00a32,401 pcm",
+        "displayPriceQualifier": "Guide Price",
+        "abbreviatedPrice": "\u00a32.4k"
+      },
+      {
+        "displayPrice": "\u00a3554 pw",
+        "displayPriceQualifier": "Guide Price",
+        "abbreviatedPrice": "\u00a3554"
+      }
+    ]
+  },
+  "premiumListing": false,
+  "featuredProperty": false,
+  "commercialSearchProminenceSelected": false,
+  "customer": {
+    "branchId": 146147,
+    "brandPlusLogoURI": "/partner-logo/16044269-PRODUCTS_LOGO-1766056454.jpeg",
+    "contactTelephone": "01233 542798",
+    "branchDisplayName": "RentLondonFlat.com, London",
+    "branchName": "London",
+    "brandTradingName": "RentLondonFlat.com",
+    "branchLandingPageUrl": "/estate-agents/agent/RentLondonFlatcom/London-146147.html",
+    "development": false,
+    "mediaServerUrl": "https://media.rightmove.co.uk:443",
+    "showReducedProperties": true,
+    "hasBrandPlus": true,
+    "commercial": false,
+    "showOnMap": true,
+    "enhancedListing": false,
+    "buildToRentListing": false,
+    "developmentContent": null,
+    "buildToRent": false,
+    "buildToRentBenefits": [],
+    "updateDate": "2026-11-02T16:01:30Z",
+    "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/16044269-PRODUCTS_LOGO-1766056454.jpeg",
+    "primaryBrandColour": null,
+    "premiumListingFeatures": [
+      "KEY_FEATURES",
+      "VIDEO",
+      "LARGER_LISTING",
+      "MAP"
+    ]
+  },
+  "distance": null,
+  "transactionType": "rent",
+  "productLabel": {
+    "productLabelText": null,
+    "spotlightLabel": false
+  },
+  "commercial": false,
+  "development": false,
+  "residential": true,
+  "students": false,
+  "auction": false,
+  "feesApply": true,
+  "feesApplyText": null,
+  "displaySize": "",
+  "showOnMap": true,
+  "propertyUrl": "/properties/96138078#/?channel=RES_LET",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=96138078",
+  "staticMapUrl": null,
+  "channel": "RENT",
+  "firstVisibleDate": "2026-12-04T08:15:24Z",
+  "keywords": [],
+  "tags": [],
+  "keywordMatchType": "no_keyword",
+  "saved": false,
+  "hidden": false,
+  "onlineViewingsAvailable": false,
+  "lozengeModel": {
+    "matchingLozenges": []
+  },
+  "streetView": {
+    "showStreetView": true
+  },
+  "enquiredTimestamp": null,
+  "updateDate": "2026-12-05T05:30:29Z",
+  "enquiryAddedTimestamp": null,
+  "enquiryCalledTimestamp": null,
+  "reviews": null,
+  "keyFeatures": [
+    {
+      "order": 1,
+      "description": "Concierge Service",
+      "htmlDescription": "Concierge Service"
+    },
+    {
+      "order": 2,
+      "description": "Floor to Ceiling Windows",
+      "htmlDescription": "Floor to Ceiling Windows"
+    },
+    {
+      "order": 3,
+      "description": "Private balcony",
+      "htmlDescription": "Private balcony"
+    },
+    {
+      "order": 4,
+      "description": "Residents lounge",
+      "htmlDescription": "Residents lounge"
+    },
+    {
+      "order": 5,
+      "description": "Communal rooftop gardens",
+      "htmlDescription": "Communal rooftop gardens"
+    },
+    {
+      "order": 6,
+      "description": "Splendid local amenities",
+      "htmlDescription": "Splendid local amenities"
+    },
+    {
+      "order": 7,
+      "description": "Excellent transport links",
+      "htmlDescription": "Excellent transport links"
+    }
+  ],
+  "virtualTours": [
+    {
+      "url": "https://youtu.be/dsKZvjCLG5Y",
+      "provider": "YOUTUBE"
+    },
+    {
+      "url": "https://tour.giraffe360.com/00117cb444e3493f8b07d9cd43331321/",
+      "provider": "OTHER"
+    }
+  ],
+  "enhancedListing": false,
+  "propertyImages": {
+    "images": [
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/30a5d8040/96138078/30a5d8040fc7ec03efb467cca8ceff75_max_476x317.jpeg",
+        "url": "property-photo/30a5d8040/96138078/30a5d8040fc7ec03efb467cca8ceff75.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1d1ce672f/96138078/1d1ce672f84f3baf2f57bc9861ef8143_max_476x317.jpeg",
+        "url": "property-photo/1d1ce672f/96138078/1d1ce672f84f3baf2f57bc9861ef8143.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/675c60581/96138078/675c6058177baaa157331a9c65889578_max_476x317.jpeg",
+        "url": "property-photo/675c60581/96138078/675c6058177baaa157331a9c65889578.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/cc27a2abf/96138078/cc27a2abfccd41f7c0d2ae0e54337a43_max_476x317.jpeg",
+        "url": "property-photo/cc27a2abf/96138078/cc27a2abfccd41f7c0d2ae0e54337a43.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/15795208a/96138078/15795208aa0befbcc98b81362d972fa8_max_476x317.jpeg",
+        "url": "property-photo/15795208a/96138078/15795208aa0befbcc98b81362d972fa8.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a3db1a4a5/96138078/a3db1a4a570322f6840c0d9ff30c2a15_max_476x317.jpeg",
+        "url": "property-photo/a3db1a4a5/96138078/a3db1a4a570322f6840c0d9ff30c2a15.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8116391e9/96138078/8116391e950705e1749054e3264b51d5_max_476x317.jpeg",
+        "url": "property-photo/8116391e9/96138078/8116391e950705e1749054e3264b51d5.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2f3c5fa1d/96138078/2f3c5fa1dc454d4b856e4e756f1396ca_max_476x317.jpeg",
+        "url": "property-photo/2f3c5fa1d/96138078/2f3c5fa1dc454d4b856e4e756f1396ca.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/527de4c2c/96138078/527de4c2c0408f523982c0eae30b3788_max_476x317.jpeg",
+        "url": "property-photo/527de4c2c/96138078/527de4c2c0408f523982c0eae30b3788.jpeg",
+        "caption": null
+      }
+    ],
+    "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/30a5d8040/96138078/30a5d8040fc7ec03efb467cca8ceff75_max_476x317.jpeg",
+    "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/30a5d8040/96138078/30a5d8040fc7ec03efb467cca8ceff75_max_296x197.jpeg"
+  },
+  "formattedBranchName": " by RentLondonFlat.com, London",
+  "addedOrReduced": "Added yesterday",
+  "heading": "",
+  "formattedDistance": "",
+  "propertyTypeFullDescription": "1 bedroom flat",
+  "displayStatus": "",
+  "isRecent": true,
+  "hasBrandPlus": true
+}
