@@ -1,0 +1,213 @@
+{
+  "source": "rightmove",
+  "scraped_at": "2026-12-06T05:13:01.559508+00:00",
+  "postcode": "N7 0NH",
+  "id": 96151902,
+  "bedrooms": 0,
+  "bathrooms": 1,
+  "numberOfImages": 5,
+  "numberOfFloorplans": 0,
+  "numberOfVirtualTours": 0,
+  "summary": "A well-proportioned one-bedroom flat in Holloway N7, featuring an open-plan reception and dining area, fitted kitchen with dishwasher, double bedroom and tiled bathroom with bath and shower. Conveniently located for Holloway Road, Caledonian Road and Tufnell Park stations, shops and local amenities.",
+  "displayAddress": "5 Cardwell Terrace, London, London, London, N7",
+  "countryCode": "GB",
+  "ukCountry": "England",
+  "location": {
+    "latitude": 51.556154,
+    "longitude": -0.123504
+  },
+  "images": [
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/61160fcf5/96151902/61160fcf512365c608f7a3119cc0dd67_max_476x317.jpeg",
+      "url": "property-photo/61160fcf5/96151902/61160fcf512365c608f7a3119cc0dd67.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/05a42d6bc/96151902/05a42d6bc85a4b90ebd132987091dd06_max_476x317.jpeg",
+      "url": "property-photo/05a42d6bc/96151902/05a42d6bc85a4b90ebd132987091dd06.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c55629b70/96151902/c55629b70a2baa80f603e4f4b3f85f0a_max_476x317.jpeg",
+      "url": "property-photo/c55629b70/96151902/c55629b70a2baa80f603e4f4b3f85f0a.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/71930f179/96151902/71930f17957b811bb26f0325401799d4_max_476x317.jpeg",
+      "url": "property-photo/71930f179/96151902/71930f17957b811bb26f0325401799d4.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f4448fe53/96151902/f4448fe536fe14b9490f5633fc6738cc_max_476x317.jpeg",
+      "url": "property-photo/f4448fe53/96151902/f4448fe536fe14b9490f5633fc6738cc.jpeg",
+      "caption": null
+    }
+  ],
+  "propertySubType": "Flat",
+  "tenure": {
+    "tenureType": null
+  },
+  "letAvailableDate": "2027-01-22T00:00:00Z",
+  "listingUpdate": {
+    "listingUpdateReason": "new",
+    "listingUpdateDate": "2026-12-04T13:29:06Z"
+  },
+  "price": {
+    "amount": 1700,
+    "frequency": "monthly",
+    "currencyCode": "GBP",
+    "displayPrices": [
+      {
+        "displayPrice": "\u00a31,700 pcm",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a31.7k"
+      },
+      {
+        "displayPrice": "\u00a3392 pw",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a31.7k"
+      }
+    ]
+  },
+  "premiumListing": false,
+  "featuredProperty": false,
+  "commercialSearchProminenceSelected": false,
+  "customer": {
+    "branchId": 122383,
+    "brandPlusLogoURI": "/partner-logo/15252544-PRODUCTS_LOGO-1766063239.jpeg",
+    "contactTelephone": "020 4634 9740",
+    "branchDisplayName": "Chris Anthony Estates, London",
+    "branchName": "London",
+    "brandTradingName": "Chris Anthony Estates",
+    "branchLandingPageUrl": "/estate-agents/agent/Chris-Anthony-Estates/London-122383.html",
+    "development": false,
+    "mediaServerUrl": "https://media.rightmove.co.uk:443",
+    "showReducedProperties": true,
+    "hasBrandPlus": true,
+    "commercial": false,
+    "showOnMap": true,
+    "enhancedListing": false,
+    "buildToRentListing": false,
+    "developmentContent": null,
+    "buildToRent": false,
+    "buildToRentBenefits": [],
+    "updateDate": "2026-12-01T05:15:29Z",
+    "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/15252544-PRODUCTS_LOGO-1766063239.jpeg",
+    "primaryBrandColour": null,
+    "premiumListingFeatures": [
+      "KEY_FEATURES",
+      "VIDEO",
+      "LARGER_LISTING",
+      "MAP"
+    ]
+  },
+  "distance": null,
+  "transactionType": "rent",
+  "productLabel": {
+    "productLabelText": null,
+    "spotlightLabel": false
+  },
+  "commercial": false,
+  "development": false,
+  "residential": true,
+  "students": false,
+  "auction": false,
+  "feesApply": true,
+  "feesApplyText": ".",
+  "displaySize": "",
+  "showOnMap": true,
+  "propertyUrl": "/properties/96151902#/?channel=RES_LET",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=96151902",
+  "staticMapUrl": null,
+  "channel": "RENT",
+  "firstVisibleDate": "2026-12-04T13:24:02Z",
+  "keywords": [],
+  "tags": [],
+  "keywordMatchType": "no_keyword",
+  "saved": false,
+  "hidden": false,
+  "onlineViewingsAvailable": false,
+  "lozengeModel": {
+    "matchingLozenges": []
+  },
+  "streetView": {
+    "showStreetView": true
+  },
+  "enquiredTimestamp": null,
+  "updateDate": "2026-12-04T13:29:06Z",
+  "enquiryAddedTimestamp": null,
+  "enquiryCalledTimestamp": null,
+  "reviews": null,
+  "keyFeatures": [
+    {
+      "order": 1,
+      "description": "Fully Furnished",
+      "htmlDescription": "Fully Furnished"
+    },
+    {
+      "order": 2,
+      "description": "Shops and amenities nearby",
+      "htmlDescription": "Shops and amenities nearby"
+    },
+    {
+      "order": 3,
+      "description": "Fitted Kitchen",
+      "htmlDescription": "Fitted Kitchen"
+    },
+    {
+      "order": 4,
+      "description": "Un-Furnished",
+      "htmlDescription": "Un-Furnished"
+    },
+    {
+      "order": 5,
+      "description": "Double glazing",
+      "htmlDescription": "Double glazing"
+    },
+    {
+      "order": 6,
+      "description": "Close to public transport",
+      "htmlDescription": "Close to public transport"
+    }
+  ],
+  "enhancedListing": false,
+  "propertyImages": {
+    "images": [
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/61160fcf5/96151902/61160fcf512365c608f7a3119cc0dd67_max_476x317.jpeg",
+        "url": "property-photo/61160fcf5/96151902/61160fcf512365c608f7a3119cc0dd67.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/05a42d6bc/96151902/05a42d6bc85a4b90ebd132987091dd06_max_476x317.jpeg",
+        "url": "property-photo/05a42d6bc/96151902/05a42d6bc85a4b90ebd132987091dd06.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c55629b70/96151902/c55629b70a2baa80f603e4f4b3f85f0a_max_476x317.jpeg",
+        "url": "property-photo/c55629b70/96151902/c55629b70a2baa80f603e4f4b3f85f0a.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/71930f179/96151902/71930f17957b811bb26f0325401799d4_max_476x317.jpeg",
+        "url": "property-photo/71930f179/96151902/71930f17957b811bb26f0325401799d4.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f4448fe53/96151902/f4448fe536fe14b9490f5633fc6738cc_max_476x317.jpeg",
+        "url": "property-photo/f4448fe53/96151902/f4448fe536fe14b9490f5633fc6738cc.jpeg",
+        "caption": null
+      }
+    ],
+    "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/61160fcf5/96151902/61160fcf512365c608f7a3119cc0dd67_max_476x317.jpeg",
+    "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/61160fcf5/96151902/61160fcf512365c608f7a3119cc0dd67_max_296x197.jpeg"
+  },
+  "formattedBranchName": " by Chris Anthony Estates, London",
+  "addedOrReduced": "Added on 04/12/2026",
+  "formattedDistance": "",
+  "heading": "",
+  "propertyTypeFullDescription": "Studio flat",
+  "displayStatus": "",
+  "isRecent": false,
+  "hasBrandPlus": true
+}
