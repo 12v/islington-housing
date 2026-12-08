@@ -1,0 +1,253 @@
+{
+  "source": "rightmove",
+  "scraped_at": "2026-12-08T10:13:47.570494+00:00",
+  "postcode": "N6 5YW",
+  "id": 96196029,
+  "bedrooms": 2,
+  "bathrooms": 1,
+  "numberOfImages": 9,
+  "numberOfFloorplans": 1,
+  "numberOfVirtualTours": 0,
+  "summary": "A bright and spacious two bedroom apartment within a sought after gated development in Highgate, featuring a private balcony, separate kitchen, residents only indoor swimming pool and underground parking. Ideally located for Highgate Village and both Highgate and Archway Underground stations.",
+  "displayAddress": "Thornbury House, Thornbury Square, N6",
+  "countryCode": "GB",
+  "ukCountry": "England",
+  "location": {
+    "latitude": 51.569381,
+    "longitude": -0.139623
+  },
+  "images": [
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/79371a644/96196029/79371a6442097de56cc46e154843dce4_max_476x317.jpeg",
+      "url": "property-photo/79371a644/96196029/79371a6442097de56cc46e154843dce4.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/62f360cd1/96196029/62f360cd15977508e4a1f80f7a31fddd_max_476x317.jpeg",
+      "url": "property-photo/62f360cd1/96196029/62f360cd15977508e4a1f80f7a31fddd.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2692ae70c/96196029/2692ae70ce1aae869e09582c46055837_max_476x317.jpeg",
+      "url": "property-photo/2692ae70c/96196029/2692ae70ce1aae869e09582c46055837.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/9869e2459/96196029/9869e2459b5f512863df7f3dec91b996_max_476x317.jpeg",
+      "url": "property-photo/9869e2459/96196029/9869e2459b5f512863df7f3dec91b996.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d8d59b6e8/96196029/d8d59b6e87f0b1473e32e70e4c06d494_max_476x317.jpeg",
+      "url": "property-photo/d8d59b6e8/96196029/d8d59b6e87f0b1473e32e70e4c06d494.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/432beaef6/96196029/432beaef645eaedfbc2f366fcc832fcf_max_476x317.jpeg",
+      "url": "property-photo/432beaef6/96196029/432beaef645eaedfbc2f366fcc832fcf.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/654324e40/96196029/654324e40609367f3aae129e7a14c285_max_476x317.jpeg",
+      "url": "property-photo/654324e40/96196029/654324e40609367f3aae129e7a14c285.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bf4230473/96196029/bf4230473ed96e284a3d33dbfa0c3f57_max_476x317.jpeg",
+      "url": "property-photo/bf4230473/96196029/bf4230473ed96e284a3d33dbfa0c3f57.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6dee79d0b/96196029/6dee79d0bf066ed2868a59ebfe36ca1e_max_476x317.jpeg",
+      "url": "property-photo/6dee79d0b/96196029/6dee79d0bf066ed2868a59ebfe36ca1e.jpeg",
+      "caption": null
+    }
+  ],
+  "propertySubType": "Apartment",
+  "tenure": {
+    "tenureType": null
+  },
+  "letAvailableDate": "2027-01-30T00:00:00Z",
+  "listingUpdate": {
+    "listingUpdateReason": "new",
+    "listingUpdateDate": "2026-12-07T10:55:05Z"
+  },
+  "price": {
+    "amount": 2500,
+    "frequency": "monthly",
+    "currencyCode": "GBP",
+    "displayPrices": [
+      {
+        "displayPrice": "\u00a32,500 pcm",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32.5k"
+      },
+      {
+        "displayPrice": "\u00a3577 pw",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32.5k"
+      }
+    ]
+  },
+  "premiumListing": true,
+  "featuredProperty": false,
+  "commercialSearchProminenceSelected": false,
+  "customer": {
+    "branchId": 66943,
+    "brandPlusLogoURI": "/partner-logo/7383664-LOGO-1765821444.jpeg",
+    "contactTelephone": "020 3910 6068",
+    "branchDisplayName": "Taylor Gibbs, Highgate",
+    "branchName": "Highgate",
+    "brandTradingName": "Taylor Gibbs",
+    "branchLandingPageUrl": "/estate-agents/agent/Taylor-Gibbs/Highgate-66943.html",
+    "development": false,
+    "mediaServerUrl": "https://media.rightmove.co.uk:443",
+    "showReducedProperties": true,
+    "hasBrandPlus": true,
+    "commercial": false,
+    "showOnMap": true,
+    "enhancedListing": false,
+    "buildToRentListing": false,
+    "developmentContent": null,
+    "buildToRent": false,
+    "buildToRentBenefits": [],
+    "updateDate": "2026-06-18T17:24:36Z",
+    "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/7383664-LOGO-1765821444.jpeg",
+    "primaryBrandColour": null,
+    "premiumListingFeatures": [
+      "KEY_FEATURES",
+      "VIDEO",
+      "LARGER_LISTING",
+      "MAP"
+    ]
+  },
+  "distance": null,
+  "transactionType": "rent",
+  "productLabel": {
+    "productLabelText": "Premium Listing",
+    "spotlightLabel": false
+  },
+  "commercial": false,
+  "development": false,
+  "residential": true,
+  "students": false,
+  "auction": false,
+  "feesApply": true,
+  "feesApplyText": "The following are permitted payments which we may request from you:<br /><br />a) The rent<br />b) A refundable tenancy deposit (reserved for any damages or defaults on the part of the tenant) capped at no more than five weeks' rent where the annual rent is less than \u00a350,000, or six weeks' rent where the total annual rent is \u00a350,000 or above<br />c) A refundable holding deposit (to reserve a property) capped at no more than one week's rent<br />d) Payments to change the tenancy when requested by the tenant, capped at \u00a350, or reasonable costs incurred if higher<br />e) Payments associated with early termination of the tenancy, when requested by the tenant<br />f) Payments in respect of utilities, communication services, TV licence and council tax; and<br />g) A default fee for late payment of rent and replacement of a lost key/security device, where required under a tenancy agreement<br /><br />Please call us if you wish to discuss this further.<br /><br />Redress scheme provided by: The Property Ombudsman (D01216)<br />Client Money Protection provided by: Property Mark (C0003831)",
+  "displaySize": "710 sq. ft.",
+  "showOnMap": true,
+  "propertyUrl": "/properties/96196029#/?channel=RES_LET",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=96196029",
+  "staticMapUrl": null,
+  "channel": "RENT",
+  "firstVisibleDate": "2026-12-07T10:49:18Z",
+  "keywords": [],
+  "tags": [],
+  "keywordMatchType": "no_keyword",
+  "saved": false,
+  "hidden": false,
+  "onlineViewingsAvailable": false,
+  "lozengeModel": {
+    "matchingLozenges": []
+  },
+  "streetView": {
+    "showStreetView": true
+  },
+  "enquiredTimestamp": null,
+  "updateDate": "2026-12-08T05:33:50Z",
+  "enquiryAddedTimestamp": null,
+  "enquiryCalledTimestamp": null,
+  "reviews": null,
+  "keyFeatures": [
+    {
+      "order": 1,
+      "description": "Gated Development",
+      "htmlDescription": "Gated Development"
+    },
+    {
+      "order": 2,
+      "description": "Swimming Pool",
+      "htmlDescription": "Swimming Pool"
+    },
+    {
+      "order": 3,
+      "description": "Private balcony",
+      "htmlDescription": "Private balcony"
+    },
+    {
+      "order": 4,
+      "description": "Underground Parking Space",
+      "htmlDescription": "Underground Parking Space"
+    },
+    {
+      "order": 5,
+      "description": "Purpose Built Flat",
+      "htmlDescription": "Purpose Built Flat"
+    },
+    {
+      "order": 6,
+      "description": "Wooden Floors Throughout",
+      "htmlDescription": "Wooden Floors Throughout"
+    }
+  ],
+  "enhancedListing": false,
+  "propertyImages": {
+    "images": [
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/79371a644/96196029/79371a6442097de56cc46e154843dce4_max_476x317.jpeg",
+        "url": "property-photo/79371a644/96196029/79371a6442097de56cc46e154843dce4.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/62f360cd1/96196029/62f360cd15977508e4a1f80f7a31fddd_max_476x317.jpeg",
+        "url": "property-photo/62f360cd1/96196029/62f360cd15977508e4a1f80f7a31fddd.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2692ae70c/96196029/2692ae70ce1aae869e09582c46055837_max_476x317.jpeg",
+        "url": "property-photo/2692ae70c/96196029/2692ae70ce1aae869e09582c46055837.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/9869e2459/96196029/9869e2459b5f512863df7f3dec91b996_max_476x317.jpeg",
+        "url": "property-photo/9869e2459/96196029/9869e2459b5f512863df7f3dec91b996.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d8d59b6e8/96196029/d8d59b6e87f0b1473e32e70e4c06d494_max_476x317.jpeg",
+        "url": "property-photo/d8d59b6e8/96196029/d8d59b6e87f0b1473e32e70e4c06d494.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/432beaef6/96196029/432beaef645eaedfbc2f366fcc832fcf_max_476x317.jpeg",
+        "url": "property-photo/432beaef6/96196029/432beaef645eaedfbc2f366fcc832fcf.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/654324e40/96196029/654324e40609367f3aae129e7a14c285_max_476x317.jpeg",
+        "url": "property-photo/654324e40/96196029/654324e40609367f3aae129e7a14c285.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bf4230473/96196029/bf4230473ed96e284a3d33dbfa0c3f57_max_476x317.jpeg",
+        "url": "property-photo/bf4230473/96196029/bf4230473ed96e284a3d33dbfa0c3f57.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6dee79d0b/96196029/6dee79d0bf066ed2868a59ebfe36ca1e_max_476x317.jpeg",
+        "url": "property-photo/6dee79d0b/96196029/6dee79d0bf066ed2868a59ebfe36ca1e.jpeg",
+        "caption": null
+      }
+    ],
+    "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/79371a644/96196029/79371a6442097de56cc46e154843dce4_max_476x317.jpeg",
+    "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/79371a644/96196029/79371a6442097de56cc46e154843dce4_max_296x197.jpeg"
+  },
+  "formattedBranchName": " by Taylor Gibbs, Highgate",
+  "addedOrReduced": "Added yesterday",
+  "formattedDistance": "",
+  "heading": "",
+  "propertyTypeFullDescription": "2 bedroom apartment",
+  "displayStatus": "",
+  "isRecent": true,
+  "hasBrandPlus": true
+}
