@@ -1,0 +1,193 @@
+{
+  "source": "rightmove",
+  "scraped_at": "2026-12-09T08:25:44.430251+00:00",
+  "postcode": "N7 7BW",
+  "id": 96217008,
+  "bedrooms": 0,
+  "bathrooms": 1,
+  "numberOfImages": 5,
+  "numberOfFloorplans": 0,
+  "numberOfVirtualTours": 0,
+  "summary": "Very nice studio flat, within 4 minutes walk to Holloway Road Station Tube Station (Piccadilly line), available Immedaitely, tiled shower room with wc.",
+  "displayAddress": "Benwell Road, Islington, London",
+  "countryCode": "GB",
+  "ukCountry": "England",
+  "location": {
+    "latitude": 51.552852,
+    "longitude": -0.109979
+  },
+  "images": [
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/25d4efba8/96217008/25d4efba883a278b6fdff0431407957e_max_476x317.jpeg",
+      "url": "property-photo/25d4efba8/96217008/25d4efba883a278b6fdff0431407957e.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c609390e0/96217008/c609390e021378cfad940a8000f43cce_max_476x317.jpeg",
+      "url": "property-photo/c609390e0/96217008/c609390e021378cfad940a8000f43cce.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/21d9175c4/96217008/21d9175c4de9f44886e24d600ceee5e4_max_476x317.jpeg",
+      "url": "property-photo/21d9175c4/96217008/21d9175c4de9f44886e24d600ceee5e4.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0159a452d/96217008/0159a452d181ec556e60f1601b5ff792_max_476x317.jpeg",
+      "url": "property-photo/0159a452d/96217008/0159a452d181ec556e60f1601b5ff792.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5567bac3d/96217008/5567bac3df7325a6401cc9625c3920fd_max_476x317.jpeg",
+      "url": "property-photo/5567bac3d/96217008/5567bac3df7325a6401cc9625c3920fd.jpeg",
+      "caption": null
+    }
+  ],
+  "propertySubType": "Studio",
+  "tenure": {
+    "tenureType": null
+  },
+  "letAvailableDate": "2026-12-07T00:00:00Z",
+  "listingUpdate": {
+    "listingUpdateReason": "price_reduced",
+    "listingUpdateDate": "2026-12-07T15:44:09Z"
+  },
+  "price": {
+    "amount": 1000,
+    "frequency": "monthly",
+    "currencyCode": "GBP",
+    "displayPrices": [
+      {
+        "displayPrice": "\u00a31,000 pcm",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a31k"
+      },
+      {
+        "displayPrice": "\u00a3231 pw",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a31k"
+      }
+    ]
+  },
+  "premiumListing": false,
+  "featuredProperty": false,
+  "commercialSearchProminenceSelected": false,
+  "customer": {
+    "branchId": 141884,
+    "brandPlusLogoURI": "/partner-logo/15647390-PRODUCTS_LOGO-1766057207.png",
+    "contactTelephone": "020 3906 8972",
+    "branchDisplayName": "Live London Estates, Golders Green",
+    "branchName": "Golders Green",
+    "brandTradingName": "Live London Estates",
+    "branchLandingPageUrl": "/estate-agents/agent/Live-London-Estates/Golders-Green-141884.html",
+    "development": false,
+    "mediaServerUrl": "https://media.rightmove.co.uk:443",
+    "showReducedProperties": true,
+    "hasBrandPlus": true,
+    "commercial": false,
+    "showOnMap": true,
+    "enhancedListing": false,
+    "buildToRentListing": false,
+    "developmentContent": null,
+    "buildToRent": false,
+    "buildToRentBenefits": [],
+    "updateDate": "2026-10-01T09:18:11Z",
+    "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/15647390-PRODUCTS_LOGO-1766057207.png",
+    "primaryBrandColour": null,
+    "premiumListingFeatures": [
+      "KEY_FEATURES",
+      "VIDEO",
+      "LARGER_LISTING",
+      "MAP"
+    ]
+  },
+  "distance": null,
+  "transactionType": "rent",
+  "productLabel": {
+    "productLabelText": null,
+    "spotlightLabel": false
+  },
+  "commercial": false,
+  "development": false,
+  "residential": true,
+  "students": false,
+  "auction": false,
+  "feesApply": true,
+  "feesApplyText": "Client Money Protect\nThe Property Ombudsman",
+  "displaySize": "",
+  "showOnMap": true,
+  "propertyUrl": "/properties/96217008#/?channel=RES_LET",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=96217008",
+  "staticMapUrl": null,
+  "channel": "RENT",
+  "firstVisibleDate": "2026-12-07T15:39:03Z",
+  "keywords": [],
+  "tags": [],
+  "keywordMatchType": "no_keyword",
+  "saved": false,
+  "hidden": false,
+  "onlineViewingsAvailable": false,
+  "lozengeModel": {
+    "matchingLozenges": []
+  },
+  "streetView": {
+    "showStreetView": true
+  },
+  "enquiredTimestamp": null,
+  "updateDate": "2026-12-07T15:44:09Z",
+  "enquiryAddedTimestamp": null,
+  "enquiryCalledTimestamp": null,
+  "reviews": null,
+  "keyFeatures": [
+    {
+      "order": 1,
+      "description": "Prime Location",
+      "htmlDescription": "Prime Location"
+    },
+    {
+      "order": 2,
+      "description": "Great Transport Links",
+      "htmlDescription": "Great Transport Links"
+    }
+  ],
+  "enhancedListing": false,
+  "propertyImages": {
+    "images": [
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/25d4efba8/96217008/25d4efba883a278b6fdff0431407957e_max_476x317.jpeg",
+        "url": "property-photo/25d4efba8/96217008/25d4efba883a278b6fdff0431407957e.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c609390e0/96217008/c609390e021378cfad940a8000f43cce_max_476x317.jpeg",
+        "url": "property-photo/c609390e0/96217008/c609390e021378cfad940a8000f43cce.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/21d9175c4/96217008/21d9175c4de9f44886e24d600ceee5e4_max_476x317.jpeg",
+        "url": "property-photo/21d9175c4/96217008/21d9175c4de9f44886e24d600ceee5e4.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0159a452d/96217008/0159a452d181ec556e60f1601b5ff792_max_476x317.jpeg",
+        "url": "property-photo/0159a452d/96217008/0159a452d181ec556e60f1601b5ff792.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5567bac3d/96217008/5567bac3df7325a6401cc9625c3920fd_max_476x317.jpeg",
+        "url": "property-photo/5567bac3d/96217008/5567bac3df7325a6401cc9625c3920fd.jpeg",
+        "caption": null
+      }
+    ],
+    "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/25d4efba8/96217008/25d4efba883a278b6fdff0431407957e_max_476x317.jpeg",
+    "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/25d4efba8/96217008/25d4efba883a278b6fdff0431407957e_max_296x197.jpeg"
+  },
+  "formattedBranchName": " by Live London Estates, Golders Green",
+  "addedOrReduced": "Reduced on 07/12/2026",
+  "formattedDistance": "",
+  "heading": "",
+  "propertyTypeFullDescription": "Studio flat",
+  "displayStatus": "",
+  "isRecent": false,
+  "hasBrandPlus": true
+}

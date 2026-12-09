@@ -1,0 +1,224 @@
+{
+  "source": "rightmove",
+  "scraped_at": "2026-12-09T06:55:19.051007+00:00",
+  "postcode": "N19 3HF",
+  "id": 96262923,
+  "bedrooms": 2,
+  "bathrooms": 1,
+  "numberOfImages": 6,
+  "numberOfFloorplans": 0,
+  "numberOfVirtualTours": 1,
+  "summary": "A well-presented 2 double bedroom 1st floor conversion with a spacious pen plan reception, fitted modern kitchen, bathroom & own rear terrace. Offered in good decorative condition with neutral d\u00e9cor, good natural light, wood flooring, high ceilings & sash windows.",
+  "displayAddress": "Fairbridge Road, Archway, N19",
+  "countryCode": "GB",
+  "ukCountry": "England",
+  "location": {
+    "latitude": 51.566893,
+    "longitude": -0.125988
+  },
+  "images": [
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/50042e308/96262923/50042e308b4de027bd7345d69b4d231d_max_476x317.jpeg",
+      "url": "property-photo/50042e308/96262923/50042e308b4de027bd7345d69b4d231d.jpeg",
+      "caption": "Kitchen"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/eb56cbc57/96262923/eb56cbc57574ec485002aa3113d7577f_max_476x317.jpeg",
+      "url": "property-photo/eb56cbc57/96262923/eb56cbc57574ec485002aa3113d7577f.jpeg",
+      "caption": "Reception"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d53878002/96262923/d5387800216aacf151c4641055bd2d5e_max_476x317.jpeg",
+      "url": "property-photo/d53878002/96262923/d5387800216aacf151c4641055bd2d5e.jpeg",
+      "caption": "Bedroom1"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f2bcb9262/96262923/f2bcb92621232fb3722d133492d65df8_max_476x317.jpeg",
+      "url": "property-photo/f2bcb9262/96262923/f2bcb92621232fb3722d133492d65df8.jpeg",
+      "caption": "Bedroom2"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/9a6e11350/96262923/9a6e11350691d8b9c35f268f1823dc44_max_476x317.jpeg",
+      "url": "property-photo/9a6e11350/96262923/9a6e11350691d8b9c35f268f1823dc44.jpeg",
+      "caption": "Bathroom"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d2a27b33e/96262923/d2a27b33e542c30efb49724a4d3a7fad_max_476x317.jpeg",
+      "url": "property-photo/d2a27b33e/96262923/d2a27b33e542c30efb49724a4d3a7fad.jpeg",
+      "caption": "Terrace"
+    }
+  ],
+  "propertySubType": "Flat",
+  "tenure": {
+    "tenureType": null
+  },
+  "letAvailableDate": "2027-02-01T00:00:00Z",
+  "listingUpdate": {
+    "listingUpdateReason": "new",
+    "listingUpdateDate": "2026-12-08T15:31:06Z"
+  },
+  "price": {
+    "amount": 2361,
+    "frequency": "monthly",
+    "currencyCode": "GBP",
+    "displayPrices": [
+      {
+        "displayPrice": "\u00a32,361 pcm",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32.4k"
+      },
+      {
+        "displayPrice": "\u00a3545 pw",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32.4k"
+      }
+    ]
+  },
+  "premiumListing": false,
+  "featuredProperty": false,
+  "commercialSearchProminenceSelected": false,
+  "customer": {
+    "branchId": 96542,
+    "brandPlusLogoURI": "/partner-logo/11431973-LOGO-1765972915.jpeg",
+    "contactTelephone": "020 3909 6661",
+    "branchDisplayName": "Rochester Place, London",
+    "branchName": "London",
+    "brandTradingName": "Rochester Place",
+    "branchLandingPageUrl": "/estate-agents/agent/Rochester-Place/London-96542.html",
+    "development": false,
+    "mediaServerUrl": "https://media.rightmove.co.uk:443",
+    "showReducedProperties": true,
+    "hasBrandPlus": true,
+    "commercial": false,
+    "showOnMap": true,
+    "enhancedListing": false,
+    "buildToRentListing": false,
+    "developmentContent": null,
+    "buildToRent": false,
+    "buildToRentBenefits": [],
+    "updateDate": "2026-11-01T03:26:21Z",
+    "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/11431973-LOGO-1765972915.jpeg",
+    "primaryBrandColour": null,
+    "premiumListingFeatures": [
+      "KEY_FEATURES",
+      "VIDEO",
+      "LARGER_LISTING",
+      "MAP"
+    ]
+  },
+  "distance": null,
+  "transactionType": "rent",
+  "productLabel": {
+    "productLabelText": null,
+    "spotlightLabel": false
+  },
+  "commercial": false,
+  "development": false,
+  "residential": true,
+  "students": false,
+  "auction": false,
+  "feesApply": true,
+  "feesApplyText": "<h3>TENANT INFORMATION</h3><table><tbody><tr><td>Holding deposit</td><td>1 weeks rent</td></tr><tr><td>Security deposit</td><td><p>Capped at 5 weeks rent for annual rental under \u00a350,000, </p><p>or 6 weeks rent for annual rental over \u00a350,000 </p></td></tr><tr><td>Rent</td><td>The agreed monthly rent</td></tr><tr><td>Changes to tenancy</td><td>\u00a350 inclusive of rent</td></tr><tr><td>Early termination charge</td><td>Not exceeding the landlord\u2019s financial losses\u00a0</td></tr><tr><td>\u00a0Late payment of rent</td><td><p>Interest of 3% above BoE base rate for each day the rent is late, </p><p>once it is 14 days overdue\u00a0</p></td></tr><tr><td>Client Money Protection Scheme</td><td>Safeagent<br />Member: A2850</td></tr><tr><td><p>Property Redress Scheme\u00a0 </p></td><td><p>The Property Redress Scheme</p>Member: PRS012995<p>\u00a0</p></td></tr></tbody></table>",
+  "displaySize": "",
+  "showOnMap": true,
+  "propertyUrl": "/properties/96262923#/?channel=RES_LET",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=96262923",
+  "staticMapUrl": null,
+  "channel": "RENT",
+  "firstVisibleDate": "2026-12-08T15:25:34Z",
+  "keywords": [],
+  "tags": [],
+  "keywordMatchType": "no_keyword",
+  "saved": false,
+  "hidden": false,
+  "onlineViewingsAvailable": false,
+  "lozengeModel": {
+    "matchingLozenges": []
+  },
+  "streetView": {
+    "showStreetView": true
+  },
+  "enquiredTimestamp": null,
+  "updateDate": "2026-12-08T15:35:39Z",
+  "enquiryAddedTimestamp": null,
+  "enquiryCalledTimestamp": null,
+  "reviews": null,
+  "keyFeatures": [
+    {
+      "order": 1,
+      "description": "First Floor Conversion",
+      "htmlDescription": "First Floor Conversion"
+    },
+    {
+      "order": 2,
+      "description": "Own Terrace",
+      "htmlDescription": "Own Terrace"
+    },
+    {
+      "order": 3,
+      "description": "Wood Floors",
+      "htmlDescription": "Wood Floors"
+    },
+    {
+      "order": 4,
+      "description": "Lovely Residential Street",
+      "htmlDescription": "Lovely Residential Street"
+    },
+    {
+      "order": 5,
+      "description": "Convenient Location",
+      "htmlDescription": "Convenient Location"
+    }
+  ],
+  "virtualTours": [
+    {
+      "url": "https://youtu.be/WFPQvv0j_zA",
+      "provider": "YOUTUBE"
+    }
+  ],
+  "enhancedListing": false,
+  "propertyImages": {
+    "images": [
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/50042e308/96262923/50042e308b4de027bd7345d69b4d231d_max_476x317.jpeg",
+        "url": "property-photo/50042e308/96262923/50042e308b4de027bd7345d69b4d231d.jpeg",
+        "caption": "Kitchen"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/eb56cbc57/96262923/eb56cbc57574ec485002aa3113d7577f_max_476x317.jpeg",
+        "url": "property-photo/eb56cbc57/96262923/eb56cbc57574ec485002aa3113d7577f.jpeg",
+        "caption": "Reception"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d53878002/96262923/d5387800216aacf151c4641055bd2d5e_max_476x317.jpeg",
+        "url": "property-photo/d53878002/96262923/d5387800216aacf151c4641055bd2d5e.jpeg",
+        "caption": "Bedroom1"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f2bcb9262/96262923/f2bcb92621232fb3722d133492d65df8_max_476x317.jpeg",
+        "url": "property-photo/f2bcb9262/96262923/f2bcb92621232fb3722d133492d65df8.jpeg",
+        "caption": "Bedroom2"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/9a6e11350/96262923/9a6e11350691d8b9c35f268f1823dc44_max_476x317.jpeg",
+        "url": "property-photo/9a6e11350/96262923/9a6e11350691d8b9c35f268f1823dc44.jpeg",
+        "caption": "Bathroom"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d2a27b33e/96262923/d2a27b33e542c30efb49724a4d3a7fad_max_476x317.jpeg",
+        "url": "property-photo/d2a27b33e/96262923/d2a27b33e542c30efb49724a4d3a7fad.jpeg",
+        "caption": "Terrace"
+      }
+    ],
+    "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/50042e308/96262923/50042e308b4de027bd7345d69b4d231d_max_476x317.jpeg",
+    "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/50042e308/96262923/50042e308b4de027bd7345d69b4d231d_max_296x197.jpeg"
+  },
+  "formattedBranchName": " by Rochester Place, London",
+  "addedOrReduced": "Added yesterday",
+  "formattedDistance": "",
+  "heading": "",
+  "propertyTypeFullDescription": "2 bedroom flat",
+  "displayStatus": "",
+  "isRecent": true,
+  "hasBrandPlus": true
+}
