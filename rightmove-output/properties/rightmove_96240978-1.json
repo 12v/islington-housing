@@ -1,0 +1,229 @@
+{
+  "source": "rightmove",
+  "scraped_at": "2026-12-10T12:37:58.809579+00:00",
+  "postcode": "N7 8BW",
+  "id": 96240978,
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "numberOfImages": 7,
+  "numberOfFloorplans": 1,
+  "numberOfVirtualTours": 1,
+  "summary": "Modern 2nd floor apartment of 572 sq ft with one bedroom & one bathroom, open plan kitchen/living room. French doors to bedroom and living room, hallway storage cupboard. Gated garden complex with courtyard gardens and coded bike shed.",
+  "displayAddress": "Holloway Road, Islington, London",
+  "countryCode": "GB",
+  "ukCountry": "England",
+  "location": {
+    "latitude": 51.548563,
+    "longitude": -0.106695
+  },
+  "images": [
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a319d595c/96240978/a319d595c193d5273f11b9eb3cd8b0a4_max_476x317.png",
+      "url": "property-photo/a319d595c/96240978/a319d595c193d5273f11b9eb3cd8b0a4.png",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/72d82b559/96240978/72d82b5593166577536ee7e04172b29e_max_476x317.png",
+      "url": "property-photo/72d82b559/96240978/72d82b5593166577536ee7e04172b29e.png",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c860b31a8/96240978/c860b31a8ee986a598e64c686d80f19f_max_476x317.png",
+      "url": "property-photo/c860b31a8/96240978/c860b31a8ee986a598e64c686d80f19f.png",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d2283f758/96240978/d2283f7581f63980963f9c2db9edcca1_max_476x317.png",
+      "url": "property-photo/d2283f758/96240978/d2283f7581f63980963f9c2db9edcca1.png",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7fc727b21/96240978/7fc727b2148c2056de395e6d238a4e69_max_476x317.png",
+      "url": "property-photo/7fc727b21/96240978/7fc727b2148c2056de395e6d238a4e69.png",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/85ffeeec7/96240978/85ffeeec705bea41d6fcd729d062773e_max_476x317.png",
+      "url": "property-photo/85ffeeec7/96240978/85ffeeec705bea41d6fcd729d062773e.png",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bbf2b288e/96240978/bbf2b288edaf7ff060fed580d6cf9955_max_476x317.png",
+      "url": "property-photo/bbf2b288e/96240978/bbf2b288edaf7ff060fed580d6cf9955.png",
+      "caption": null
+    }
+  ],
+  "propertySubType": "Flat",
+  "tenure": {
+    "tenureType": null
+  },
+  "letAvailableDate": "2027-01-17T00:00:00Z",
+  "listingUpdate": {
+    "listingUpdateReason": "new",
+    "listingUpdateDate": "2026-12-08T10:46:10Z"
+  },
+  "price": {
+    "amount": 2550,
+    "frequency": "monthly",
+    "currencyCode": "GBP",
+    "displayPrices": [
+      {
+        "displayPrice": "\u00a32,550 pcm",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32.6k"
+      },
+      {
+        "displayPrice": "\u00a3588 pw",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32.6k"
+      }
+    ]
+  },
+  "premiumListing": false,
+  "featuredProperty": false,
+  "commercialSearchProminenceSelected": false,
+  "customer": {
+    "branchId": 272384,
+    "brandPlusLogoURI": "/partner-logo/32238908-PRODUCTS_LOGO-1766066961.png",
+    "contactTelephone": "020 3376 9466",
+    "branchDisplayName": "LAND ROYALE UK, London",
+    "branchName": "London",
+    "brandTradingName": "LAND ROYALE UK",
+    "branchLandingPageUrl": "/estate-agents/agent/LAND-ROYALE-UK/London-272384.html",
+    "development": false,
+    "mediaServerUrl": "https://media.rightmove.co.uk:443",
+    "showReducedProperties": true,
+    "hasBrandPlus": true,
+    "commercial": false,
+    "showOnMap": true,
+    "enhancedListing": false,
+    "buildToRentListing": false,
+    "developmentContent": null,
+    "buildToRent": false,
+    "buildToRentBenefits": [],
+    "updateDate": "2026-11-10T09:38:09Z",
+    "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/32238908-PRODUCTS_LOGO-1766066961.png",
+    "primaryBrandColour": null,
+    "premiumListingFeatures": [
+      "KEY_FEATURES",
+      "VIDEO",
+      "LARGER_LISTING",
+      "MAP"
+    ]
+  },
+  "distance": null,
+  "transactionType": "rent",
+  "productLabel": {
+    "productLabelText": null,
+    "spotlightLabel": false
+  },
+  "commercial": false,
+  "development": false,
+  "residential": true,
+  "students": false,
+  "auction": false,
+  "feesApply": true,
+  "feesApplyText": "Redress scheme\nAs a member of the Property Redress Scheme (PRS), LandRoyal Properties subscribes to the PRS Code of Practice. This Government-approved independent redress scheme gives consumers additional protection beyond that required by law. Our clients have peace of mind that free and fair redress is available in the unlikely event of an unresolved dispute involving our agency.\nClient Money Protection\nLandRoyal Properties holds a valid Propertymark Client Money Protection (CMP) certificate. This means any monies we hold on behalf of clients are insured, giving our landlords and tenants financial protection and peace of mind that their money will always be safe in our hands.\nNew Assured Periodic Tenancy (APT)\nThe following charges are payable or potentially payable by a tenant:\nHolding deposit: a maximum of one week s rent\nSecurity deposit: five weeks rent",
+  "displaySize": "572 sq. ft.",
+  "showOnMap": true,
+  "propertyUrl": "/properties/96240978#/?channel=RES_LET",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=96240978",
+  "staticMapUrl": null,
+  "channel": "RENT",
+  "firstVisibleDate": "2026-12-08T10:40:44Z",
+  "keywords": [],
+  "tags": [],
+  "keywordMatchType": "no_keyword",
+  "saved": false,
+  "hidden": false,
+  "onlineViewingsAvailable": false,
+  "lozengeModel": {
+    "matchingLozenges": []
+  },
+  "streetView": {
+    "showStreetView": true
+  },
+  "enquiredTimestamp": null,
+  "updateDate": "2026-12-10T11:34:42Z",
+  "enquiryAddedTimestamp": null,
+  "enquiryCalledTimestamp": null,
+  "reviews": null,
+  "keyFeatures": [
+    {
+      "order": 1,
+      "description": "Gated garden complex",
+      "htmlDescription": "Gated garden complex"
+    },
+    {
+      "order": 2,
+      "description": "Communal courtyard gardens",
+      "htmlDescription": "Communal courtyard gardens"
+    },
+    {
+      "order": 3,
+      "description": "Coded bike shed with outside stations",
+      "htmlDescription": "Coded bike shed with outside stations"
+    },
+    {
+      "order": 4,
+      "description": "Outdoor dining area by the gates",
+      "htmlDescription": "Outdoor dining area by the gates"
+    }
+  ],
+  "virtualTours": [
+    {
+      "url": "https://youtu.be/79q-wuJovuA",
+      "provider": "YOUTUBE"
+    }
+  ],
+  "enhancedListing": false,
+  "propertyImages": {
+    "images": [
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a319d595c/96240978/a319d595c193d5273f11b9eb3cd8b0a4_max_476x317.png",
+        "url": "property-photo/a319d595c/96240978/a319d595c193d5273f11b9eb3cd8b0a4.png",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/72d82b559/96240978/72d82b5593166577536ee7e04172b29e_max_476x317.png",
+        "url": "property-photo/72d82b559/96240978/72d82b5593166577536ee7e04172b29e.png",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c860b31a8/96240978/c860b31a8ee986a598e64c686d80f19f_max_476x317.png",
+        "url": "property-photo/c860b31a8/96240978/c860b31a8ee986a598e64c686d80f19f.png",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d2283f758/96240978/d2283f7581f63980963f9c2db9edcca1_max_476x317.png",
+        "url": "property-photo/d2283f758/96240978/d2283f7581f63980963f9c2db9edcca1.png",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7fc727b21/96240978/7fc727b2148c2056de395e6d238a4e69_max_476x317.png",
+        "url": "property-photo/7fc727b21/96240978/7fc727b2148c2056de395e6d238a4e69.png",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/85ffeeec7/96240978/85ffeeec705bea41d6fcd729d062773e_max_476x317.png",
+        "url": "property-photo/85ffeeec7/96240978/85ffeeec705bea41d6fcd729d062773e.png",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bbf2b288e/96240978/bbf2b288edaf7ff060fed580d6cf9955_max_476x317.png",
+        "url": "property-photo/bbf2b288e/96240978/bbf2b288edaf7ff060fed580d6cf9955.png",
+        "caption": null
+      }
+    ],
+    "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a319d595c/96240978/a319d595c193d5273f11b9eb3cd8b0a4_max_476x317.png",
+    "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a319d595c/96240978/a319d595c193d5273f11b9eb3cd8b0a4_max_296x197.png"
+  },
+  "formattedBranchName": " by LAND ROYALE UK, London",
+  "addedOrReduced": "Added on 08/12/2026",
+  "formattedDistance": "",
+  "heading": "",
+  "propertyTypeFullDescription": "1 bedroom flat",
+  "displayStatus": "",
+  "isRecent": false,
+  "hasBrandPlus": true
+}

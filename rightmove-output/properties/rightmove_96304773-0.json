@@ -1,0 +1,273 @@
+{
+  "source": "rightmove",
+  "scraped_at": "2026-12-10T10:15:14.432779+00:00",
+  "postcode": "N1 2BB",
+  "id": 96304773,
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "numberOfImages": 11,
+  "numberOfFloorplans": 1,
+  "numberOfVirtualTours": 0,
+  "summary": "Good sized one bedroom located on the top floor of this period conversion in the heart of Islington, moments to Upper Street. Available from the 22nd January and furnished.",
+  "displayAddress": "Cross Street, Islington, London, N1",
+  "countryCode": "GB",
+  "ukCountry": "England",
+  "location": {
+    "latitude": 51.539427,
+    "longitude": -0.101915
+  },
+  "images": [
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e0e976307/96304773/e0e976307ed9646c954fbb9d4eebc247_max_476x317.jpeg",
+      "url": "property-photo/e0e976307/96304773/e0e976307ed9646c954fbb9d4eebc247.jpeg",
+      "caption": "Picture No. 14"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f509564cb/96304773/f509564cb1e101181c76d7e39af12f8a_max_476x317.jpeg",
+      "url": "property-photo/f509564cb/96304773/f509564cb1e101181c76d7e39af12f8a.jpeg",
+      "caption": "Picture No. 08"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/95464df8b/96304773/95464df8b98d285694eefaf4e7f73e8e_max_476x317.jpeg",
+      "url": "property-photo/95464df8b/96304773/95464df8b98d285694eefaf4e7f73e8e.jpeg",
+      "caption": "Picture No. 15"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e67ff8bd5/96304773/e67ff8bd541332bbb4e2ff647418d852_max_476x317.jpeg",
+      "url": "property-photo/e67ff8bd5/96304773/e67ff8bd541332bbb4e2ff647418d852.jpeg",
+      "caption": "Picture No. 09"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ec11a7d3d/96304773/ec11a7d3d4b4b187bda914be18adb375_max_476x317.jpeg",
+      "url": "property-photo/ec11a7d3d/96304773/ec11a7d3d4b4b187bda914be18adb375.jpeg",
+      "caption": "Picture No. 12"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/82c1177c8/96304773/82c1177c8a1abd111f83258ae735ca79_max_476x317.jpeg",
+      "url": "property-photo/82c1177c8/96304773/82c1177c8a1abd111f83258ae735ca79.jpeg",
+      "caption": "Picture No. 10"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b214573c0/96304773/b214573c06d534f55370fb50802ed51f_max_476x317.jpeg",
+      "url": "property-photo/b214573c0/96304773/b214573c06d534f55370fb50802ed51f.jpeg",
+      "caption": "Picture No. 16"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/96dd20e0b/96304773/96dd20e0bc683235452b53ca2a962ccd_max_476x317.jpeg",
+      "url": "property-photo/96dd20e0b/96304773/96dd20e0bc683235452b53ca2a962ccd.jpeg",
+      "caption": "Picture No. 11"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d75c09bc0/96304773/d75c09bc0e96e32749c23f1183328961_max_476x317.jpeg",
+      "url": "property-photo/d75c09bc0/96304773/d75c09bc0e96e32749c23f1183328961.jpeg",
+      "caption": "Picture No. 13"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/93a338afe/96304773/93a338afeb0153c0341aaf94a68c39e8_max_476x317.jpeg",
+      "url": "property-photo/93a338afe/96304773/93a338afeb0153c0341aaf94a68c39e8.jpeg",
+      "caption": "Picture No. 17"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6f82f4644/96304773/6f82f46440d2239dbf57f0d2eceb4c99_max_476x317.jpeg",
+      "url": "property-photo/6f82f4644/96304773/6f82f46440d2239dbf57f0d2eceb4c99.jpeg",
+      "caption": "Picture No. 18"
+    }
+  ],
+  "propertySubType": "Apartment",
+  "tenure": {
+    "tenureType": null
+  },
+  "letAvailableDate": "2027-01-22T00:00:00Z",
+  "listingUpdate": {
+    "listingUpdateReason": "new",
+    "listingUpdateDate": "2026-12-09T15:19:05Z"
+  },
+  "price": {
+    "amount": 2500,
+    "frequency": "monthly",
+    "currencyCode": "GBP",
+    "displayPrices": [
+      {
+        "displayPrice": "\u00a32,500 pcm",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32.5k"
+      },
+      {
+        "displayPrice": "\u00a3577 pw",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32.5k"
+      }
+    ]
+  },
+  "premiumListing": false,
+  "featuredProperty": false,
+  "commercialSearchProminenceSelected": false,
+  "customer": {
+    "branchId": 51388,
+    "brandPlusLogoURI": "/partner-logo/6872431-PRODUCTS_LOGO-1766061844.png",
+    "contactTelephone": "020 3906 8587",
+    "branchDisplayName": "Hotblack Desiato, Islington",
+    "branchName": "Islington",
+    "brandTradingName": "Hotblack Desiato",
+    "branchLandingPageUrl": "/estate-agents/agent/Hotblack-Desiato/Islington-51388.html",
+    "development": false,
+    "mediaServerUrl": "https://media.rightmove.co.uk:443",
+    "showReducedProperties": true,
+    "hasBrandPlus": true,
+    "commercial": false,
+    "showOnMap": true,
+    "enhancedListing": false,
+    "buildToRentListing": false,
+    "developmentContent": null,
+    "buildToRent": false,
+    "buildToRentBenefits": [],
+    "updateDate": "2026-06-18T09:42:07Z",
+    "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/6872431-PRODUCTS_LOGO-1766061844.png",
+    "primaryBrandColour": null,
+    "premiumListingFeatures": [
+      "KEY_FEATURES",
+      "VIDEO",
+      "LARGER_LISTING",
+      "MAP"
+    ]
+  },
+  "distance": null,
+  "transactionType": "rent",
+  "productLabel": {
+    "productLabelText": null,
+    "spotlightLabel": false
+  },
+  "commercial": false,
+  "development": false,
+  "residential": true,
+  "students": false,
+  "auction": false,
+  "feesApply": true,
+  "feesApplyText": null,
+  "displaySize": "568 sq. ft.",
+  "showOnMap": true,
+  "propertyUrl": "/properties/96304773#/?channel=RES_LET",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=96304773",
+  "staticMapUrl": null,
+  "channel": "RENT",
+  "firstVisibleDate": "2026-12-09T15:13:26Z",
+  "keywords": [],
+  "tags": [],
+  "keywordMatchType": "no_keyword",
+  "saved": false,
+  "hidden": false,
+  "onlineViewingsAvailable": false,
+  "lozengeModel": {
+    "matchingLozenges": []
+  },
+  "streetView": {
+    "showStreetView": true
+  },
+  "enquiredTimestamp": null,
+  "updateDate": "2026-12-09T23:18:08Z",
+  "enquiryAddedTimestamp": null,
+  "enquiryCalledTimestamp": null,
+  "reviews": null,
+  "keyFeatures": [
+    {
+      "order": 1,
+      "description": "ONE BEDROOM",
+      "htmlDescription": "ONE BEDROOM"
+    },
+    {
+      "order": 2,
+      "description": "LARGE STUDY ROOM",
+      "htmlDescription": "LARGE STUDY ROOM"
+    },
+    {
+      "order": 3,
+      "description": "FURNISHED",
+      "htmlDescription": "FURNISHED"
+    },
+    {
+      "order": 4,
+      "description": "AVAILABLE 22ND JANUARY",
+      "htmlDescription": "AVAILABLE 22ND JANUARY"
+    },
+    {
+      "order": 5,
+      "description": "EPC BAND C",
+      "htmlDescription": "EPC BAND C"
+    },
+    {
+      "order": 6,
+      "description": "568 SQUARE FEET",
+      "htmlDescription": "568 SQUARE FEET"
+    }
+  ],
+  "heading": "",
+  "propertyTypeFullDescription": "1 bedroom apartment",
+  "displayStatus": "",
+  "isRecent": true,
+  "hasBrandPlus": true,
+  "propertyImages": {
+    "images": [
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e0e976307/96304773/e0e976307ed9646c954fbb9d4eebc247_max_476x317.jpeg",
+        "url": "property-photo/e0e976307/96304773/e0e976307ed9646c954fbb9d4eebc247.jpeg",
+        "caption": "Picture No. 14"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f509564cb/96304773/f509564cb1e101181c76d7e39af12f8a_max_476x317.jpeg",
+        "url": "property-photo/f509564cb/96304773/f509564cb1e101181c76d7e39af12f8a.jpeg",
+        "caption": "Picture No. 08"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/95464df8b/96304773/95464df8b98d285694eefaf4e7f73e8e_max_476x317.jpeg",
+        "url": "property-photo/95464df8b/96304773/95464df8b98d285694eefaf4e7f73e8e.jpeg",
+        "caption": "Picture No. 15"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e67ff8bd5/96304773/e67ff8bd541332bbb4e2ff647418d852_max_476x317.jpeg",
+        "url": "property-photo/e67ff8bd5/96304773/e67ff8bd541332bbb4e2ff647418d852.jpeg",
+        "caption": "Picture No. 09"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ec11a7d3d/96304773/ec11a7d3d4b4b187bda914be18adb375_max_476x317.jpeg",
+        "url": "property-photo/ec11a7d3d/96304773/ec11a7d3d4b4b187bda914be18adb375.jpeg",
+        "caption": "Picture No. 12"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/82c1177c8/96304773/82c1177c8a1abd111f83258ae735ca79_max_476x317.jpeg",
+        "url": "property-photo/82c1177c8/96304773/82c1177c8a1abd111f83258ae735ca79.jpeg",
+        "caption": "Picture No. 10"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b214573c0/96304773/b214573c06d534f55370fb50802ed51f_max_476x317.jpeg",
+        "url": "property-photo/b214573c0/96304773/b214573c06d534f55370fb50802ed51f.jpeg",
+        "caption": "Picture No. 16"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/96dd20e0b/96304773/96dd20e0bc683235452b53ca2a962ccd_max_476x317.jpeg",
+        "url": "property-photo/96dd20e0b/96304773/96dd20e0bc683235452b53ca2a962ccd.jpeg",
+        "caption": "Picture No. 11"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d75c09bc0/96304773/d75c09bc0e96e32749c23f1183328961_max_476x317.jpeg",
+        "url": "property-photo/d75c09bc0/96304773/d75c09bc0e96e32749c23f1183328961.jpeg",
+        "caption": "Picture No. 13"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/93a338afe/96304773/93a338afeb0153c0341aaf94a68c39e8_max_476x317.jpeg",
+        "url": "property-photo/93a338afe/96304773/93a338afeb0153c0341aaf94a68c39e8.jpeg",
+        "caption": "Picture No. 17"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6f82f4644/96304773/6f82f46440d2239dbf57f0d2eceb4c99_max_476x317.jpeg",
+        "url": "property-photo/6f82f4644/96304773/6f82f46440d2239dbf57f0d2eceb4c99.jpeg",
+        "caption": "Picture No. 18"
+      }
+    ],
+    "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e0e976307/96304773/e0e976307ed9646c954fbb9d4eebc247_max_476x317.jpeg",
+    "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e0e976307/96304773/e0e976307ed9646c954fbb9d4eebc247_max_296x197.jpeg"
+  },
+  "formattedBranchName": " by Hotblack Desiato, Islington",
+  "addedOrReduced": "Added yesterday",
+  "formattedDistance": "",
+  "enhancedListing": false
+}
