@@ -1,0 +1,242 @@
+{
+  "source": "rightmove",
+  "scraped_at": "2026-12-11T12:20:42.136044+00:00",
+  "postcode": "N19 4BJ",
+  "id": 96303783,
+  "bedrooms": 4,
+  "bathrooms": 2,
+  "numberOfImages": 11,
+  "numberOfFloorplans": 0,
+  "numberOfVirtualTours": 0,
+  "summary": "Perfect for sharers - Rue Living are delighted to present a modern four bedroom mews home situated on the ground floor within a private gated development. The property is ideally located only a short walk to Archway Station (Northern Line), and close to local amenities. This lovely mod...",
+  "displayAddress": "Lotus Mews, Sussex Way, Islington, N19",
+  "countryCode": "GB",
+  "ukCountry": "England",
+  "location": {
+    "latitude": 51.566412,
+    "longitude": -0.124412
+  },
+  "images": [
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b5443187d/96303783/b5443187de2a5a93a2dc9c29f69b6fab_max_476x317.jpeg",
+      "url": "property-photo/b5443187d/96303783/b5443187de2a5a93a2dc9c29f69b6fab.jpeg",
+      "caption": "Picture No. 01"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/dd3596524/96303783/dd3596524a2337190f33fb20613e4a19_max_476x317.jpeg",
+      "url": "property-photo/dd3596524/96303783/dd3596524a2337190f33fb20613e4a19.jpeg",
+      "caption": "Picture No. 02"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3311590f4/96303783/3311590f41c60471d5f9ce03fef1512c_max_476x317.jpeg",
+      "url": "property-photo/3311590f4/96303783/3311590f41c60471d5f9ce03fef1512c.jpeg",
+      "caption": "Picture No. 07"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5d43256c3/96303783/5d43256c347c1bad9cd4b38846225911_max_476x317.jpeg",
+      "url": "property-photo/5d43256c3/96303783/5d43256c347c1bad9cd4b38846225911.jpeg",
+      "caption": "Picture No. 03"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5ca063850/96303783/5ca063850f56d23c3929b5a3bfdacacc_max_476x317.jpeg",
+      "url": "property-photo/5ca063850/96303783/5ca063850f56d23c3929b5a3bfdacacc.jpeg",
+      "caption": "Picture No. 04"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/58e8f3e16/96303783/58e8f3e167b099f71dd6406d92765c79_max_476x317.jpeg",
+      "url": "property-photo/58e8f3e16/96303783/58e8f3e167b099f71dd6406d92765c79.jpeg",
+      "caption": "Picture No. 05"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4b81bc8a9/96303783/4b81bc8a919e4e9d77b31af21727b3bc_max_476x317.jpeg",
+      "url": "property-photo/4b81bc8a9/96303783/4b81bc8a919e4e9d77b31af21727b3bc.jpeg",
+      "caption": "Picture No. 06"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d4f59e50b/96303783/d4f59e50b8aa67be87b64571b138a124_max_476x317.jpeg",
+      "url": "property-photo/d4f59e50b/96303783/d4f59e50b8aa67be87b64571b138a124.jpeg",
+      "caption": "Picture No. 08"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c10913785/96303783/c1091378582f7238a4aec826f82775f6_max_476x317.jpeg",
+      "url": "property-photo/c10913785/96303783/c1091378582f7238a4aec826f82775f6.jpeg",
+      "caption": "Picture No. 09"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0ede724eb/96303783/0ede724ebf43b72d0616f0f848c0e77c_max_476x317.jpeg",
+      "url": "property-photo/0ede724eb/96303783/0ede724ebf43b72d0616f0f848c0e77c.jpeg",
+      "caption": "Picture No. 10"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/9bac7f20b/96303783/9bac7f20b5eecfbde2361210c1f6f1eb_max_476x317.jpeg",
+      "url": "property-photo/9bac7f20b/96303783/9bac7f20b5eecfbde2361210c1f6f1eb.jpeg",
+      "caption": "Picture No. 11"
+    }
+  ],
+  "propertySubType": "House",
+  "tenure": {
+    "tenureType": null
+  },
+  "letAvailableDate": "2025-09-15T00:00:00Z",
+  "listingUpdate": {
+    "listingUpdateReason": "new",
+    "listingUpdateDate": "2026-12-09T15:02:05Z"
+  },
+  "price": {
+    "amount": 4300,
+    "frequency": "monthly",
+    "currencyCode": "GBP",
+    "displayPrices": [
+      {
+        "displayPrice": "\u00a34,300 pcm",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a34.3k"
+      },
+      {
+        "displayPrice": "\u00a3992 pw",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a34.3k"
+      }
+    ]
+  },
+  "premiumListing": false,
+  "featuredProperty": false,
+  "commercialSearchProminenceSelected": false,
+  "customer": {
+    "branchId": 299861,
+    "brandPlusLogoURI": "/partner-logo/43322297-PRODUCTS_LOGO-1770915987063.png",
+    "contactTelephone": "020 4634 3285",
+    "branchDisplayName": "Rue Living, London",
+    "branchName": "London",
+    "brandTradingName": "Rue Living",
+    "branchLandingPageUrl": "/estate-agents/agent/Rue-Living/London-299861.html",
+    "development": false,
+    "mediaServerUrl": "https://media.rightmove.co.uk:443",
+    "showReducedProperties": true,
+    "hasBrandPlus": true,
+    "commercial": false,
+    "showOnMap": true,
+    "enhancedListing": false,
+    "buildToRentListing": false,
+    "developmentContent": null,
+    "buildToRent": false,
+    "buildToRentBenefits": [],
+    "updateDate": "2026-12-11T10:17:26Z",
+    "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/43322297-PRODUCTS_LOGO-1770915987063.png",
+    "primaryBrandColour": null,
+    "premiumListingFeatures": [
+      "KEY_FEATURES",
+      "VIDEO",
+      "LARGER_LISTING",
+      "MAP"
+    ]
+  },
+  "distance": null,
+  "transactionType": "rent",
+  "productLabel": {
+    "productLabelText": null,
+    "spotlightLabel": false
+  },
+  "commercial": false,
+  "development": false,
+  "residential": true,
+  "students": false,
+  "auction": false,
+  "feesApply": true,
+  "feesApplyText": null,
+  "displaySize": "",
+  "showOnMap": true,
+  "propertyUrl": "/properties/96303783#/?channel=RES_LET",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=96303783",
+  "staticMapUrl": null,
+  "channel": "RENT",
+  "firstVisibleDate": "2026-12-09T14:56:20Z",
+  "keywords": [],
+  "tags": [],
+  "keywordMatchType": "no_keyword",
+  "saved": false,
+  "hidden": false,
+  "onlineViewingsAvailable": false,
+  "lozengeModel": {
+    "matchingLozenges": []
+  },
+  "streetView": {
+    "showStreetView": true
+  },
+  "enquiredTimestamp": null,
+  "updateDate": "2026-12-09T15:02:05Z",
+  "enquiryAddedTimestamp": null,
+  "enquiryCalledTimestamp": null,
+  "reviews": null,
+  "keyFeatures": [],
+  "enhancedListing": false,
+  "propertyImages": {
+    "images": [
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b5443187d/96303783/b5443187de2a5a93a2dc9c29f69b6fab_max_476x317.jpeg",
+        "url": "property-photo/b5443187d/96303783/b5443187de2a5a93a2dc9c29f69b6fab.jpeg",
+        "caption": "Picture No. 01"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/dd3596524/96303783/dd3596524a2337190f33fb20613e4a19_max_476x317.jpeg",
+        "url": "property-photo/dd3596524/96303783/dd3596524a2337190f33fb20613e4a19.jpeg",
+        "caption": "Picture No. 02"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3311590f4/96303783/3311590f41c60471d5f9ce03fef1512c_max_476x317.jpeg",
+        "url": "property-photo/3311590f4/96303783/3311590f41c60471d5f9ce03fef1512c.jpeg",
+        "caption": "Picture No. 07"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5d43256c3/96303783/5d43256c347c1bad9cd4b38846225911_max_476x317.jpeg",
+        "url": "property-photo/5d43256c3/96303783/5d43256c347c1bad9cd4b38846225911.jpeg",
+        "caption": "Picture No. 03"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5ca063850/96303783/5ca063850f56d23c3929b5a3bfdacacc_max_476x317.jpeg",
+        "url": "property-photo/5ca063850/96303783/5ca063850f56d23c3929b5a3bfdacacc.jpeg",
+        "caption": "Picture No. 04"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/58e8f3e16/96303783/58e8f3e167b099f71dd6406d92765c79_max_476x317.jpeg",
+        "url": "property-photo/58e8f3e16/96303783/58e8f3e167b099f71dd6406d92765c79.jpeg",
+        "caption": "Picture No. 05"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4b81bc8a9/96303783/4b81bc8a919e4e9d77b31af21727b3bc_max_476x317.jpeg",
+        "url": "property-photo/4b81bc8a9/96303783/4b81bc8a919e4e9d77b31af21727b3bc.jpeg",
+        "caption": "Picture No. 06"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d4f59e50b/96303783/d4f59e50b8aa67be87b64571b138a124_max_476x317.jpeg",
+        "url": "property-photo/d4f59e50b/96303783/d4f59e50b8aa67be87b64571b138a124.jpeg",
+        "caption": "Picture No. 08"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c10913785/96303783/c1091378582f7238a4aec826f82775f6_max_476x317.jpeg",
+        "url": "property-photo/c10913785/96303783/c1091378582f7238a4aec826f82775f6.jpeg",
+        "caption": "Picture No. 09"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0ede724eb/96303783/0ede724ebf43b72d0616f0f848c0e77c_max_476x317.jpeg",
+        "url": "property-photo/0ede724eb/96303783/0ede724ebf43b72d0616f0f848c0e77c.jpeg",
+        "caption": "Picture No. 10"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/9bac7f20b/96303783/9bac7f20b5eecfbde2361210c1f6f1eb_max_476x317.jpeg",
+        "url": "property-photo/9bac7f20b/96303783/9bac7f20b5eecfbde2361210c1f6f1eb.jpeg",
+        "caption": "Picture No. 11"
+      }
+    ],
+    "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b5443187d/96303783/b5443187de2a5a93a2dc9c29f69b6fab_max_476x317.jpeg",
+    "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b5443187d/96303783/b5443187de2a5a93a2dc9c29f69b6fab_max_296x197.jpeg"
+  },
+  "formattedBranchName": " by Rue Living, London",
+  "addedOrReduced": "Added on 09/12/2026",
+  "formattedDistance": "",
+  "heading": "",
+  "propertyTypeFullDescription": "4 bedroom house",
+  "displayStatus": "",
+  "isRecent": false,
+  "hasBrandPlus": true
+}

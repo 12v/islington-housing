@@ -1,0 +1,238 @@
+{
+  "source": "rightmove",
+  "scraped_at": "2026-12-11T11:53:21.997101+00:00",
+  "postcode": "N1 8DF",
+  "id": 96306075,
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "numberOfImages": 8,
+  "numberOfFloorplans": 1,
+  "numberOfVirtualTours": 0,
+  "summary": "A well-proportioned one double bedroom apartment located in a purpose built building moments from Upper Street and Angel Underground Station.",
+  "displayAddress": "Elia Street, Islington, London, N1",
+  "countryCode": "GB",
+  "ukCountry": "England",
+  "location": {
+    "latitude": 51.531911,
+    "longitude": -0.101937
+  },
+  "images": [
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/cddb0adaf/96306075/cddb0adaf21b558a6b083ededa250f7a_max_476x317.jpeg",
+      "url": "property-photo/cddb0adaf/96306075/cddb0adaf21b558a6b083ededa250f7a.jpeg",
+      "caption": "Photo 01"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bda1d9e91/96306075/bda1d9e915f11d84b3d38d79bf296608_max_476x317.jpeg",
+      "url": "property-photo/bda1d9e91/96306075/bda1d9e915f11d84b3d38d79bf296608.jpeg",
+      "caption": "Photo 02"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/70f8e6b7b/96306075/70f8e6b7bfbf8ad3487a7357c615e37d_max_476x317.jpeg",
+      "url": "property-photo/70f8e6b7b/96306075/70f8e6b7bfbf8ad3487a7357c615e37d.jpeg",
+      "caption": "Photo 03"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3558e0f76/96306075/3558e0f76e4392eef7bd49f4bcc1fede_max_476x317.jpeg",
+      "url": "property-photo/3558e0f76/96306075/3558e0f76e4392eef7bd49f4bcc1fede.jpeg",
+      "caption": "Photo 04"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/04216cb8b/96306075/04216cb8bf1fab148a7a4faf355ee194_max_476x317.jpeg",
+      "url": "property-photo/04216cb8b/96306075/04216cb8bf1fab148a7a4faf355ee194.jpeg",
+      "caption": "Photo 05"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/049843aaf/96306075/049843aafd481bbf19f66009024d78c3_max_476x317.jpeg",
+      "url": "property-photo/049843aaf/96306075/049843aafd481bbf19f66009024d78c3.jpeg",
+      "caption": "Photo 06"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1ad7a69ac/96306075/1ad7a69aca50c90fa01964b62c17ff6c_max_476x317.jpeg",
+      "url": "property-photo/1ad7a69ac/96306075/1ad7a69aca50c90fa01964b62c17ff6c.jpeg",
+      "caption": "Photo 07"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/680db6f0f/96306075/680db6f0f6ca0fc74b8bb7ea0f70dfe0_max_476x317.jpeg",
+      "url": "property-photo/680db6f0f/96306075/680db6f0f6ca0fc74b8bb7ea0f70dfe0.jpeg",
+      "caption": "Photo 08"
+    }
+  ],
+  "propertySubType": "Apartment",
+  "tenure": {
+    "tenureType": null
+  },
+  "letAvailableDate": "2027-01-28T00:00:00Z",
+  "listingUpdate": {
+    "listingUpdateReason": "new",
+    "listingUpdateDate": "2026-12-09T15:34:05Z"
+  },
+  "price": {
+    "amount": 2300,
+    "frequency": "monthly",
+    "currencyCode": "GBP",
+    "displayPrices": [
+      {
+        "displayPrice": "\u00a32,300 pcm",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32.3k"
+      },
+      {
+        "displayPrice": "\u00a3531 pw",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32.3k"
+      }
+    ]
+  },
+  "premiumListing": false,
+  "featuredProperty": false,
+  "commercialSearchProminenceSelected": false,
+  "customer": {
+    "branchId": 51388,
+    "brandPlusLogoURI": "/partner-logo/6872431-PRODUCTS_LOGO-1766061844.png",
+    "contactTelephone": "020 3906 8587",
+    "branchDisplayName": "Hotblack Desiato, Islington",
+    "branchName": "Islington",
+    "brandTradingName": "Hotblack Desiato",
+    "branchLandingPageUrl": "/estate-agents/agent/Hotblack-Desiato/Islington-51388.html",
+    "development": false,
+    "mediaServerUrl": "https://media.rightmove.co.uk:443",
+    "showReducedProperties": true,
+    "hasBrandPlus": true,
+    "commercial": false,
+    "showOnMap": true,
+    "enhancedListing": false,
+    "buildToRentListing": false,
+    "developmentContent": null,
+    "buildToRent": false,
+    "buildToRentBenefits": [],
+    "updateDate": "2026-06-18T09:42:07Z",
+    "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/6872431-PRODUCTS_LOGO-1766061844.png",
+    "primaryBrandColour": null,
+    "premiumListingFeatures": [
+      "KEY_FEATURES",
+      "VIDEO",
+      "LARGER_LISTING",
+      "MAP"
+    ]
+  },
+  "distance": null,
+  "transactionType": "rent",
+  "productLabel": {
+    "productLabelText": null,
+    "spotlightLabel": false
+  },
+  "commercial": false,
+  "development": false,
+  "residential": true,
+  "students": false,
+  "auction": false,
+  "feesApply": true,
+  "feesApplyText": null,
+  "displaySize": "522 sq. ft.",
+  "showOnMap": true,
+  "propertyUrl": "/properties/96306075#/?channel=RES_LET",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=96306075",
+  "staticMapUrl": null,
+  "channel": "RENT",
+  "firstVisibleDate": "2026-12-09T15:28:27Z",
+  "keywords": [],
+  "tags": [],
+  "keywordMatchType": "no_keyword",
+  "saved": false,
+  "hidden": false,
+  "onlineViewingsAvailable": false,
+  "lozengeModel": {
+    "matchingLozenges": []
+  },
+  "streetView": {
+    "showStreetView": true
+  },
+  "enquiredTimestamp": null,
+  "updateDate": "2026-12-09T15:34:05Z",
+  "enquiryAddedTimestamp": null,
+  "enquiryCalledTimestamp": null,
+  "reviews": null,
+  "keyFeatures": [
+    {
+      "order": 1,
+      "description": "ONE BEDROOM FLAT",
+      "htmlDescription": "ONE BEDROOM FLAT"
+    },
+    {
+      "order": 2,
+      "description": "FURNISHED",
+      "htmlDescription": "FURNISHED"
+    },
+    {
+      "order": 3,
+      "description": "AVAILABLE 28TH JANUARY",
+      "htmlDescription": "AVAILABLE 28TH JANUARY"
+    },
+    {
+      "order": 4,
+      "description": "522 SQUARE FEET",
+      "htmlDescription": "522 SQUARE FEET"
+    },
+    {
+      "order": 5,
+      "description": "EPC BAND D",
+      "htmlDescription": "EPC BAND D"
+    }
+  ],
+  "enhancedListing": false,
+  "propertyImages": {
+    "images": [
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/cddb0adaf/96306075/cddb0adaf21b558a6b083ededa250f7a_max_476x317.jpeg",
+        "url": "property-photo/cddb0adaf/96306075/cddb0adaf21b558a6b083ededa250f7a.jpeg",
+        "caption": "Photo 01"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bda1d9e91/96306075/bda1d9e915f11d84b3d38d79bf296608_max_476x317.jpeg",
+        "url": "property-photo/bda1d9e91/96306075/bda1d9e915f11d84b3d38d79bf296608.jpeg",
+        "caption": "Photo 02"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/70f8e6b7b/96306075/70f8e6b7bfbf8ad3487a7357c615e37d_max_476x317.jpeg",
+        "url": "property-photo/70f8e6b7b/96306075/70f8e6b7bfbf8ad3487a7357c615e37d.jpeg",
+        "caption": "Photo 03"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3558e0f76/96306075/3558e0f76e4392eef7bd49f4bcc1fede_max_476x317.jpeg",
+        "url": "property-photo/3558e0f76/96306075/3558e0f76e4392eef7bd49f4bcc1fede.jpeg",
+        "caption": "Photo 04"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/04216cb8b/96306075/04216cb8bf1fab148a7a4faf355ee194_max_476x317.jpeg",
+        "url": "property-photo/04216cb8b/96306075/04216cb8bf1fab148a7a4faf355ee194.jpeg",
+        "caption": "Photo 05"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/049843aaf/96306075/049843aafd481bbf19f66009024d78c3_max_476x317.jpeg",
+        "url": "property-photo/049843aaf/96306075/049843aafd481bbf19f66009024d78c3.jpeg",
+        "caption": "Photo 06"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1ad7a69ac/96306075/1ad7a69aca50c90fa01964b62c17ff6c_max_476x317.jpeg",
+        "url": "property-photo/1ad7a69ac/96306075/1ad7a69aca50c90fa01964b62c17ff6c.jpeg",
+        "caption": "Photo 07"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/680db6f0f/96306075/680db6f0f6ca0fc74b8bb7ea0f70dfe0_max_476x317.jpeg",
+        "url": "property-photo/680db6f0f/96306075/680db6f0f6ca0fc74b8bb7ea0f70dfe0.jpeg",
+        "caption": "Photo 08"
+      }
+    ],
+    "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/cddb0adaf/96306075/cddb0adaf21b558a6b083ededa250f7a_max_476x317.jpeg",
+    "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/cddb0adaf/96306075/cddb0adaf21b558a6b083ededa250f7a_max_296x197.jpeg"
+  },
+  "formattedBranchName": " by Hotblack Desiato, Islington",
+  "addedOrReduced": "Added on 09/12/2026",
+  "formattedDistance": "",
+  "heading": "",
+  "propertyTypeFullDescription": "1 bedroom apartment",
+  "displayStatus": "",
+  "isRecent": false,
+  "hasBrandPlus": true
+}
