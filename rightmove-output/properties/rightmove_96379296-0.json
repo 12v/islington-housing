@@ -1,0 +1,233 @@
+{
+  "source": "rightmove",
+  "scraped_at": "2026-12-12T11:40:20.806259+00:00",
+  "postcode": "N1 0TB",
+  "id": 96379296,
+  "bedrooms": 2,
+  "bathrooms": 1,
+  "numberOfImages": 7,
+  "numberOfFloorplans": 0,
+  "numberOfVirtualTours": 0,
+  "summary": "A delightful, split level, two bedroom maisonette overlooking Regents Canal, and situated in a quiet location close to Kings Cross St Pancras International, Granary Square and Pancras Square.",
+  "displayAddress": "Treaty Street, Kings Cross, Islington, N1",
+  "countryCode": "GB",
+  "ukCountry": "England",
+  "location": {
+    "latitude": 51.535398,
+    "longitude": -0.119513
+  },
+  "images": [
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/78ff345fa/96379296/78ff345faaf6cc71e9ec9a0fa016adad_max_476x317.jpeg",
+      "url": "property-photo/78ff345fa/96379296/78ff345faaf6cc71e9ec9a0fa016adad.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ecd8fb47e/96379296/ecd8fb47ee16ffbbaebe4191cd858785_max_476x317.jpeg",
+      "url": "property-photo/ecd8fb47e/96379296/ecd8fb47ee16ffbbaebe4191cd858785.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1bb1e0947/96379296/1bb1e0947e4770977e8e964c44a697a9_max_476x317.jpeg",
+      "url": "property-photo/1bb1e0947/96379296/1bb1e0947e4770977e8e964c44a697a9.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6765b4b71/96379296/6765b4b7130b1a348be6297d6c3fcbf0_max_476x317.jpeg",
+      "url": "property-photo/6765b4b71/96379296/6765b4b7130b1a348be6297d6c3fcbf0.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/707f8bafa/96379296/707f8bafa4ee1a630a1d0560453c28e9_max_476x317.jpeg",
+      "url": "property-photo/707f8bafa/96379296/707f8bafa4ee1a630a1d0560453c28e9.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f0e7fa08a/96379296/f0e7fa08a5ecdd95297dd59f3d45226f_max_476x317.jpeg",
+      "url": "property-photo/f0e7fa08a/96379296/f0e7fa08a5ecdd95297dd59f3d45226f.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/418456ddb/96379296/418456ddbfde0a65f4d75f754a090ec3_max_476x317.jpeg",
+      "url": "property-photo/418456ddb/96379296/418456ddbfde0a65f4d75f754a090ec3.jpeg",
+      "caption": null
+    }
+  ],
+  "propertySubType": "Maisonette",
+  "tenure": {
+    "tenureType": null
+  },
+  "letAvailableDate": "2027-01-16T00:00:00Z",
+  "listingUpdate": {
+    "listingUpdateReason": "new",
+    "listingUpdateDate": "2026-12-11T16:16:08Z"
+  },
+  "price": {
+    "amount": 2750,
+    "frequency": "weekly",
+    "currencyCode": "GBP",
+    "displayPrices": [
+      {
+        "displayPrice": "\u00a311,917 pcm",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a311.9k"
+      },
+      {
+        "displayPrice": "\u00a32,750 pw",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32.8k"
+      }
+    ]
+  },
+  "premiumListing": false,
+  "featuredProperty": false,
+  "commercialSearchProminenceSelected": false,
+  "customer": {
+    "branchId": 274817,
+    "brandPlusLogoURI": "/partner-logo/32575790-PRODUCTS_LOGO-1766057087.jpeg",
+    "contactTelephone": "020 7046 0256",
+    "branchDisplayName": "Myspace, London",
+    "branchName": "London",
+    "brandTradingName": "Myspace",
+    "branchLandingPageUrl": "/estate-agents/agent/Myspace/London-274817.html",
+    "development": false,
+    "mediaServerUrl": "https://media.rightmove.co.uk:443",
+    "showReducedProperties": true,
+    "hasBrandPlus": true,
+    "commercial": false,
+    "showOnMap": true,
+    "enhancedListing": false,
+    "buildToRentListing": false,
+    "developmentContent": null,
+    "buildToRent": false,
+    "buildToRentBenefits": [],
+    "updateDate": "2026-10-01T09:18:12Z",
+    "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/32575790-PRODUCTS_LOGO-1766057087.jpeg",
+    "primaryBrandColour": null,
+    "premiumListingFeatures": [
+      "KEY_FEATURES",
+      "VIDEO",
+      "LARGER_LISTING",
+      "MAP"
+    ]
+  },
+  "distance": null,
+  "transactionType": "rent",
+  "productLabel": {
+    "productLabelText": null,
+    "spotlightLabel": false
+  },
+  "commercial": false,
+  "development": false,
+  "residential": true,
+  "students": false,
+  "auction": false,
+  "feesApply": true,
+  "feesApplyText": ".",
+  "displaySize": "",
+  "showOnMap": true,
+  "propertyUrl": "/properties/96379296#/?channel=RES_LET",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=96379296",
+  "staticMapUrl": null,
+  "channel": "RENT",
+  "firstVisibleDate": "2026-12-11T16:10:57Z",
+  "keywords": [],
+  "tags": [],
+  "keywordMatchType": "no_keyword",
+  "saved": false,
+  "hidden": false,
+  "onlineViewingsAvailable": false,
+  "lozengeModel": {
+    "matchingLozenges": []
+  },
+  "streetView": {
+    "showStreetView": true
+  },
+  "enquiredTimestamp": null,
+  "updateDate": "2026-12-11T16:16:08Z",
+  "enquiryAddedTimestamp": null,
+  "enquiryCalledTimestamp": null,
+  "reviews": null,
+  "keyFeatures": [
+    {
+      "order": 1,
+      "description": "Private Balcony",
+      "htmlDescription": "Private Balcony"
+    },
+    {
+      "order": 2,
+      "description": "Close to Regents Canal",
+      "htmlDescription": "Close to Regents Canal"
+    },
+    {
+      "order": 3,
+      "description": "Canal View",
+      "htmlDescription": "Canal View"
+    },
+    {
+      "order": 4,
+      "description": "Fitted Kitchen",
+      "htmlDescription": "Fitted Kitchen"
+    },
+    {
+      "order": 5,
+      "description": "Close to public transport",
+      "htmlDescription": "Close to public transport"
+    },
+    {
+      "order": 6,
+      "description": "Two double bedrooms",
+      "htmlDescription": "Two double bedrooms"
+    }
+  ],
+  "enhancedListing": false,
+  "propertyImages": {
+    "images": [
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/78ff345fa/96379296/78ff345faaf6cc71e9ec9a0fa016adad_max_476x317.jpeg",
+        "url": "property-photo/78ff345fa/96379296/78ff345faaf6cc71e9ec9a0fa016adad.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ecd8fb47e/96379296/ecd8fb47ee16ffbbaebe4191cd858785_max_476x317.jpeg",
+        "url": "property-photo/ecd8fb47e/96379296/ecd8fb47ee16ffbbaebe4191cd858785.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1bb1e0947/96379296/1bb1e0947e4770977e8e964c44a697a9_max_476x317.jpeg",
+        "url": "property-photo/1bb1e0947/96379296/1bb1e0947e4770977e8e964c44a697a9.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6765b4b71/96379296/6765b4b7130b1a348be6297d6c3fcbf0_max_476x317.jpeg",
+        "url": "property-photo/6765b4b71/96379296/6765b4b7130b1a348be6297d6c3fcbf0.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/707f8bafa/96379296/707f8bafa4ee1a630a1d0560453c28e9_max_476x317.jpeg",
+        "url": "property-photo/707f8bafa/96379296/707f8bafa4ee1a630a1d0560453c28e9.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f0e7fa08a/96379296/f0e7fa08a5ecdd95297dd59f3d45226f_max_476x317.jpeg",
+        "url": "property-photo/f0e7fa08a/96379296/f0e7fa08a5ecdd95297dd59f3d45226f.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/418456ddb/96379296/418456ddbfde0a65f4d75f754a090ec3_max_476x317.jpeg",
+        "url": "property-photo/418456ddb/96379296/418456ddbfde0a65f4d75f754a090ec3.jpeg",
+        "caption": null
+      }
+    ],
+    "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/78ff345fa/96379296/78ff345faaf6cc71e9ec9a0fa016adad_max_476x317.jpeg",
+    "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/78ff345fa/96379296/78ff345faaf6cc71e9ec9a0fa016adad_max_296x197.jpeg"
+  },
+  "formattedBranchName": " by Myspace, London",
+  "addedOrReduced": "Added yesterday",
+  "formattedDistance": "",
+  "heading": "",
+  "propertyTypeFullDescription": "2 bedroom maisonette",
+  "displayStatus": "",
+  "isRecent": true,
+  "hasBrandPlus": true
+}

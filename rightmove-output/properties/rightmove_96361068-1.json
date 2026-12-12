@@ -1,0 +1,268 @@
+{
+  "source": "rightmove",
+  "scraped_at": "2026-12-12T14:03:58.950029+00:00",
+  "postcode": "N7 6DJ",
+  "id": 96361068,
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "numberOfImages": 9,
+  "numberOfFloorplans": 0,
+  "numberOfVirtualTours": 0,
+  "summary": "Discover a smartly finished one-bedroom apartment in Holloway, featuring a separate reception room, fitted kitchen, double bedroom with built-in wardrobes and modern bathroom. EPC D. Approx. 344 sq ft.",
+  "displayAddress": "Hornsey Road, Holloway, London",
+  "countryCode": "GB",
+  "ukCountry": "England",
+  "location": {
+    "latitude": 51.55661,
+    "longitude": -0.1122
+  },
+  "images": [
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7dabcd9fd/96361068/7dabcd9fd19f1f92db63c3a2beee8984_max_476x317.jpeg",
+      "url": "property-photo/7dabcd9fd/96361068/7dabcd9fd19f1f92db63c3a2beee8984.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8268d9124/96361068/8268d9124aaf3924c6286406cacfa473_max_476x317.jpeg",
+      "url": "property-photo/8268d9124/96361068/8268d9124aaf3924c6286406cacfa473.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/32c58272a/96361068/32c58272a4ec06e0768b2ce59f67ebf5_max_476x317.jpeg",
+      "url": "property-photo/32c58272a/96361068/32c58272a4ec06e0768b2ce59f67ebf5.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5451e0e22/96361068/5451e0e226a3a0a9dfaedffb06ca3419_max_476x317.jpeg",
+      "url": "property-photo/5451e0e22/96361068/5451e0e226a3a0a9dfaedffb06ca3419.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c3e79baf1/96361068/c3e79baf166b9b8f2de1e45f04d3f041_max_476x317.jpeg",
+      "url": "property-photo/c3e79baf1/96361068/c3e79baf166b9b8f2de1e45f04d3f041.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b9411684d/96361068/b9411684de3bc94f23d94d3e14ee3a3d_max_476x317.jpeg",
+      "url": "property-photo/b9411684d/96361068/b9411684de3bc94f23d94d3e14ee3a3d.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/af115d8ba/96361068/af115d8ba8cf4262faf28d135e464265_max_476x317.jpeg",
+      "url": "property-photo/af115d8ba/96361068/af115d8ba8cf4262faf28d135e464265.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fba2fac26/96361068/fba2fac2696ea847af461f904b2b5ec1_max_476x317.jpeg",
+      "url": "property-photo/fba2fac26/96361068/fba2fac2696ea847af461f904b2b5ec1.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1e77fe857/96361068/1e77fe857db7f2a97c4da25565f86fd5_max_476x317.jpeg",
+      "url": "property-photo/1e77fe857/96361068/1e77fe857db7f2a97c4da25565f86fd5.jpeg",
+      "caption": null
+    }
+  ],
+  "propertySubType": "Apartment",
+  "tenure": {
+    "tenureType": null
+  },
+  "letAvailableDate": null,
+  "listingUpdate": {
+    "listingUpdateReason": "new",
+    "listingUpdateDate": "2026-12-11T11:00:13Z"
+  },
+  "price": {
+    "amount": 1700,
+    "frequency": "monthly",
+    "currencyCode": "GBP",
+    "displayPrices": [
+      {
+        "displayPrice": "\u00a31,700 pcm",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a31.7k"
+      },
+      {
+        "displayPrice": "\u00a3392 pw",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a31.7k"
+      }
+    ]
+  },
+  "premiumListing": true,
+  "featuredProperty": false,
+  "commercialSearchProminenceSelected": false,
+  "customer": {
+    "branchId": 247697,
+    "brandPlusLogoURI": "/partner-logo/28087760-PRODUCTS_LOGO-1766067044.png",
+    "contactTelephone": "020 3870 5045",
+    "branchDisplayName": "David Astburys, Islington",
+    "branchName": "Islington",
+    "brandTradingName": "David Astburys",
+    "branchLandingPageUrl": "/estate-agents/agent/David-Astburys/Islington-247697.html",
+    "development": false,
+    "mediaServerUrl": "https://media.rightmove.co.uk:443",
+    "showReducedProperties": true,
+    "hasBrandPlus": true,
+    "commercial": false,
+    "showOnMap": true,
+    "enhancedListing": false,
+    "buildToRentListing": false,
+    "developmentContent": null,
+    "buildToRent": false,
+    "buildToRentBenefits": [],
+    "updateDate": "2026-04-29T17:15:31Z",
+    "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/28087760-PRODUCTS_LOGO-1766067044.png",
+    "primaryBrandColour": null,
+    "premiumListingFeatures": [
+      "KEY_FEATURES",
+      "VIDEO",
+      "LARGER_LISTING",
+      "MAP"
+    ]
+  },
+  "distance": null,
+  "transactionType": "rent",
+  "productLabel": {
+    "productLabelText": "Premium Listing",
+    "spotlightLabel": false
+  },
+  "commercial": false,
+  "development": false,
+  "residential": true,
+  "students": false,
+  "auction": false,
+  "feesApply": true,
+  "feesApplyText": "Company Information\n\nCrouch End Office \nDavid Astburys Ltd\nCompany Registration Number: 10474483\nRegistered Office: 27 Mortimer Street, London, W1T 3BL\n\n\nIslington Office\nDavid Astbuys N1 Ltd\nCompany Registration Number: 13761424\nRegistered Office: 27 Mortimer Street, London, W1T 3BL\n\nHampstead Office\nHexlink Limited\nCompany Registration Number: 04684693 \nRegistered Office: 27 Mortimer Street, London, W1T 3BL \n\nTenant Fees / Permitted Payments\n-\tHolding Deposit: One week's rent\n-\tSecurity Deposit: Five weeks' rent (under \u00a350,000 per annum) or six weeks' rent (over \u00a350,000 per annum)\n\nPermitted payments during the tenancy include:\n-\t\u00a350 (inc. VAT) for variation of contract\n-\t\u00a350 (inc. VAT) for change of sharer\n-\tInterest on unpaid rent at 3% (3.6% inc VAT) above the Bank of England Base Rate (applicable after 14 days)\n-\tReasonable costs for lost keys or security devices\n-\tReasonable costs associated with early termination of the tenancy\n\nClient Money Protection\n\n\n\nDavid Astburys is a member of the Propertymark Client Money Protection Scheme. \n\nOur membership is available on our website .davidastburys.com\n\nRedress Scheme\n\nDavid Astburys is a member of The Property Ombudsman Scheme (Membership No. T08450).   \n\nOur membership certificate is available on our website .davidastburys.com\n\nIf you have any further questions about our fees, please contact a member of staff \n",
+  "displaySize": "344 sq. ft.",
+  "showOnMap": true,
+  "propertyUrl": "/properties/96361068#/?channel=RES_LET",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=96361068",
+  "staticMapUrl": null,
+  "channel": "RENT",
+  "firstVisibleDate": "2026-12-11T10:54:21Z",
+  "keywords": [],
+  "tags": [],
+  "keywordMatchType": "no_keyword",
+  "saved": false,
+  "hidden": false,
+  "onlineViewingsAvailable": false,
+  "lozengeModel": {
+    "matchingLozenges": []
+  },
+  "streetView": {
+    "showStreetView": true
+  },
+  "enquiredTimestamp": null,
+  "updateDate": "2026-12-12T05:30:59Z",
+  "enquiryAddedTimestamp": null,
+  "enquiryCalledTimestamp": null,
+  "reviews": null,
+  "keyFeatures": [
+    {
+      "order": 1,
+      "description": "One Double Bedroom",
+      "htmlDescription": "One Double Bedroom"
+    },
+    {
+      "order": 2,
+      "description": "Ground Floor",
+      "htmlDescription": "Ground Floor"
+    },
+    {
+      "order": 3,
+      "description": "Wood Floors",
+      "htmlDescription": "Wood Floors"
+    },
+    {
+      "order": 4,
+      "description": "Separate Kitchen",
+      "htmlDescription": "Separate Kitchen "
+    },
+    {
+      "order": 5,
+      "description": "Modern Bathroom",
+      "htmlDescription": "Modern Bathroom"
+    },
+    {
+      "order": 6,
+      "description": "Built-In Wardrobes",
+      "htmlDescription": "Built-In Wardrobes"
+    },
+    {
+      "order": 7,
+      "description": "Integrated Appliances",
+      "htmlDescription": "Integrated Appliances"
+    },
+    {
+      "order": 8,
+      "description": "Close To Local Amenities",
+      "htmlDescription": "Close To Local Amenities"
+    },
+    {
+      "order": 9,
+      "description": "Approx. 344 Sq Ft",
+      "htmlDescription": "Approx. 344 Sq Ft"
+    }
+  ],
+  "enhancedListing": false,
+  "propertyImages": {
+    "images": [
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7dabcd9fd/96361068/7dabcd9fd19f1f92db63c3a2beee8984_max_476x317.jpeg",
+        "url": "property-photo/7dabcd9fd/96361068/7dabcd9fd19f1f92db63c3a2beee8984.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8268d9124/96361068/8268d9124aaf3924c6286406cacfa473_max_476x317.jpeg",
+        "url": "property-photo/8268d9124/96361068/8268d9124aaf3924c6286406cacfa473.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/32c58272a/96361068/32c58272a4ec06e0768b2ce59f67ebf5_max_476x317.jpeg",
+        "url": "property-photo/32c58272a/96361068/32c58272a4ec06e0768b2ce59f67ebf5.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5451e0e22/96361068/5451e0e226a3a0a9dfaedffb06ca3419_max_476x317.jpeg",
+        "url": "property-photo/5451e0e22/96361068/5451e0e226a3a0a9dfaedffb06ca3419.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c3e79baf1/96361068/c3e79baf166b9b8f2de1e45f04d3f041_max_476x317.jpeg",
+        "url": "property-photo/c3e79baf1/96361068/c3e79baf166b9b8f2de1e45f04d3f041.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b9411684d/96361068/b9411684de3bc94f23d94d3e14ee3a3d_max_476x317.jpeg",
+        "url": "property-photo/b9411684d/96361068/b9411684de3bc94f23d94d3e14ee3a3d.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/af115d8ba/96361068/af115d8ba8cf4262faf28d135e464265_max_476x317.jpeg",
+        "url": "property-photo/af115d8ba/96361068/af115d8ba8cf4262faf28d135e464265.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fba2fac26/96361068/fba2fac2696ea847af461f904b2b5ec1_max_476x317.jpeg",
+        "url": "property-photo/fba2fac26/96361068/fba2fac2696ea847af461f904b2b5ec1.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1e77fe857/96361068/1e77fe857db7f2a97c4da25565f86fd5_max_476x317.jpeg",
+        "url": "property-photo/1e77fe857/96361068/1e77fe857db7f2a97c4da25565f86fd5.jpeg",
+        "caption": null
+      }
+    ],
+    "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7dabcd9fd/96361068/7dabcd9fd19f1f92db63c3a2beee8984_max_476x317.jpeg",
+    "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7dabcd9fd/96361068/7dabcd9fd19f1f92db63c3a2beee8984_max_296x197.jpeg"
+  },
+  "formattedBranchName": " by David Astburys, Islington",
+  "addedOrReduced": "Added yesterday",
+  "formattedDistance": "",
+  "heading": "",
+  "propertyTypeFullDescription": "1 bedroom apartment",
+  "displayStatus": "",
+  "isRecent": true,
+  "hasBrandPlus": true
+}

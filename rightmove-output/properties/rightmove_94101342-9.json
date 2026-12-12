@@ -1,0 +1,228 @@
+{
+  "source": "rightmove",
+  "scraped_at": "2026-12-12T12:59:59.515407+00:00",
+  "postcode": "N19 5QU",
+  "id": 94101342,
+  "bedrooms": 3,
+  "bathrooms": 1,
+  "numberOfImages": 9,
+  "numberOfFloorplans": 0,
+  "numberOfVirtualTours": 1,
+  "summary": "A beautifully presented 3-bedroom flat in Archway, N19, offering stylish interiors, natural light, and excellent transport links.",
+  "displayAddress": "Junction Road, London N19",
+  "countryCode": "GB",
+  "ukCountry": "England",
+  "location": {
+    "latitude": 51.563775,
+    "longitude": -0.135263
+  },
+  "images": [
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/14bdd4528/94101342/14bdd45281c5d24231bc8f5f79484b6b_max_476x317.jpeg",
+      "url": "property-photo/14bdd4528/94101342/14bdd45281c5d24231bc8f5f79484b6b.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ec10e164e/94101342/ec10e164edbf2a700e80b669dbff91f2_max_476x317.jpeg",
+      "url": "property-photo/ec10e164e/94101342/ec10e164edbf2a700e80b669dbff91f2.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2cdaa7979/94101342/2cdaa7979da510bf740e4ebaf6e03353_max_476x317.jpeg",
+      "url": "property-photo/2cdaa7979/94101342/2cdaa7979da510bf740e4ebaf6e03353.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c55e2a790/94101342/c55e2a790a9d263b53c3b9d999d1450a_max_476x317.jpeg",
+      "url": "property-photo/c55e2a790/94101342/c55e2a790a9d263b53c3b9d999d1450a.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bbebf3927/94101342/bbebf3927f2f29ff961f12567b131e2d_max_476x317.jpeg",
+      "url": "property-photo/bbebf3927/94101342/bbebf3927f2f29ff961f12567b131e2d.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f34112670/94101342/f341126709337d7e4df8080ddcd51647_max_476x317.jpeg",
+      "url": "property-photo/f34112670/94101342/f341126709337d7e4df8080ddcd51647.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/085d7f309/94101342/085d7f309d7931d30ca5d8cb2cf9e001_max_476x317.jpeg",
+      "url": "property-photo/085d7f309/94101342/085d7f309d7931d30ca5d8cb2cf9e001.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/967ac4268/94101342/967ac4268acea70499c5de95dbfd38fc_max_476x317.jpeg",
+      "url": "property-photo/967ac4268/94101342/967ac4268acea70499c5de95dbfd38fc.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d0b29e9e5/94101342/d0b29e9e57b4103338197c7cd027f5a7_max_476x317.jpeg",
+      "url": "property-photo/d0b29e9e5/94101342/d0b29e9e57b4103338197c7cd027f5a7.jpeg",
+      "caption": null
+    }
+  ],
+  "propertySubType": "Flat",
+  "tenure": {
+    "tenureType": null
+  },
+  "letAvailableDate": null,
+  "listingUpdate": {
+    "listingUpdateReason": "price_reduced",
+    "listingUpdateDate": "2026-11-23T09:51:18Z"
+  },
+  "price": {
+    "amount": 2900,
+    "frequency": "monthly",
+    "currencyCode": "GBP",
+    "displayPrices": [
+      {
+        "displayPrice": "\u00a32,900 pcm",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32.9k"
+      },
+      {
+        "displayPrice": "\u00a3669 pw",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32.9k"
+      }
+    ]
+  },
+  "premiumListing": false,
+  "featuredProperty": false,
+  "commercialSearchProminenceSelected": false,
+  "customer": {
+    "branchId": 67576,
+    "brandPlusLogoURI": "/partner-logo/7838992-PRODUCTS_LOGO-1766066164.jpeg",
+    "contactTelephone": "020 7263 3555",
+    "branchDisplayName": "Stelfort, London",
+    "branchName": "London",
+    "brandTradingName": "Stelfort",
+    "branchLandingPageUrl": "/estate-agents/agent/Stelfort/London-67576.html",
+    "development": false,
+    "mediaServerUrl": "https://media.rightmove.co.uk:443",
+    "showReducedProperties": true,
+    "hasBrandPlus": true,
+    "commercial": false,
+    "showOnMap": true,
+    "enhancedListing": false,
+    "buildToRentListing": false,
+    "developmentContent": null,
+    "buildToRent": false,
+    "buildToRentBenefits": [],
+    "updateDate": "2026-03-16T10:23:20Z",
+    "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/7838992-PRODUCTS_LOGO-1766066164.jpeg",
+    "primaryBrandColour": null,
+    "premiumListingFeatures": [
+      "KEY_FEATURES",
+      "VIDEO",
+      "LARGER_LISTING",
+      "MAP"
+    ]
+  },
+  "distance": null,
+  "transactionType": "rent",
+  "productLabel": {
+    "productLabelText": null,
+    "spotlightLabel": false
+  },
+  "commercial": false,
+  "development": false,
+  "residential": true,
+  "students": false,
+  "auction": false,
+  "feesApply": true,
+  "feesApplyText": "<p>Relevant letting payments that may occur apart from a month rent and tenant protection information.</p><br /><p>Permitted payments</p><br /><p><br /> Before the tenancy starts (payable to Stelfort 'The Agent')<br /> Holding Deposit: 1 week's rent<br /> Deposit: 5 weeks' rent</p><br /><p>\u00a0</p><br /><p>During the tenancy</p><br /><p>Changes to the tenancy agreement: \u00a350<br /> Payment of interest for the late payment of rent at a rate of 3%<br /> Lost key or security device: Equivalent to cost incurred.</p><br /><p>\u00a0</p><br /><p>\u00a0</p><br /><p>Stelfort is a member of Safeagent Scheme and Safeagent Client Money Protection Scheme, and also a member of The Property Ombudsman which is a redress scheme. You can find out more details on the agent's website or by contacting the agent directly.\u00a0</p><br /><br />",
+  "displaySize": "",
+  "showOnMap": true,
+  "propertyUrl": "/properties/94101342#/?channel=RES_LET",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=94101342",
+  "staticMapUrl": null,
+  "channel": "RENT",
+  "firstVisibleDate": "2026-10-08T18:28:15Z",
+  "keywords": [],
+  "tags": [],
+  "keywordMatchType": "no_keyword",
+  "saved": false,
+  "hidden": false,
+  "onlineViewingsAvailable": false,
+  "lozengeModel": {
+    "matchingLozenges": []
+  },
+  "streetView": {
+    "showStreetView": true
+  },
+  "enquiredTimestamp": null,
+  "updateDate": "2026-12-11T14:39:07Z",
+  "enquiryAddedTimestamp": null,
+  "enquiryCalledTimestamp": null,
+  "reviews": null,
+  "keyFeatures": [],
+  "virtualTours": [
+    {
+      "url": "https://www.youtube.com/watch?v=XzUAsRQLOR4",
+      "provider": "YOUTUBE"
+    }
+  ],
+  "enhancedListing": false,
+  "propertyImages": {
+    "images": [
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/14bdd4528/94101342/14bdd45281c5d24231bc8f5f79484b6b_max_476x317.jpeg",
+        "url": "property-photo/14bdd4528/94101342/14bdd45281c5d24231bc8f5f79484b6b.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ec10e164e/94101342/ec10e164edbf2a700e80b669dbff91f2_max_476x317.jpeg",
+        "url": "property-photo/ec10e164e/94101342/ec10e164edbf2a700e80b669dbff91f2.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2cdaa7979/94101342/2cdaa7979da510bf740e4ebaf6e03353_max_476x317.jpeg",
+        "url": "property-photo/2cdaa7979/94101342/2cdaa7979da510bf740e4ebaf6e03353.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c55e2a790/94101342/c55e2a790a9d263b53c3b9d999d1450a_max_476x317.jpeg",
+        "url": "property-photo/c55e2a790/94101342/c55e2a790a9d263b53c3b9d999d1450a.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bbebf3927/94101342/bbebf3927f2f29ff961f12567b131e2d_max_476x317.jpeg",
+        "url": "property-photo/bbebf3927/94101342/bbebf3927f2f29ff961f12567b131e2d.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f34112670/94101342/f341126709337d7e4df8080ddcd51647_max_476x317.jpeg",
+        "url": "property-photo/f34112670/94101342/f341126709337d7e4df8080ddcd51647.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/085d7f309/94101342/085d7f309d7931d30ca5d8cb2cf9e001_max_476x317.jpeg",
+        "url": "property-photo/085d7f309/94101342/085d7f309d7931d30ca5d8cb2cf9e001.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/967ac4268/94101342/967ac4268acea70499c5de95dbfd38fc_max_476x317.jpeg",
+        "url": "property-photo/967ac4268/94101342/967ac4268acea70499c5de95dbfd38fc.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d0b29e9e5/94101342/d0b29e9e57b4103338197c7cd027f5a7_max_476x317.jpeg",
+        "url": "property-photo/d0b29e9e5/94101342/d0b29e9e57b4103338197c7cd027f5a7.jpeg",
+        "caption": null
+      }
+    ],
+    "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/14bdd4528/94101342/14bdd45281c5d24231bc8f5f79484b6b_max_476x317.jpeg",
+    "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/14bdd4528/94101342/14bdd45281c5d24231bc8f5f79484b6b_max_296x197.jpeg"
+  },
+  "formattedBranchName": " by Stelfort, London",
+  "addedOrReduced": "Reduced on 23/11/2026",
+  "formattedDistance": "",
+  "heading": "",
+  "propertyTypeFullDescription": "3 bedroom flat",
+  "displayStatus": "",
+  "isRecent": false,
+  "hasBrandPlus": true
+}
