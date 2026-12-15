@@ -1,0 +1,293 @@
+{
+  "source": "rightmove",
+  "scraped_at": "2026-12-15T15:48:51.813554+00:00",
+  "postcode": "EC1Y 8LP",
+  "id": 96454416,
+  "bedrooms": 2,
+  "bathrooms": 1,
+  "numberOfImages": 12,
+  "numberOfFloorplans": 1,
+  "numberOfVirtualTours": 0,
+  "summary": "An exceptional two-bedroom apartment situated on the third floor of an exclusive period building, offering generous living accommodation and stunning views across the tranquil grounds of the Honourable Artillery Company.",
+  "displayAddress": "Bunhill Row, London, EC1Y",
+  "countryCode": "GB",
+  "ukCountry": "England",
+  "location": {
+    "latitude": 51.522683,
+    "longitude": -0.089676
+  },
+  "images": [
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6355e9e07/96454416/6355e9e07a1c84b7e3686924d2208acd_max_476x317.jpeg",
+      "url": "property-photo/6355e9e07/96454416/6355e9e07a1c84b7e3686924d2208acd.jpeg",
+      "caption": "Views Over HAC Grounds"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b19341c4d/96454416/b19341c4dfcfab21f99d7b33da9172cf_max_476x317.jpeg",
+      "url": "property-photo/b19341c4d/96454416/b19341c4dfcfab21f99d7b33da9172cf.jpeg",
+      "caption": "Private Balcony"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8d85685a2/96454416/8d85685a2ad461de2b7143f21fb70cd5_max_476x317.jpeg",
+      "url": "property-photo/8d85685a2/96454416/8d85685a2ad461de2b7143f21fb70cd5.jpeg",
+      "caption": "Reception Room"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3ca6c9681/96454416/3ca6c9681fd7257a18d0e1d2978ee8f5_max_476x317.jpeg",
+      "url": "property-photo/3ca6c9681/96454416/3ca6c9681fd7257a18d0e1d2978ee8f5.jpeg",
+      "caption": "Reception Room"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/830549652/96454416/8305496528eaa12880b690d1bedc2288_max_476x317.jpeg",
+      "url": "property-photo/830549652/96454416/8305496528eaa12880b690d1bedc2288.jpeg",
+      "caption": "Kitchen"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d8d074f9d/96454416/d8d074f9d6c768c01c17bc2c659e1d41_max_476x317.jpeg",
+      "url": "property-photo/d8d074f9d/96454416/d8d074f9d6c768c01c17bc2c659e1d41.jpeg",
+      "caption": "Kitchen"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d0a423594/96454416/d0a4235944e2e6293776b75ee374640f_max_476x317.jpeg",
+      "url": "property-photo/d0a423594/96454416/d0a4235944e2e6293776b75ee374640f.jpeg",
+      "caption": "Bedroom One"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2f4ab7af1/96454416/2f4ab7af14b99e8add0ac9f31884deea_max_476x317.jpeg",
+      "url": "property-photo/2f4ab7af1/96454416/2f4ab7af14b99e8add0ac9f31884deea.jpeg",
+      "caption": "Bedroom One"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/da50520d9/96454416/da50520d9be35f352a4df8daa79622f7_max_476x317.jpeg",
+      "url": "property-photo/da50520d9/96454416/da50520d9be35f352a4df8daa79622f7.jpeg",
+      "caption": "Bedroom Two"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2f14b3a12/96454416/2f14b3a126380e6103952329a366cb4f_max_476x317.jpeg",
+      "url": "property-photo/2f14b3a12/96454416/2f14b3a126380e6103952329a366cb4f.jpeg",
+      "caption": "Bedroom Two"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/24bae690e/96454416/24bae690ee0cbe49b0936213ff66ac08_max_476x317.jpeg",
+      "url": "property-photo/24bae690e/96454416/24bae690ee0cbe49b0936213ff66ac08.jpeg",
+      "caption": "Bathroom"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ba2529ca7/96454416/ba2529ca7a8a56de96292f942e59589a_max_476x317.jpeg",
+      "url": "property-photo/ba2529ca7/96454416/ba2529ca7a8a56de96292f942e59589a.jpeg",
+      "caption": "Bunhill Row"
+    }
+  ],
+  "propertySubType": "Flat",
+  "tenure": {
+    "tenureType": null
+  },
+  "letAvailableDate": "2027-01-29T00:00:00Z",
+  "listingUpdate": {
+    "listingUpdateReason": "new",
+    "listingUpdateDate": "2026-12-14T17:26:07Z"
+  },
+  "price": {
+    "amount": 3100,
+    "frequency": "monthly",
+    "currencyCode": "GBP",
+    "displayPrices": [
+      {
+        "displayPrice": "\u00a33,100 pcm",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a33.1k"
+      },
+      {
+        "displayPrice": "\u00a3715 pw",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a33.1k"
+      }
+    ]
+  },
+  "premiumListing": false,
+  "featuredProperty": false,
+  "commercialSearchProminenceSelected": false,
+  "customer": {
+    "branchId": 87247,
+    "brandPlusLogoURI": "/partner-logo/11894584-LOGO-1770972312389.png",
+    "contactTelephone": "020 3889 9013",
+    "branchDisplayName": "Daniel Watney, London",
+    "branchName": "London",
+    "brandTradingName": "Daniel Watney",
+    "branchLandingPageUrl": "/estate-agents/agent/Daniel-Watney/London-87247.html",
+    "development": false,
+    "mediaServerUrl": "https://media.rightmove.co.uk:443",
+    "showReducedProperties": true,
+    "hasBrandPlus": true,
+    "commercial": false,
+    "showOnMap": true,
+    "enhancedListing": false,
+    "buildToRentListing": false,
+    "developmentContent": null,
+    "buildToRent": false,
+    "buildToRentBenefits": [],
+    "updateDate": "2026-11-02T09:58:52Z",
+    "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/11894584-LOGO-1770972312389.png",
+    "primaryBrandColour": null,
+    "premiumListingFeatures": [
+      "KEY_FEATURES",
+      "VIDEO",
+      "LARGER_LISTING",
+      "MAP"
+    ]
+  },
+  "distance": null,
+  "transactionType": "rent",
+  "productLabel": {
+    "productLabelText": null,
+    "spotlightLabel": false
+  },
+  "commercial": false,
+  "development": false,
+  "residential": true,
+  "students": false,
+  "auction": false,
+  "feesApply": true,
+  "feesApplyText": null,
+  "displaySize": "784 sq. ft.",
+  "showOnMap": true,
+  "propertyUrl": "/properties/96454416#/?channel=RES_LET",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=96454416",
+  "staticMapUrl": null,
+  "channel": "RENT",
+  "firstVisibleDate": "2026-12-14T17:20:39Z",
+  "keywords": [],
+  "tags": [],
+  "keywordMatchType": "no_keyword",
+  "saved": false,
+  "hidden": false,
+  "onlineViewingsAvailable": false,
+  "lozengeModel": {
+    "matchingLozenges": []
+  },
+  "streetView": {
+    "showStreetView": true
+  },
+  "enquiredTimestamp": null,
+  "updateDate": "2026-12-14T17:26:07Z",
+  "enquiryAddedTimestamp": null,
+  "enquiryCalledTimestamp": null,
+  "reviews": null,
+  "keyFeatures": [
+    {
+      "order": 1,
+      "description": "Two Bedrooms",
+      "htmlDescription": "Two Bedrooms"
+    },
+    {
+      "order": 2,
+      "description": "784 Sq. Ft",
+      "htmlDescription": "784 Sq. Ft"
+    },
+    {
+      "order": 3,
+      "description": "Council Tax Band - F (Islington)",
+      "htmlDescription": "Council Tax Band - F (Islington)"
+    },
+    {
+      "order": 4,
+      "description": "EPC - C",
+      "htmlDescription": "EPC - C"
+    },
+    {
+      "order": 5,
+      "description": "Zero Deposit Scheme Available",
+      "htmlDescription": "Zero Deposit Scheme Available"
+    },
+    {
+      "order": 6,
+      "description": "No Lift Access",
+      "htmlDescription": "No Lift Access"
+    },
+    {
+      "order": 7,
+      "description": "Private Balcony",
+      "htmlDescription": "Private Balcony"
+    },
+    {
+      "order": 8,
+      "description": "Views Over HAC Grounds",
+      "htmlDescription": "Views Over HAC Grounds"
+    }
+  ],
+  "enhancedListing": false,
+  "propertyImages": {
+    "images": [
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6355e9e07/96454416/6355e9e07a1c84b7e3686924d2208acd_max_476x317.jpeg",
+        "url": "property-photo/6355e9e07/96454416/6355e9e07a1c84b7e3686924d2208acd.jpeg",
+        "caption": "Views Over HAC Grounds"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b19341c4d/96454416/b19341c4dfcfab21f99d7b33da9172cf_max_476x317.jpeg",
+        "url": "property-photo/b19341c4d/96454416/b19341c4dfcfab21f99d7b33da9172cf.jpeg",
+        "caption": "Private Balcony"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8d85685a2/96454416/8d85685a2ad461de2b7143f21fb70cd5_max_476x317.jpeg",
+        "url": "property-photo/8d85685a2/96454416/8d85685a2ad461de2b7143f21fb70cd5.jpeg",
+        "caption": "Reception Room"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3ca6c9681/96454416/3ca6c9681fd7257a18d0e1d2978ee8f5_max_476x317.jpeg",
+        "url": "property-photo/3ca6c9681/96454416/3ca6c9681fd7257a18d0e1d2978ee8f5.jpeg",
+        "caption": "Reception Room"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/830549652/96454416/8305496528eaa12880b690d1bedc2288_max_476x317.jpeg",
+        "url": "property-photo/830549652/96454416/8305496528eaa12880b690d1bedc2288.jpeg",
+        "caption": "Kitchen"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d8d074f9d/96454416/d8d074f9d6c768c01c17bc2c659e1d41_max_476x317.jpeg",
+        "url": "property-photo/d8d074f9d/96454416/d8d074f9d6c768c01c17bc2c659e1d41.jpeg",
+        "caption": "Kitchen"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d0a423594/96454416/d0a4235944e2e6293776b75ee374640f_max_476x317.jpeg",
+        "url": "property-photo/d0a423594/96454416/d0a4235944e2e6293776b75ee374640f.jpeg",
+        "caption": "Bedroom One"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2f4ab7af1/96454416/2f4ab7af14b99e8add0ac9f31884deea_max_476x317.jpeg",
+        "url": "property-photo/2f4ab7af1/96454416/2f4ab7af14b99e8add0ac9f31884deea.jpeg",
+        "caption": "Bedroom One"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/da50520d9/96454416/da50520d9be35f352a4df8daa79622f7_max_476x317.jpeg",
+        "url": "property-photo/da50520d9/96454416/da50520d9be35f352a4df8daa79622f7.jpeg",
+        "caption": "Bedroom Two"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2f14b3a12/96454416/2f14b3a126380e6103952329a366cb4f_max_476x317.jpeg",
+        "url": "property-photo/2f14b3a12/96454416/2f14b3a126380e6103952329a366cb4f.jpeg",
+        "caption": "Bedroom Two"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/24bae690e/96454416/24bae690ee0cbe49b0936213ff66ac08_max_476x317.jpeg",
+        "url": "property-photo/24bae690e/96454416/24bae690ee0cbe49b0936213ff66ac08.jpeg",
+        "caption": "Bathroom"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ba2529ca7/96454416/ba2529ca7a8a56de96292f942e59589a_max_476x317.jpeg",
+        "url": "property-photo/ba2529ca7/96454416/ba2529ca7a8a56de96292f942e59589a.jpeg",
+        "caption": "Bunhill Row"
+      }
+    ],
+    "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6355e9e07/96454416/6355e9e07a1c84b7e3686924d2208acd_max_476x317.jpeg",
+    "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6355e9e07/96454416/6355e9e07a1c84b7e3686924d2208acd_max_296x197.jpeg"
+  },
+  "formattedBranchName": " by Daniel Watney, London",
+  "addedOrReduced": "Added yesterday",
+  "formattedDistance": "",
+  "heading": "",
+  "propertyTypeFullDescription": "2 bedroom flat",
+  "displayStatus": "",
+  "isRecent": true,
+  "hasBrandPlus": true
+}
