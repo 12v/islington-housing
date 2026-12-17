@@ -1,0 +1,178 @@
+{
+  "source": "rightmove",
+  "scraped_at": "2026-12-17T04:49:57.042589+00:00",
+  "postcode": "N6 5LX",
+  "id": 73199019,
+  "bedrooms": 0,
+  "bathrooms": 1,
+  "numberOfImages": 4,
+  "numberOfFloorplans": 0,
+  "numberOfVirtualTours": 1,
+  "summary": "We are pleased to offer this top floor studio flat to rent with a private shower room, w.c and a large private kitchen. The flat has double glazing and electric heating. There is a communal south facing gardens. Archway tube station (zone 2, northern line) is just under 10 minutes walk away.",
+  "displayAddress": "Faraday House, Hornsey Lanes, Highgate, N6",
+  "countryCode": "GB",
+  "ukCountry": "England",
+  "location": {
+    "latitude": 51.569908,
+    "longitude": -0.139541
+  },
+  "images": [
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/53db9a1e2/73199019/53db9a1e28e7a7cd9fa3615853372616_max_476x317.jpg",
+      "url": "property-photo/53db9a1e2/73199019/53db9a1e28e7a7cd9fa3615853372616.jpg",
+      "caption": "Photo 2"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/880f83b71/73199019/880f83b71b1600baf4bb13bd92705946_max_476x317.jpg",
+      "url": "property-photo/880f83b71/73199019/880f83b71b1600baf4bb13bd92705946.jpg",
+      "caption": "Photo 3"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/997a49074/73199019/997a490741b57929ca4f19faefcfd5e2_max_476x317.jpg",
+      "url": "property-photo/997a49074/73199019/997a490741b57929ca4f19faefcfd5e2.jpg",
+      "caption": "Photo 4"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c21b6db51/73199019/c21b6db517b6540436375cc8b2fafe1d_max_476x317.jpg",
+      "url": "property-photo/c21b6db51/73199019/c21b6db517b6540436375cc8b2fafe1d.jpg",
+      "caption": "Photo 4"
+    }
+  ],
+  "propertySubType": "Studio",
+  "tenure": {
+    "tenureType": null
+  },
+  "letAvailableDate": "2027-01-06T00:00:00Z",
+  "listingUpdate": {
+    "listingUpdateReason": "new",
+    "listingUpdateDate": "2026-12-16T14:46:25Z"
+  },
+  "price": {
+    "amount": 243,
+    "frequency": "weekly",
+    "currencyCode": "GBP",
+    "displayPrices": [
+      {
+        "displayPrice": "\u00a31,053 pcm",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a31.1k"
+      },
+      {
+        "displayPrice": "\u00a3243 pw",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a3243"
+      }
+    ]
+  },
+  "premiumListing": false,
+  "featuredProperty": false,
+  "commercialSearchProminenceSelected": false,
+  "customer": {
+    "branchId": 57714,
+    "brandPlusLogoURI": "/partner-logo/13956261-PRODUCTS_LOGO-1766056430.png",
+    "contactTelephone": "020 3910 6265",
+    "branchDisplayName": "Robert Lehrer Properties, London",
+    "branchName": "London",
+    "brandTradingName": "Robert Lehrer Properties",
+    "branchLandingPageUrl": "/estate-agents/agent/Robert-Lehrer-Properties/London-57714.html",
+    "development": false,
+    "mediaServerUrl": "https://media.rightmove.co.uk:443",
+    "showReducedProperties": true,
+    "hasBrandPlus": true,
+    "commercial": false,
+    "showOnMap": true,
+    "enhancedListing": false,
+    "buildToRentListing": false,
+    "developmentContent": null,
+    "buildToRent": false,
+    "buildToRentBenefits": [],
+    "updateDate": "2026-10-01T09:18:11Z",
+    "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/13956261-PRODUCTS_LOGO-1766056430.png",
+    "primaryBrandColour": null,
+    "premiumListingFeatures": [
+      "KEY_FEATURES",
+      "VIDEO",
+      "LARGER_LISTING",
+      "MAP"
+    ]
+  },
+  "distance": null,
+  "transactionType": "rent",
+  "productLabel": {
+    "productLabelText": null,
+    "spotlightLabel": false
+  },
+  "commercial": false,
+  "development": false,
+  "residential": true,
+  "students": false,
+  "auction": false,
+  "feesApply": true,
+  "feesApplyText": null,
+  "displaySize": "",
+  "showOnMap": true,
+  "propertyUrl": "/properties/73199019#/?channel=RES_LET",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=73199019",
+  "staticMapUrl": null,
+  "channel": "RENT",
+  "firstVisibleDate": "2020-09-12T10:07:57Z",
+  "keywords": [],
+  "tags": [],
+  "keywordMatchType": "no_keyword",
+  "saved": false,
+  "hidden": false,
+  "onlineViewingsAvailable": false,
+  "lozengeModel": {
+    "matchingLozenges": []
+  },
+  "streetView": {
+    "showStreetView": true
+  },
+  "enquiredTimestamp": null,
+  "updateDate": "2026-12-16T14:46:26Z",
+  "enquiryAddedTimestamp": null,
+  "enquiryCalledTimestamp": null,
+  "reviews": null,
+  "keyFeatures": [],
+  "virtualTours": [
+    {
+      "url": "https://www.youtube.com/watch?v=NMj_eA84el8",
+      "provider": "YOUTUBE"
+    }
+  ],
+  "enhancedListing": false,
+  "propertyImages": {
+    "images": [
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/53db9a1e2/73199019/53db9a1e28e7a7cd9fa3615853372616_max_476x317.jpg",
+        "url": "property-photo/53db9a1e2/73199019/53db9a1e28e7a7cd9fa3615853372616.jpg",
+        "caption": "Photo 2"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/880f83b71/73199019/880f83b71b1600baf4bb13bd92705946_max_476x317.jpg",
+        "url": "property-photo/880f83b71/73199019/880f83b71b1600baf4bb13bd92705946.jpg",
+        "caption": "Photo 3"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/997a49074/73199019/997a490741b57929ca4f19faefcfd5e2_max_476x317.jpg",
+        "url": "property-photo/997a49074/73199019/997a490741b57929ca4f19faefcfd5e2.jpg",
+        "caption": "Photo 4"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c21b6db51/73199019/c21b6db517b6540436375cc8b2fafe1d_max_476x317.jpg",
+        "url": "property-photo/c21b6db51/73199019/c21b6db517b6540436375cc8b2fafe1d.jpg",
+        "caption": "Photo 4"
+      }
+    ],
+    "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/53db9a1e2/73199019/53db9a1e28e7a7cd9fa3615853372616_max_476x317.jpg",
+    "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/53db9a1e2/73199019/53db9a1e28e7a7cd9fa3615853372616_max_296x197.jpg"
+  },
+  "formattedBranchName": " by Robert Lehrer Properties, London",
+  "addedOrReduced": "Added yesterday",
+  "formattedDistance": "",
+  "heading": "",
+  "propertyTypeFullDescription": "Studio flat",
+  "displayStatus": "",
+  "isRecent": true,
+  "hasBrandPlus": true
+}

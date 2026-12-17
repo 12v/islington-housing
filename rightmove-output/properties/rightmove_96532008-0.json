@@ -1,0 +1,223 @@
+{
+  "source": "rightmove",
+  "scraped_at": "2026-12-17T04:29:56.974076+00:00",
+  "postcode": "N4 3PZ",
+  "id": 96532008,
+  "bedrooms": 2,
+  "bathrooms": 1,
+  "numberOfImages": 7,
+  "numberOfFloorplans": 1,
+  "numberOfVirtualTours": 0,
+  "summary": "A spacious and well-presented two-bedroom apartment offering generous living accommodation and excellent transport connections. The property features a generously sized reception room and a stylish, high-specification fitted kitchen with integrated appliances, partly tiled walls and laminate floo...",
+  "displayAddress": "Stroud Green Road, Stroud Green, London, N4",
+  "countryCode": "GB",
+  "ukCountry": "England",
+  "location": {
+    "latitude": 51.570059,
+    "longitude": -0.114328
+  },
+  "images": [
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2a5e4da75/96532008/2a5e4da75772028893a9ec3c9e0139c8_max_476x317.jpeg",
+      "url": "property-photo/2a5e4da75/96532008/2a5e4da75772028893a9ec3c9e0139c8.jpeg",
+      "caption": "Picture No. 01"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7cda36a19/96532008/7cda36a192adf128ccec2897d0f507c1_max_476x317.jpeg",
+      "url": "property-photo/7cda36a19/96532008/7cda36a192adf128ccec2897d0f507c1.jpeg",
+      "caption": "Picture No. 02"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/427bf3526/96532008/427bf3526bc5ce01db07a21035d3b8dc_max_476x317.jpeg",
+      "url": "property-photo/427bf3526/96532008/427bf3526bc5ce01db07a21035d3b8dc.jpeg",
+      "caption": "Picture No. 03"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e3a1afed2/96532008/e3a1afed297f72c5fb5776926e43d1dc_max_476x317.jpeg",
+      "url": "property-photo/e3a1afed2/96532008/e3a1afed297f72c5fb5776926e43d1dc.jpeg",
+      "caption": "Picture No. 04"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/dd3e8ea31/96532008/dd3e8ea312a4e0d7cbfbc0c10d8a7bf6_max_476x317.jpeg",
+      "url": "property-photo/dd3e8ea31/96532008/dd3e8ea312a4e0d7cbfbc0c10d8a7bf6.jpeg",
+      "caption": "Picture No. 05"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8ed1ee2a5/96532008/8ed1ee2a579c9c7517e7c9e3eec1a802_max_476x317.jpeg",
+      "url": "property-photo/8ed1ee2a5/96532008/8ed1ee2a579c9c7517e7c9e3eec1a802.jpeg",
+      "caption": "Picture No. 06"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c2d32657a/96532008/c2d32657a40091bd3724ba499538a22a_max_476x317.jpeg",
+      "url": "property-photo/c2d32657a/96532008/c2d32657a40091bd3724ba499538a22a.jpeg",
+      "caption": "Picture No. 08"
+    }
+  ],
+  "propertySubType": "Apartment",
+  "tenure": {
+    "tenureType": null
+  },
+  "letAvailableDate": "2027-01-22T00:00:00Z",
+  "listingUpdate": {
+    "listingUpdateReason": "new",
+    "listingUpdateDate": "2026-12-16T15:38:05Z"
+  },
+  "price": {
+    "amount": 2500,
+    "frequency": "monthly",
+    "currencyCode": "GBP",
+    "displayPrices": [
+      {
+        "displayPrice": "\u00a32,500 pcm",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32.5k"
+      },
+      {
+        "displayPrice": "\u00a3577 pw",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32.5k"
+      }
+    ]
+  },
+  "premiumListing": false,
+  "featuredProperty": false,
+  "commercialSearchProminenceSelected": false,
+  "customer": {
+    "branchId": 54616,
+    "brandPlusLogoURI": "/partner-logo/6981562-PRODUCTS_LOGO-1766066515.jpeg",
+    "contactTelephone": "020 3909 9690",
+    "branchDisplayName": "Drivers & Norris, Islington- Lettings",
+    "branchName": "Islington- Lettings",
+    "brandTradingName": "Drivers & Norris",
+    "branchLandingPageUrl": "/estate-agents/agent/Drivers-and-Norris/Islington--Lettings-54616.html",
+    "development": false,
+    "mediaServerUrl": "https://media.rightmove.co.uk:443",
+    "showReducedProperties": true,
+    "hasBrandPlus": true,
+    "commercial": false,
+    "showOnMap": true,
+    "enhancedListing": false,
+    "buildToRentListing": false,
+    "developmentContent": null,
+    "buildToRent": false,
+    "buildToRentBenefits": [],
+    "updateDate": "2026-11-01T03:35:36Z",
+    "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/6981562-PRODUCTS_LOGO-1766066515.jpeg",
+    "primaryBrandColour": null,
+    "premiumListingFeatures": [
+      "KEY_FEATURES",
+      "VIDEO",
+      "LARGER_LISTING",
+      "MAP"
+    ]
+  },
+  "distance": null,
+  "transactionType": "rent",
+  "productLabel": {
+    "productLabelText": null,
+    "spotlightLabel": false
+  },
+  "commercial": false,
+  "development": false,
+  "residential": true,
+  "students": false,
+  "auction": false,
+  "feesApply": true,
+  "feesApplyText": null,
+  "displaySize": "",
+  "showOnMap": true,
+  "propertyUrl": "/properties/96532008#/?channel=RES_LET",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=96532008",
+  "staticMapUrl": null,
+  "channel": "RENT",
+  "firstVisibleDate": "2026-12-16T15:32:46Z",
+  "keywords": [],
+  "tags": [],
+  "keywordMatchType": "no_keyword",
+  "saved": false,
+  "hidden": false,
+  "onlineViewingsAvailable": false,
+  "lozengeModel": {
+    "matchingLozenges": []
+  },
+  "streetView": {
+    "showStreetView": true
+  },
+  "enquiredTimestamp": null,
+  "updateDate": "2026-12-16T15:38:05Z",
+  "enquiryAddedTimestamp": null,
+  "enquiryCalledTimestamp": null,
+  "reviews": null,
+  "keyFeatures": [
+    {
+      "order": 1,
+      "description": "Two Double Bedrooms",
+      "htmlDescription": "Two Double Bedrooms"
+    },
+    {
+      "order": 2,
+      "description": "Ensuite to Master",
+      "htmlDescription": "Ensuite to Master"
+    },
+    {
+      "order": 3,
+      "description": "Fitted Kitchen",
+      "htmlDescription": "Fitted Kitchen"
+    },
+    {
+      "order": 4,
+      "description": "Close to Station",
+      "htmlDescription": "Close to Station"
+    }
+  ],
+  "enhancedListing": false,
+  "propertyImages": {
+    "images": [
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2a5e4da75/96532008/2a5e4da75772028893a9ec3c9e0139c8_max_476x317.jpeg",
+        "url": "property-photo/2a5e4da75/96532008/2a5e4da75772028893a9ec3c9e0139c8.jpeg",
+        "caption": "Picture No. 01"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7cda36a19/96532008/7cda36a192adf128ccec2897d0f507c1_max_476x317.jpeg",
+        "url": "property-photo/7cda36a19/96532008/7cda36a192adf128ccec2897d0f507c1.jpeg",
+        "caption": "Picture No. 02"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/427bf3526/96532008/427bf3526bc5ce01db07a21035d3b8dc_max_476x317.jpeg",
+        "url": "property-photo/427bf3526/96532008/427bf3526bc5ce01db07a21035d3b8dc.jpeg",
+        "caption": "Picture No. 03"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e3a1afed2/96532008/e3a1afed297f72c5fb5776926e43d1dc_max_476x317.jpeg",
+        "url": "property-photo/e3a1afed2/96532008/e3a1afed297f72c5fb5776926e43d1dc.jpeg",
+        "caption": "Picture No. 04"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/dd3e8ea31/96532008/dd3e8ea312a4e0d7cbfbc0c10d8a7bf6_max_476x317.jpeg",
+        "url": "property-photo/dd3e8ea31/96532008/dd3e8ea312a4e0d7cbfbc0c10d8a7bf6.jpeg",
+        "caption": "Picture No. 05"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8ed1ee2a5/96532008/8ed1ee2a579c9c7517e7c9e3eec1a802_max_476x317.jpeg",
+        "url": "property-photo/8ed1ee2a5/96532008/8ed1ee2a579c9c7517e7c9e3eec1a802.jpeg",
+        "caption": "Picture No. 06"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c2d32657a/96532008/c2d32657a40091bd3724ba499538a22a_max_476x317.jpeg",
+        "url": "property-photo/c2d32657a/96532008/c2d32657a40091bd3724ba499538a22a.jpeg",
+        "caption": "Picture No. 08"
+      }
+    ],
+    "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2a5e4da75/96532008/2a5e4da75772028893a9ec3c9e0139c8_max_476x317.jpeg",
+    "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2a5e4da75/96532008/2a5e4da75772028893a9ec3c9e0139c8_max_296x197.jpeg"
+  },
+  "formattedBranchName": " by Drivers & Norris, Islington- Lettings",
+  "addedOrReduced": "Added yesterday",
+  "formattedDistance": "",
+  "heading": "",
+  "propertyTypeFullDescription": "2 bedroom apartment",
+  "displayStatus": "",
+  "isRecent": true,
+  "hasBrandPlus": true
+}
