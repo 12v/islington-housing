@@ -1,0 +1,284 @@
+{
+  "source": "rightmove",
+  "scraped_at": "2026-12-18T00:30:47.697961+00:00",
+  "postcode": "N1 0AW",
+  "id": 96551664,
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "numberOfImages": 11,
+  "numberOfFloorplans": 1,
+  "numberOfVirtualTours": 1,
+  "summary": "Beautiful, modern 2 bed & 2 bath apartment in N1",
+  "displayAddress": "Copenhagen Street, London, N1",
+  "countryCode": "GB",
+  "ukCountry": "England",
+  "location": {
+    "latitude": 51.53705,
+    "longitude": -0.122196
+  },
+  "images": [
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/abc565847/96551664/abc565847b4a1efbfee8752318b9511d_max_476x317.jpeg",
+      "url": "property-photo/abc565847/96551664/abc565847b4a1efbfee8752318b9511d.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6e5ba5638/96551664/6e5ba5638d2b9467c7fc6379813a07cc_max_476x317.jpeg",
+      "url": "property-photo/6e5ba5638/96551664/6e5ba5638d2b9467c7fc6379813a07cc.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/87fd7574f/96551664/87fd7574f55d1e3610fd34e6c5422047_max_476x317.jpeg",
+      "url": "property-photo/87fd7574f/96551664/87fd7574f55d1e3610fd34e6c5422047.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d3243030d/96551664/d3243030de1f90e4cca8508008376817_max_476x317.jpeg",
+      "url": "property-photo/d3243030d/96551664/d3243030de1f90e4cca8508008376817.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6105dfed1/96551664/6105dfed1fbbb371e351d72d7150c10b_max_476x317.jpeg",
+      "url": "property-photo/6105dfed1/96551664/6105dfed1fbbb371e351d72d7150c10b.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/feda72c1c/96551664/feda72c1c6e358c1fc926e60a95868ef_max_476x317.jpeg",
+      "url": "property-photo/feda72c1c/96551664/feda72c1c6e358c1fc926e60a95868ef.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5652e27c5/96551664/5652e27c533482ee6d60cf17e03d375d_max_476x317.jpeg",
+      "url": "property-photo/5652e27c5/96551664/5652e27c533482ee6d60cf17e03d375d.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/929e33396/96551664/929e333967f49f08ffecf5be89082f7a_max_476x317.jpeg",
+      "url": "property-photo/929e33396/96551664/929e333967f49f08ffecf5be89082f7a.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a247cb1c2/96551664/a247cb1c2f27a19c5a8fb3097a58d402_max_476x317.jpeg",
+      "url": "property-photo/a247cb1c2/96551664/a247cb1c2f27a19c5a8fb3097a58d402.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/466ad216a/96551664/466ad216a6b1df3b953fea2fee448212_max_476x317.jpeg",
+      "url": "property-photo/466ad216a/96551664/466ad216a6b1df3b953fea2fee448212.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d592f4e6d/96551664/d592f4e6df1962297ee11f6238949b6c_max_476x317.jpeg",
+      "url": "property-photo/d592f4e6d/96551664/d592f4e6df1962297ee11f6238949b6c.jpeg",
+      "caption": null
+    }
+  ],
+  "propertySubType": "Apartment",
+  "tenure": {
+    "tenureType": null
+  },
+  "letAvailableDate": "2027-02-01T00:00:00Z",
+  "listingUpdate": {
+    "listingUpdateReason": "new",
+    "listingUpdateDate": "2026-12-17T11:28:12Z"
+  },
+  "price": {
+    "amount": 3900,
+    "frequency": "monthly",
+    "currencyCode": "GBP",
+    "displayPrices": [
+      {
+        "displayPrice": "\u00a33,900 pcm",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a33.9k"
+      },
+      {
+        "displayPrice": "\u00a3900 pw",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a33.9k"
+      }
+    ]
+  },
+  "premiumListing": false,
+  "featuredProperty": false,
+  "commercialSearchProminenceSelected": false,
+  "customer": {
+    "branchId": 221711,
+    "brandPlusLogoURI": "/partner-logo/23896037-PRODUCTS_LOGO-1766056336.jpeg",
+    "contactTelephone": "020 3909 7829",
+    "branchDisplayName": "Hello Neighbour, London",
+    "branchName": "London",
+    "brandTradingName": "Hello Neighbour",
+    "branchLandingPageUrl": "/estate-agents/agent/Hello-Neighbour/London-221711.html",
+    "development": false,
+    "mediaServerUrl": "https://media.rightmove.co.uk:443",
+    "showReducedProperties": true,
+    "hasBrandPlus": true,
+    "commercial": false,
+    "showOnMap": true,
+    "enhancedListing": false,
+    "buildToRentListing": false,
+    "developmentContent": null,
+    "buildToRent": false,
+    "buildToRentBenefits": [],
+    "updateDate": "2026-11-05T14:26:23Z",
+    "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/23896037-PRODUCTS_LOGO-1766056336.jpeg",
+    "primaryBrandColour": null,
+    "premiumListingFeatures": [
+      "KEY_FEATURES",
+      "VIDEO",
+      "LARGER_LISTING",
+      "MAP"
+    ]
+  },
+  "distance": null,
+  "transactionType": "rent",
+  "productLabel": {
+    "productLabelText": null,
+    "spotlightLabel": false
+  },
+  "commercial": false,
+  "development": false,
+  "residential": true,
+  "students": false,
+  "auction": false,
+  "feesApply": true,
+  "feesApplyText": null,
+  "displaySize": "951 sq. ft.",
+  "showOnMap": true,
+  "propertyUrl": "/properties/96551664#/?channel=RES_LET",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=96551664",
+  "staticMapUrl": null,
+  "channel": "RENT",
+  "firstVisibleDate": "2026-12-17T11:23:05Z",
+  "keywords": [],
+  "tags": [],
+  "keywordMatchType": "no_keyword",
+  "saved": false,
+  "hidden": false,
+  "onlineViewingsAvailable": false,
+  "lozengeModel": {
+    "matchingLozenges": []
+  },
+  "streetView": {
+    "showStreetView": true
+  },
+  "enquiredTimestamp": null,
+  "updateDate": "2026-12-17T14:36:19Z",
+  "enquiryAddedTimestamp": null,
+  "enquiryCalledTimestamp": null,
+  "reviews": null,
+  "keyFeatures": [
+    {
+      "order": 1,
+      "description": "Recently refurbished",
+      "htmlDescription": "Recently refurbished"
+    },
+    {
+      "order": 2,
+      "description": "2 bed & 2 bath",
+      "htmlDescription": "2 bed & 2 bath"
+    },
+    {
+      "order": 3,
+      "description": "Private balcony",
+      "htmlDescription": "Private balcony"
+    },
+    {
+      "order": 4,
+      "description": "Prime location",
+      "htmlDescription": "Prime location"
+    },
+    {
+      "order": 5,
+      "description": "Bright and spacious",
+      "htmlDescription": "Bright and spacious"
+    },
+    {
+      "order": 6,
+      "description": "Partly furnished",
+      "htmlDescription": "Partly furnished"
+    },
+    {
+      "order": 7,
+      "description": "To book a viewing: submit your enquiry and you'll receive an email and SMS detailing availability - within 10 min",
+      "htmlDescription": "To book a viewing: submit your enquiry and you'll receive an email and SMS detailing availability - within 10 min"
+    }
+  ],
+  "virtualTours": [
+    {
+      "url": "https://spec.co/s/5cp9",
+      "provider": "OTHER"
+    }
+  ],
+  "enhancedListing": false,
+  "propertyImages": {
+    "images": [
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/abc565847/96551664/abc565847b4a1efbfee8752318b9511d_max_476x317.jpeg",
+        "url": "property-photo/abc565847/96551664/abc565847b4a1efbfee8752318b9511d.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6e5ba5638/96551664/6e5ba5638d2b9467c7fc6379813a07cc_max_476x317.jpeg",
+        "url": "property-photo/6e5ba5638/96551664/6e5ba5638d2b9467c7fc6379813a07cc.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/87fd7574f/96551664/87fd7574f55d1e3610fd34e6c5422047_max_476x317.jpeg",
+        "url": "property-photo/87fd7574f/96551664/87fd7574f55d1e3610fd34e6c5422047.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d3243030d/96551664/d3243030de1f90e4cca8508008376817_max_476x317.jpeg",
+        "url": "property-photo/d3243030d/96551664/d3243030de1f90e4cca8508008376817.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6105dfed1/96551664/6105dfed1fbbb371e351d72d7150c10b_max_476x317.jpeg",
+        "url": "property-photo/6105dfed1/96551664/6105dfed1fbbb371e351d72d7150c10b.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/feda72c1c/96551664/feda72c1c6e358c1fc926e60a95868ef_max_476x317.jpeg",
+        "url": "property-photo/feda72c1c/96551664/feda72c1c6e358c1fc926e60a95868ef.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5652e27c5/96551664/5652e27c533482ee6d60cf17e03d375d_max_476x317.jpeg",
+        "url": "property-photo/5652e27c5/96551664/5652e27c533482ee6d60cf17e03d375d.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/929e33396/96551664/929e333967f49f08ffecf5be89082f7a_max_476x317.jpeg",
+        "url": "property-photo/929e33396/96551664/929e333967f49f08ffecf5be89082f7a.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a247cb1c2/96551664/a247cb1c2f27a19c5a8fb3097a58d402_max_476x317.jpeg",
+        "url": "property-photo/a247cb1c2/96551664/a247cb1c2f27a19c5a8fb3097a58d402.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/466ad216a/96551664/466ad216a6b1df3b953fea2fee448212_max_476x317.jpeg",
+        "url": "property-photo/466ad216a/96551664/466ad216a6b1df3b953fea2fee448212.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d592f4e6d/96551664/d592f4e6df1962297ee11f6238949b6c_max_476x317.jpeg",
+        "url": "property-photo/d592f4e6d/96551664/d592f4e6df1962297ee11f6238949b6c.jpeg",
+        "caption": null
+      }
+    ],
+    "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/abc565847/96551664/abc565847b4a1efbfee8752318b9511d_max_476x317.jpeg",
+    "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/abc565847/96551664/abc565847b4a1efbfee8752318b9511d_max_296x197.jpeg"
+  },
+  "formattedBranchName": " by Hello Neighbour, London",
+  "addedOrReduced": "Added yesterday",
+  "formattedDistance": "",
+  "heading": "",
+  "propertyTypeFullDescription": "2 bedroom apartment",
+  "displayStatus": "",
+  "isRecent": true,
+  "hasBrandPlus": true
+}
