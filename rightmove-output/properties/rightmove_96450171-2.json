@@ -1,0 +1,243 @@
+{
+  "source": "rightmove",
+  "scraped_at": "2026-12-19T03:40:51.057428+00:00",
+  "postcode": "N7 9SD",
+  "id": 96450171,
+  "bedrooms": 3,
+  "bathrooms": 1,
+  "numberOfImages": 7,
+  "numberOfFloorplans": 0,
+  "numberOfVirtualTours": 0,
+  "summary": "Newly Renovated Three-Bedroom Flat | All Bills Included | Close to Holloway Road Station The Chant Group are delighted to present this beautifully renovated three-bedroom flat, ideally located on Caledonian Road. Situated on the first floor, the property offers well-proporti...",
+  "displayAddress": "Caledonian Road, Islington, London, N7",
+  "countryCode": "GB",
+  "ukCountry": "England",
+  "location": {
+    "latitude": 51.554941,
+    "longitude": -0.117594
+  },
+  "images": [
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c4357dac6/96450171/c4357dac6153fb8533190f6cae7f01fd_max_476x317.jpeg",
+      "url": "property-photo/c4357dac6/96450171/c4357dac6153fb8533190f6cae7f01fd.jpeg",
+      "caption": "Picture No. 38"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b4207b151/96450171/b4207b1513ddacc77449997789f7b49a_max_476x317.jpeg",
+      "url": "property-photo/b4207b151/96450171/b4207b1513ddacc77449997789f7b49a.jpeg",
+      "caption": "Picture No. 39"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/300f392be/96450171/300f392be425ab1a5da1a110ade011ef_max_476x317.jpeg",
+      "url": "property-photo/300f392be/96450171/300f392be425ab1a5da1a110ade011ef.jpeg",
+      "caption": "Picture No. 40"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/560be4331/96450171/560be4331f6553d68e44f7df2be64836_max_476x317.jpeg",
+      "url": "property-photo/560be4331/96450171/560be4331f6553d68e44f7df2be64836.jpeg",
+      "caption": "Picture No. 41"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/368cc6589/96450171/368cc6589998a4f22028af2d51a776b6_max_476x317.jpeg",
+      "url": "property-photo/368cc6589/96450171/368cc6589998a4f22028af2d51a776b6.jpeg",
+      "caption": "Picture No. 42"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c7dad3bf3/96450171/c7dad3bf356d9ab5302426c97d73f657_max_476x317.jpeg",
+      "url": "property-photo/c7dad3bf3/96450171/c7dad3bf356d9ab5302426c97d73f657.jpeg",
+      "caption": "Picture No. 43"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/38f694681/96450171/38f6946814631205e3538574b5b37470_max_476x317.jpeg",
+      "url": "property-photo/38f694681/96450171/38f6946814631205e3538574b5b37470.jpeg",
+      "caption": "Picture No. 44"
+    }
+  ],
+  "propertySubType": "Apartment",
+  "tenure": {
+    "tenureType": null
+  },
+  "letAvailableDate": "2027-01-11T00:00:00Z",
+  "listingUpdate": {
+    "listingUpdateReason": "new",
+    "listingUpdateDate": "2026-12-14T16:15:04Z"
+  },
+  "price": {
+    "amount": 3400,
+    "frequency": "monthly",
+    "currencyCode": "GBP",
+    "displayPrices": [
+      {
+        "displayPrice": "\u00a33,400 pcm",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a33.4k"
+      },
+      {
+        "displayPrice": "\u00a3785 pw",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a33.4k"
+      }
+    ]
+  },
+  "premiumListing": true,
+  "featuredProperty": false,
+  "commercialSearchProminenceSelected": false,
+  "customer": {
+    "branchId": 222842,
+    "brandPlusLogoURI": "/partner-logo/24059822-PRODUCTS_LOGO-1766059131.png",
+    "contactTelephone": "01483 967984",
+    "branchDisplayName": "The Chant Group, Bank",
+    "branchName": "Bank",
+    "brandTradingName": "The Chant Group",
+    "branchLandingPageUrl": "/estate-agents/agent/The-Chant-Group/Bank-222842.html",
+    "development": false,
+    "mediaServerUrl": "https://media.rightmove.co.uk:443",
+    "showReducedProperties": true,
+    "hasBrandPlus": true,
+    "commercial": false,
+    "showOnMap": true,
+    "enhancedListing": false,
+    "buildToRentListing": false,
+    "developmentContent": null,
+    "buildToRent": false,
+    "buildToRentBenefits": [],
+    "updateDate": "2026-03-26T17:40:40Z",
+    "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/24059822-PRODUCTS_LOGO-1766059131.png",
+    "primaryBrandColour": "#e4dfd2",
+    "premiumListingFeatures": [
+      "KEY_FEATURES",
+      "VIDEO",
+      "LARGER_LISTING",
+      "MAP"
+    ]
+  },
+  "distance": null,
+  "transactionType": "rent",
+  "productLabel": {
+    "productLabelText": "Premium Listing",
+    "spotlightLabel": false
+  },
+  "commercial": false,
+  "development": false,
+  "residential": true,
+  "students": true,
+  "auction": false,
+  "feesApply": true,
+  "feesApplyText": null,
+  "displaySize": "",
+  "showOnMap": true,
+  "propertyUrl": "/properties/96450171#/?channel=RES_LET",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=96450171",
+  "staticMapUrl": null,
+  "channel": "RENT",
+  "firstVisibleDate": "2026-12-14T16:09:46Z",
+  "keywords": [],
+  "tags": [],
+  "keywordMatchType": "no_keyword",
+  "saved": false,
+  "hidden": false,
+  "onlineViewingsAvailable": false,
+  "lozengeModel": {
+    "matchingLozenges": []
+  },
+  "streetView": {
+    "showStreetView": true
+  },
+  "enquiredTimestamp": null,
+  "updateDate": "2026-12-18T05:30:39Z",
+  "enquiryAddedTimestamp": null,
+  "enquiryCalledTimestamp": null,
+  "reviews": null,
+  "keyFeatures": [
+    {
+      "order": 1,
+      "description": "Available 11th of January",
+      "htmlDescription": "Available 11th of January"
+    },
+    {
+      "order": 2,
+      "description": "Newly renovated three-bedroom flat.",
+      "htmlDescription": "Newly renovated three-bedroom flat."
+    },
+    {
+      "order": 3,
+      "description": "First-floor property, newly carpeted throughout.",
+      "htmlDescription": "First-floor property, newly carpeted throughout."
+    },
+    {
+      "order": 4,
+      "description": "Three bedrooms and modern bathroom.",
+      "htmlDescription": "Three bedrooms and modern bathroom."
+    },
+    {
+      "order": 5,
+      "description": "Contemporary kitchen/diner.",
+      "htmlDescription": "Contemporary kitchen/diner."
+    },
+    {
+      "order": 6,
+      "description": "Close to Holloway Road Station and local amenities.",
+      "htmlDescription": "Close to Holloway Road Station and local amenities."
+    },
+    {
+      "order": 7,
+      "description": "Ideal for students and professionals.",
+      "htmlDescription": "Ideal for students and professionals."
+    },
+    {
+      "order": 8,
+      "description": "ALL BILLS INCLUDED!(excl council tax)",
+      "htmlDescription": "ALL BILLS INCLUDED!(excl council tax)"
+    }
+  ],
+  "enhancedListing": false,
+  "propertyImages": {
+    "images": [
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c4357dac6/96450171/c4357dac6153fb8533190f6cae7f01fd_max_476x317.jpeg",
+        "url": "property-photo/c4357dac6/96450171/c4357dac6153fb8533190f6cae7f01fd.jpeg",
+        "caption": "Picture No. 38"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b4207b151/96450171/b4207b1513ddacc77449997789f7b49a_max_476x317.jpeg",
+        "url": "property-photo/b4207b151/96450171/b4207b1513ddacc77449997789f7b49a.jpeg",
+        "caption": "Picture No. 39"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/300f392be/96450171/300f392be425ab1a5da1a110ade011ef_max_476x317.jpeg",
+        "url": "property-photo/300f392be/96450171/300f392be425ab1a5da1a110ade011ef.jpeg",
+        "caption": "Picture No. 40"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/560be4331/96450171/560be4331f6553d68e44f7df2be64836_max_476x317.jpeg",
+        "url": "property-photo/560be4331/96450171/560be4331f6553d68e44f7df2be64836.jpeg",
+        "caption": "Picture No. 41"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/368cc6589/96450171/368cc6589998a4f22028af2d51a776b6_max_476x317.jpeg",
+        "url": "property-photo/368cc6589/96450171/368cc6589998a4f22028af2d51a776b6.jpeg",
+        "caption": "Picture No. 42"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c7dad3bf3/96450171/c7dad3bf356d9ab5302426c97d73f657_max_476x317.jpeg",
+        "url": "property-photo/c7dad3bf3/96450171/c7dad3bf356d9ab5302426c97d73f657.jpeg",
+        "caption": "Picture No. 43"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/38f694681/96450171/38f6946814631205e3538574b5b37470_max_476x317.jpeg",
+        "url": "property-photo/38f694681/96450171/38f6946814631205e3538574b5b37470.jpeg",
+        "caption": "Picture No. 44"
+      }
+    ],
+    "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c4357dac6/96450171/c4357dac6153fb8533190f6cae7f01fd_max_476x317.jpeg",
+    "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c4357dac6/96450171/c4357dac6153fb8533190f6cae7f01fd_max_296x197.jpeg"
+  },
+  "formattedBranchName": " by The Chant Group, Bank",
+  "addedOrReduced": "Added on 14/12/2026",
+  "formattedDistance": "",
+  "heading": "",
+  "propertyTypeFullDescription": "3 bedroom apartment",
+  "displayStatus": "",
+  "isRecent": false,
+  "hasBrandPlus": true
+}
