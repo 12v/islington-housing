@@ -1,0 +1,263 @@
+{
+  "source": "rightmove",
+  "scraped_at": "2026-12-23T02:19:22.569538+00:00",
+  "postcode": "N1 9AA",
+  "id": 96657447,
+  "bedrooms": 0,
+  "bathrooms": 1,
+  "numberOfImages": 8,
+  "numberOfFloorplans": 0,
+  "numberOfVirtualTours": 0,
+  "summary": "Stunning double studio flat to rent located in this period conversion in the heart of Islington moments to Kings Cross.",
+  "displayAddress": "York Way, London, N1",
+  "countryCode": "GB",
+  "ukCountry": "England",
+  "location": {
+    "latitude": 51.531252,
+    "longitude": -0.122294
+  },
+  "images": [
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f11ec739d/96657447/f11ec739db992f9c291602d604659364_max_476x317.jpeg",
+      "url": "property-photo/f11ec739d/96657447/f11ec739db992f9c291602d604659364.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/9d6531767/96657447/9d6531767721603450fa92c176f23a24_max_476x317.jpeg",
+      "url": "property-photo/9d6531767/96657447/9d6531767721603450fa92c176f23a24.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1bbcaee8a/96657447/1bbcaee8a3a177a4d222ff330dfcd419_max_476x317.jpeg",
+      "url": "property-photo/1bbcaee8a/96657447/1bbcaee8a3a177a4d222ff330dfcd419.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4151b42a4/96657447/4151b42a4c0cc537557d017d6e7054aa_max_476x317.jpeg",
+      "url": "property-photo/4151b42a4/96657447/4151b42a4c0cc537557d017d6e7054aa.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1a1a76d70/96657447/1a1a76d709bd8027e2a9a6029e770779_max_476x317.jpeg",
+      "url": "property-photo/1a1a76d70/96657447/1a1a76d709bd8027e2a9a6029e770779.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/da54398b7/96657447/da54398b73b2b92da76a49921927e6ad_max_476x317.jpeg",
+      "url": "property-photo/da54398b7/96657447/da54398b73b2b92da76a49921927e6ad.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fa5a8fe78/96657447/fa5a8fe78c52e2e25860acdc12a6d8a3_max_476x317.jpeg",
+      "url": "property-photo/fa5a8fe78/96657447/fa5a8fe78c52e2e25860acdc12a6d8a3.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f7b2a1478/96657447/f7b2a1478aa2b51d41b1153cabef02b3_max_476x317.jpeg",
+      "url": "property-photo/f7b2a1478/96657447/f7b2a1478aa2b51d41b1153cabef02b3.jpeg",
+      "caption": null
+    }
+  ],
+  "propertySubType": "Studio",
+  "tenure": {
+    "tenureType": null
+  },
+  "letAvailableDate": null,
+  "listingUpdate": {
+    "listingUpdateReason": "new",
+    "listingUpdateDate": "2026-12-22T11:20:06Z"
+  },
+  "price": {
+    "amount": 1950,
+    "frequency": "monthly",
+    "currencyCode": "GBP",
+    "displayPrices": [
+      {
+        "displayPrice": "\u00a31,950 pcm",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32k"
+      },
+      {
+        "displayPrice": "\u00a3450 pw",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32k"
+      }
+    ]
+  },
+  "premiumListing": false,
+  "featuredProperty": false,
+  "commercialSearchProminenceSelected": false,
+  "customer": {
+    "branchId": 247697,
+    "brandPlusLogoURI": "/partner-logo/28087760-PRODUCTS_LOGO-1766067044.png",
+    "contactTelephone": "020 3870 5045",
+    "branchDisplayName": "David Astburys, Islington",
+    "branchName": "Islington",
+    "brandTradingName": "David Astburys",
+    "branchLandingPageUrl": "/estate-agents/agent/David-Astburys/Islington-247697.html",
+    "development": false,
+    "mediaServerUrl": "https://media.rightmove.co.uk:443",
+    "showReducedProperties": true,
+    "hasBrandPlus": true,
+    "commercial": false,
+    "showOnMap": true,
+    "enhancedListing": false,
+    "buildToRentListing": false,
+    "developmentContent": null,
+    "buildToRent": false,
+    "buildToRentBenefits": [],
+    "updateDate": "2026-12-16T09:59:05Z",
+    "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/28087760-PRODUCTS_LOGO-1766067044.png",
+    "primaryBrandColour": null,
+    "premiumListingFeatures": [
+      "KEY_FEATURES",
+      "VIDEO",
+      "LARGER_LISTING",
+      "MAP"
+    ]
+  },
+  "distance": null,
+  "transactionType": "rent",
+  "productLabel": {
+    "productLabelText": null,
+    "spotlightLabel": false
+  },
+  "commercial": false,
+  "development": false,
+  "residential": true,
+  "students": false,
+  "auction": false,
+  "feesApply": true,
+  "feesApplyText": null,
+  "displaySize": "",
+  "showOnMap": true,
+  "propertyUrl": "/properties/96657447#/?channel=RES_LET",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=96657447",
+  "staticMapUrl": null,
+  "channel": "RENT",
+  "firstVisibleDate": "2026-12-22T11:14:13Z",
+  "keywords": [],
+  "tags": [],
+  "keywordMatchType": "no_keyword",
+  "saved": false,
+  "hidden": false,
+  "onlineViewingsAvailable": false,
+  "lozengeModel": {
+    "matchingLozenges": []
+  },
+  "streetView": {
+    "showStreetView": true
+  },
+  "enquiredTimestamp": null,
+  "updateDate": "2026-12-22T11:45:19Z",
+  "enquiryAddedTimestamp": null,
+  "enquiryCalledTimestamp": null,
+  "reviews": null,
+  "keyFeatures": [
+    {
+      "order": 1,
+      "description": "Wood Flooring",
+      "htmlDescription": "Wood Flooring"
+    },
+    {
+      "order": 2,
+      "description": "Moments To Kings Cross",
+      "htmlDescription": "Moments To Kings Cross"
+    },
+    {
+      "order": 3,
+      "description": "Separate Kitchen",
+      "htmlDescription": "Separate Kitchen"
+    },
+    {
+      "order": 4,
+      "description": "Self Contained Studio",
+      "htmlDescription": "Self Contained Studio"
+    },
+    {
+      "order": 5,
+      "description": "Second Floor",
+      "htmlDescription": "Second Floor"
+    },
+    {
+      "order": 6,
+      "description": "Newly Refurbished",
+      "htmlDescription": "Newly Refurbished"
+    },
+    {
+      "order": 7,
+      "description": "High Ceilings",
+      "htmlDescription": "High Ceilings"
+    },
+    {
+      "order": 8,
+      "description": "Modern Throughout",
+      "htmlDescription": "Modern Throughout"
+    },
+    {
+      "order": 9,
+      "description": "Unfurnished",
+      "htmlDescription": "Unfurnished"
+    },
+    {
+      "order": 10,
+      "description": "Walking Distance To Euston Station",
+      "htmlDescription": "Walking Distance To Euston Station"
+    }
+  ],
+  "enhancedListing": false,
+  "propertyImages": {
+    "images": [
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f11ec739d/96657447/f11ec739db992f9c291602d604659364_max_476x317.jpeg",
+        "url": "property-photo/f11ec739d/96657447/f11ec739db992f9c291602d604659364.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/9d6531767/96657447/9d6531767721603450fa92c176f23a24_max_476x317.jpeg",
+        "url": "property-photo/9d6531767/96657447/9d6531767721603450fa92c176f23a24.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1bbcaee8a/96657447/1bbcaee8a3a177a4d222ff330dfcd419_max_476x317.jpeg",
+        "url": "property-photo/1bbcaee8a/96657447/1bbcaee8a3a177a4d222ff330dfcd419.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4151b42a4/96657447/4151b42a4c0cc537557d017d6e7054aa_max_476x317.jpeg",
+        "url": "property-photo/4151b42a4/96657447/4151b42a4c0cc537557d017d6e7054aa.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1a1a76d70/96657447/1a1a76d709bd8027e2a9a6029e770779_max_476x317.jpeg",
+        "url": "property-photo/1a1a76d70/96657447/1a1a76d709bd8027e2a9a6029e770779.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/da54398b7/96657447/da54398b73b2b92da76a49921927e6ad_max_476x317.jpeg",
+        "url": "property-photo/da54398b7/96657447/da54398b73b2b92da76a49921927e6ad.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fa5a8fe78/96657447/fa5a8fe78c52e2e25860acdc12a6d8a3_max_476x317.jpeg",
+        "url": "property-photo/fa5a8fe78/96657447/fa5a8fe78c52e2e25860acdc12a6d8a3.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f7b2a1478/96657447/f7b2a1478aa2b51d41b1153cabef02b3_max_476x317.jpeg",
+        "url": "property-photo/f7b2a1478/96657447/f7b2a1478aa2b51d41b1153cabef02b3.jpeg",
+        "caption": null
+      }
+    ],
+    "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f11ec739d/96657447/f11ec739db992f9c291602d604659364_max_476x317.jpeg",
+    "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f11ec739d/96657447/f11ec739db992f9c291602d604659364_max_296x197.jpeg"
+  },
+  "formattedBranchName": " by David Astburys, Islington",
+  "addedOrReduced": "Added yesterday",
+  "formattedDistance": "",
+  "heading": "",
+  "propertyTypeFullDescription": "Studio flat",
+  "displayStatus": "",
+  "isRecent": true,
+  "hasBrandPlus": true
+}
