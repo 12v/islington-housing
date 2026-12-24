@@ -1,0 +1,243 @@
+{
+  "source": "rightmove",
+  "scraped_at": "2026-12-24T03:12:09.568045+00:00",
+  "postcode": "N4 3QP",
+  "id": 96697137,
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "numberOfImages": 9,
+  "numberOfFloorplans": 1,
+  "numberOfVirtualTours": 0,
+  "summary": "A spacious bright one double-bedroom flat located in the heart of Stroud green, a short walk from Finsbury Park and Crouch Hill overground Station.",
+  "displayAddress": "Tollington Park, London, N4",
+  "countryCode": "GB",
+  "ukCountry": "England",
+  "location": {
+    "latitude": 51.56525,
+    "longitude": -0.114137
+  },
+  "images": [
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7f3479aa2/96697137/7f3479aa2a2781b023d61c64342024f6_max_476x317.jpeg",
+      "url": "property-photo/7f3479aa2/96697137/7f3479aa2a2781b023d61c64342024f6.jpeg",
+      "caption": "Picture No. 17"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c14e37622/96697137/c14e376226a009f548d1afa8ee429c3f_max_476x317.jpeg",
+      "url": "property-photo/c14e37622/96697137/c14e376226a009f548d1afa8ee429c3f.jpeg",
+      "caption": "Picture No. 20"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7c3a22ffe/96697137/7c3a22ffe766614b727053a1155af584_max_476x317.jpeg",
+      "url": "property-photo/7c3a22ffe/96697137/7c3a22ffe766614b727053a1155af584.jpeg",
+      "caption": "Picture No. 23"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ca6281b1c/96697137/ca6281b1cd73d909eab8bbc59c636526_max_476x317.jpeg",
+      "url": "property-photo/ca6281b1c/96697137/ca6281b1cd73d909eab8bbc59c636526.jpeg",
+      "caption": "Picture No. 22"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/500bb2770/96697137/500bb27709548c5a6934900df2a02d9a_max_476x317.jpeg",
+      "url": "property-photo/500bb2770/96697137/500bb27709548c5a6934900df2a02d9a.jpeg",
+      "caption": "Picture No. 19"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e730cfc80/96697137/e730cfc806d394c0ddfb9016ef6c89fc_max_476x317.jpeg",
+      "url": "property-photo/e730cfc80/96697137/e730cfc806d394c0ddfb9016ef6c89fc.jpeg",
+      "caption": "Picture No. 15"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2499afe88/96697137/2499afe88093c785f5d3b0dcdd30ed84_max_476x317.jpeg",
+      "url": "property-photo/2499afe88/96697137/2499afe88093c785f5d3b0dcdd30ed84.jpeg",
+      "caption": "Picture No. 16"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/45cda67da/96697137/45cda67daa2905e88e58d4acd07e1923_max_476x317.jpeg",
+      "url": "property-photo/45cda67da/96697137/45cda67daa2905e88e58d4acd07e1923.jpeg",
+      "caption": "Picture No. 21"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6465f39c6/96697137/6465f39c6f8e08ae7c8fde337437d3ff_max_476x317.jpeg",
+      "url": "property-photo/6465f39c6/96697137/6465f39c6f8e08ae7c8fde337437d3ff.jpeg",
+      "caption": "Picture No. 18"
+    }
+  ],
+  "propertySubType": "Flat",
+  "tenure": {
+    "tenureType": null
+  },
+  "letAvailableDate": "2027-01-28T00:00:00Z",
+  "listingUpdate": {
+    "listingUpdateReason": "new",
+    "listingUpdateDate": "2026-12-23T15:42:04Z"
+  },
+  "price": {
+    "amount": 1850,
+    "frequency": "monthly",
+    "currencyCode": "GBP",
+    "displayPrices": [
+      {
+        "displayPrice": "\u00a31,850 pcm",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a31.9k"
+      },
+      {
+        "displayPrice": "\u00a3427 pw",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a31.9k"
+      }
+    ]
+  },
+  "premiumListing": false,
+  "featuredProperty": false,
+  "commercialSearchProminenceSelected": false,
+  "customer": {
+    "branchId": 55432,
+    "brandPlusLogoURI": "/partner-logo/43105061-PRODUCTS_LOGO-1770220787963.png",
+    "contactTelephone": "020 3835 6384",
+    "branchDisplayName": "Kinleigh Folkard & Hayward - Lettings, Crouch End",
+    "branchName": "Crouch End",
+    "brandTradingName": "Kinleigh Folkard & Hayward - Lettings",
+    "branchLandingPageUrl": "/estate-agents/agent/Kinleigh-Folkard-and-Hayward---Lettings/Crouch-End-55432.html",
+    "development": false,
+    "mediaServerUrl": "https://media.rightmove.co.uk:443",
+    "showReducedProperties": true,
+    "hasBrandPlus": true,
+    "commercial": false,
+    "showOnMap": true,
+    "enhancedListing": false,
+    "buildToRentListing": false,
+    "developmentContent": null,
+    "buildToRent": false,
+    "buildToRentBenefits": [],
+    "updateDate": "2026-12-18T19:25:06Z",
+    "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/43105061-PRODUCTS_LOGO-1770220787963.png",
+    "primaryBrandColour": null,
+    "premiumListingFeatures": [
+      "KEY_FEATURES",
+      "VIDEO",
+      "LARGER_LISTING",
+      "MAP"
+    ]
+  },
+  "distance": null,
+  "transactionType": "rent",
+  "productLabel": {
+    "productLabelText": null,
+    "spotlightLabel": false
+  },
+  "commercial": false,
+  "development": false,
+  "residential": true,
+  "students": false,
+  "auction": false,
+  "feesApply": true,
+  "feesApplyText": null,
+  "displaySize": "",
+  "showOnMap": true,
+  "propertyUrl": "/properties/96697137#/?channel=RES_LET",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=96697137",
+  "staticMapUrl": null,
+  "channel": "RENT",
+  "firstVisibleDate": "2026-12-23T15:36:33Z",
+  "keywords": [],
+  "tags": [],
+  "keywordMatchType": "no_keyword",
+  "saved": false,
+  "hidden": false,
+  "onlineViewingsAvailable": false,
+  "lozengeModel": {
+    "matchingLozenges": []
+  },
+  "streetView": {
+    "showStreetView": true
+  },
+  "enquiredTimestamp": null,
+  "updateDate": "2026-12-23T15:42:04Z",
+  "enquiryAddedTimestamp": null,
+  "enquiryCalledTimestamp": null,
+  "reviews": null,
+  "keyFeatures": [
+    {
+      "order": 1,
+      "description": "One double bedroom",
+      "htmlDescription": "One double bedroom"
+    },
+    {
+      "order": 2,
+      "description": "Close to shops and transport links",
+      "htmlDescription": "Close to shops and transport links"
+    },
+    {
+      "order": 3,
+      "description": "In the heart of Stroud Green",
+      "htmlDescription": "In the heart of Stroud Green"
+    },
+    {
+      "order": 4,
+      "description": "Available 28th January",
+      "htmlDescription": "Available 28th January"
+    }
+  ],
+  "enhancedListing": false,
+  "propertyImages": {
+    "images": [
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7f3479aa2/96697137/7f3479aa2a2781b023d61c64342024f6_max_476x317.jpeg",
+        "url": "property-photo/7f3479aa2/96697137/7f3479aa2a2781b023d61c64342024f6.jpeg",
+        "caption": "Picture No. 17"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c14e37622/96697137/c14e376226a009f548d1afa8ee429c3f_max_476x317.jpeg",
+        "url": "property-photo/c14e37622/96697137/c14e376226a009f548d1afa8ee429c3f.jpeg",
+        "caption": "Picture No. 20"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7c3a22ffe/96697137/7c3a22ffe766614b727053a1155af584_max_476x317.jpeg",
+        "url": "property-photo/7c3a22ffe/96697137/7c3a22ffe766614b727053a1155af584.jpeg",
+        "caption": "Picture No. 23"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ca6281b1c/96697137/ca6281b1cd73d909eab8bbc59c636526_max_476x317.jpeg",
+        "url": "property-photo/ca6281b1c/96697137/ca6281b1cd73d909eab8bbc59c636526.jpeg",
+        "caption": "Picture No. 22"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/500bb2770/96697137/500bb27709548c5a6934900df2a02d9a_max_476x317.jpeg",
+        "url": "property-photo/500bb2770/96697137/500bb27709548c5a6934900df2a02d9a.jpeg",
+        "caption": "Picture No. 19"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e730cfc80/96697137/e730cfc806d394c0ddfb9016ef6c89fc_max_476x317.jpeg",
+        "url": "property-photo/e730cfc80/96697137/e730cfc806d394c0ddfb9016ef6c89fc.jpeg",
+        "caption": "Picture No. 15"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2499afe88/96697137/2499afe88093c785f5d3b0dcdd30ed84_max_476x317.jpeg",
+        "url": "property-photo/2499afe88/96697137/2499afe88093c785f5d3b0dcdd30ed84.jpeg",
+        "caption": "Picture No. 16"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/45cda67da/96697137/45cda67daa2905e88e58d4acd07e1923_max_476x317.jpeg",
+        "url": "property-photo/45cda67da/96697137/45cda67daa2905e88e58d4acd07e1923.jpeg",
+        "caption": "Picture No. 21"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6465f39c6/96697137/6465f39c6f8e08ae7c8fde337437d3ff_max_476x317.jpeg",
+        "url": "property-photo/6465f39c6/96697137/6465f39c6f8e08ae7c8fde337437d3ff.jpeg",
+        "caption": "Picture No. 18"
+      }
+    ],
+    "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7f3479aa2/96697137/7f3479aa2a2781b023d61c64342024f6_max_476x317.jpeg",
+    "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7f3479aa2/96697137/7f3479aa2a2781b023d61c64342024f6_max_296x197.jpeg"
+  },
+  "formattedBranchName": " by Kinleigh Folkard & Hayward - Lettings, Crouch End",
+  "addedOrReduced": "Added yesterday",
+  "formattedDistance": "",
+  "heading": "",
+  "propertyTypeFullDescription": "1 bedroom flat",
+  "displayStatus": "",
+  "isRecent": true,
+  "hasBrandPlus": true
+}

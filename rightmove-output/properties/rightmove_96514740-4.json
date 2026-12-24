@@ -1,0 +1,243 @@
+{
+  "source": "rightmove",
+  "scraped_at": "2026-12-24T03:38:57.378381+00:00",
+  "postcode": "N7 0SH",
+  "id": 96514740,
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "numberOfImages": 8,
+  "numberOfFloorplans": 0,
+  "numberOfVirtualTours": 0,
+  "summary": "Amazing one double bedroom first floor flat to rent.",
+  "displayAddress": "Camden Road, London, N7",
+  "countryCode": "GB",
+  "ukCountry": "England",
+  "location": {
+    "latitude": 51.555179,
+    "longitude": -0.119923
+  },
+  "images": [
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7624426a1/96514740/7624426a182196a0389bf2d0544cfed2_max_476x317.jpeg",
+      "url": "property-photo/7624426a1/96514740/7624426a182196a0389bf2d0544cfed2.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/95cf2faec/96514740/95cf2faecce20d03a7c3a507188a2755_max_476x317.jpeg",
+      "url": "property-photo/95cf2faec/96514740/95cf2faecce20d03a7c3a507188a2755.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f4430452e/96514740/f4430452e7894f39ebdd3c9f639d2d8b_max_476x317.jpeg",
+      "url": "property-photo/f4430452e/96514740/f4430452e7894f39ebdd3c9f639d2d8b.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/22a5f8dc3/96514740/22a5f8dc3b742356394b1deabbd4ed8d_max_476x317.jpeg",
+      "url": "property-photo/22a5f8dc3/96514740/22a5f8dc3b742356394b1deabbd4ed8d.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/65eef884c/96514740/65eef884c3d514f2d65ab006fa06aa5a_max_476x317.jpeg",
+      "url": "property-photo/65eef884c/96514740/65eef884c3d514f2d65ab006fa06aa5a.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2e79e0515/96514740/2e79e05156b09312b09a6b247b988b17_max_476x317.jpeg",
+      "url": "property-photo/2e79e0515/96514740/2e79e05156b09312b09a6b247b988b17.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f02190e31/96514740/f02190e3152ef35c56e51c0e1163ff01_max_476x317.jpeg",
+      "url": "property-photo/f02190e31/96514740/f02190e3152ef35c56e51c0e1163ff01.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/34a9675e5/96514740/34a9675e532bee111afb9a8a64148197_max_476x317.jpeg",
+      "url": "property-photo/34a9675e5/96514740/34a9675e532bee111afb9a8a64148197.jpeg",
+      "caption": null
+    }
+  ],
+  "propertySubType": "Flat",
+  "tenure": {
+    "tenureType": null
+  },
+  "letAvailableDate": null,
+  "listingUpdate": {
+    "listingUpdateReason": "price_reduced",
+    "listingUpdateDate": "2026-12-09T16:16:40Z"
+  },
+  "price": {
+    "amount": 2100,
+    "frequency": "monthly",
+    "currencyCode": "GBP",
+    "displayPrices": [
+      {
+        "displayPrice": "\u00a32,100 pcm",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32.1k"
+      },
+      {
+        "displayPrice": "\u00a3485 pw",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32.1k"
+      }
+    ]
+  },
+  "premiumListing": false,
+  "featuredProperty": false,
+  "commercialSearchProminenceSelected": false,
+  "customer": {
+    "branchId": 247697,
+    "brandPlusLogoURI": "/partner-logo/28087760-PRODUCTS_LOGO-1766067044.png",
+    "contactTelephone": "020 3870 5045",
+    "branchDisplayName": "David Astburys, Islington",
+    "branchName": "Islington",
+    "brandTradingName": "David Astburys",
+    "branchLandingPageUrl": "/estate-agents/agent/David-Astburys/Islington-247697.html",
+    "development": false,
+    "mediaServerUrl": "https://media.rightmove.co.uk:443",
+    "showReducedProperties": true,
+    "hasBrandPlus": true,
+    "commercial": false,
+    "showOnMap": true,
+    "enhancedListing": false,
+    "buildToRentListing": false,
+    "developmentContent": null,
+    "buildToRent": false,
+    "buildToRentBenefits": [],
+    "updateDate": "2026-12-16T09:59:05Z",
+    "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/28087760-PRODUCTS_LOGO-1766067044.png",
+    "primaryBrandColour": null,
+    "premiumListingFeatures": [
+      "KEY_FEATURES",
+      "VIDEO",
+      "LARGER_LISTING",
+      "MAP"
+    ]
+  },
+  "distance": null,
+  "transactionType": "rent",
+  "productLabel": {
+    "productLabelText": null,
+    "spotlightLabel": false
+  },
+  "commercial": false,
+  "development": false,
+  "residential": true,
+  "students": false,
+  "auction": false,
+  "feesApply": true,
+  "feesApplyText": null,
+  "displaySize": "",
+  "showOnMap": true,
+  "propertyUrl": "/properties/96514740#/?channel=RES_LET",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=96514740",
+  "staticMapUrl": null,
+  "channel": "RENT",
+  "firstVisibleDate": "2026-12-16T10:13:49Z",
+  "keywords": [],
+  "tags": [],
+  "keywordMatchType": "no_keyword",
+  "saved": false,
+  "hidden": false,
+  "onlineViewingsAvailable": false,
+  "lozengeModel": {
+    "matchingLozenges": []
+  },
+  "streetView": {
+    "showStreetView": true
+  },
+  "enquiredTimestamp": null,
+  "updateDate": "2026-12-24T02:31:19Z",
+  "enquiryAddedTimestamp": null,
+  "enquiryCalledTimestamp": null,
+  "reviews": null,
+  "keyFeatures": [
+    {
+      "order": 1,
+      "description": "Walking Distance To Holloway Road",
+      "htmlDescription": "Walking Distance To Holloway Road"
+    },
+    {
+      "order": 2,
+      "description": "Semi Open Plan Kitchen",
+      "htmlDescription": "Semi Open Plan Kitchen"
+    },
+    {
+      "order": 3,
+      "description": "Walking Distance To Upper Holloway Station",
+      "htmlDescription": "Walking Distance To Upper Holloway Station"
+    },
+    {
+      "order": 4,
+      "description": "One Bedroom Flat",
+      "htmlDescription": "One Bedroom Flat"
+    },
+    {
+      "order": 5,
+      "description": "Period Conversion",
+      "htmlDescription": "Period Conversion"
+    },
+    {
+      "order": 6,
+      "description": "Large Reception",
+      "htmlDescription": "Large Reception"
+    }
+  ],
+  "enhancedListing": false,
+  "propertyImages": {
+    "images": [
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7624426a1/96514740/7624426a182196a0389bf2d0544cfed2_max_476x317.jpeg",
+        "url": "property-photo/7624426a1/96514740/7624426a182196a0389bf2d0544cfed2.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/95cf2faec/96514740/95cf2faecce20d03a7c3a507188a2755_max_476x317.jpeg",
+        "url": "property-photo/95cf2faec/96514740/95cf2faecce20d03a7c3a507188a2755.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f4430452e/96514740/f4430452e7894f39ebdd3c9f639d2d8b_max_476x317.jpeg",
+        "url": "property-photo/f4430452e/96514740/f4430452e7894f39ebdd3c9f639d2d8b.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/22a5f8dc3/96514740/22a5f8dc3b742356394b1deabbd4ed8d_max_476x317.jpeg",
+        "url": "property-photo/22a5f8dc3/96514740/22a5f8dc3b742356394b1deabbd4ed8d.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/65eef884c/96514740/65eef884c3d514f2d65ab006fa06aa5a_max_476x317.jpeg",
+        "url": "property-photo/65eef884c/96514740/65eef884c3d514f2d65ab006fa06aa5a.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2e79e0515/96514740/2e79e05156b09312b09a6b247b988b17_max_476x317.jpeg",
+        "url": "property-photo/2e79e0515/96514740/2e79e05156b09312b09a6b247b988b17.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f02190e31/96514740/f02190e3152ef35c56e51c0e1163ff01_max_476x317.jpeg",
+        "url": "property-photo/f02190e31/96514740/f02190e3152ef35c56e51c0e1163ff01.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/34a9675e5/96514740/34a9675e532bee111afb9a8a64148197_max_476x317.jpeg",
+        "url": "property-photo/34a9675e5/96514740/34a9675e532bee111afb9a8a64148197.jpeg",
+        "caption": null
+      }
+    ],
+    "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7624426a1/96514740/7624426a182196a0389bf2d0544cfed2_max_476x317.jpeg",
+    "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7624426a1/96514740/7624426a182196a0389bf2d0544cfed2_max_296x197.jpeg"
+  },
+  "formattedBranchName": " by David Astburys, Islington",
+  "addedOrReduced": "Reduced on 09/12/2026",
+  "formattedDistance": "",
+  "heading": "",
+  "propertyTypeFullDescription": "1 bedroom flat",
+  "displayStatus": "",
+  "isRecent": false,
+  "hasBrandPlus": true
+}
