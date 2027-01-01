@@ -1,0 +1,268 @@
+{
+  "source": "rightmove",
+  "scraped_at": "2027-01-01T02:37:51.966753+00:00",
+  "postcode": "N1 1DA",
+  "id": 96854196,
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "numberOfImages": 10,
+  "numberOfFloorplans": 1,
+  "numberOfVirtualTours": 0,
+  "summary": "Beautifully presented, one bedroom period apartment in Barnsbury.",
+  "displayAddress": "Hemingford Road, Barnsbury, Islington, N1",
+  "countryCode": "GB",
+  "ukCountry": "England",
+  "location": {
+    "latitude": 51.5427,
+    "longitude": -0.1136
+  },
+  "images": [
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1eab1341f/96854196/1eab1341f46777ed45eb24ca43ceaf8f_max_476x317.jpeg",
+      "url": "property-photo/1eab1341f/96854196/1eab1341f46777ed45eb24ca43ceaf8f.jpeg",
+      "caption": "Reception"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ddb0ca8c9/96854196/ddb0ca8c9e57f5674d2384f37a85e2ec_max_476x317.jpeg",
+      "url": "property-photo/ddb0ca8c9/96854196/ddb0ca8c9e57f5674d2384f37a85e2ec.jpeg",
+      "caption": "Reception"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7fc828e01/96854196/7fc828e0147a03fe5a4ef69c68596af7_max_476x317.jpeg",
+      "url": "property-photo/7fc828e01/96854196/7fc828e0147a03fe5a4ef69c68596af7.jpeg",
+      "caption": "Reception"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a6a20bb55/96854196/a6a20bb55ff744eb70d6a497a5db8988_max_476x317.jpeg",
+      "url": "property-photo/a6a20bb55/96854196/a6a20bb55ff744eb70d6a497a5db8988.jpeg",
+      "caption": "Kitchen"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6a0b12f82/96854196/6a0b12f82937c79066ea079d9d9322ef_max_476x317.jpeg",
+      "url": "property-photo/6a0b12f82/96854196/6a0b12f82937c79066ea079d9d9322ef.jpeg",
+      "caption": "Bathroom"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7b0e320e7/96854196/7b0e320e7d927297712019dc7c8bd505_max_476x317.jpeg",
+      "url": "property-photo/7b0e320e7/96854196/7b0e320e7d927297712019dc7c8bd505.jpeg",
+      "caption": "Bedroom"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1e1675bb0/96854196/1e1675bb07390b86fb9c43983e135a0c_max_476x317.jpeg",
+      "url": "property-photo/1e1675bb0/96854196/1e1675bb07390b86fb9c43983e135a0c.jpeg",
+      "caption": "Bedroom"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b12fe024f/96854196/b12fe024fdaf1c25d427dda720c777ac_max_476x317.jpeg",
+      "url": "property-photo/b12fe024f/96854196/b12fe024fdaf1c25d427dda720c777ac.jpeg",
+      "caption": "Bedroom"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/410e1fd9a/96854196/410e1fd9aadab472f686e403f41cbf84_max_476x317.jpeg",
+      "url": "property-photo/410e1fd9a/96854196/410e1fd9aadab472f686e403f41cbf84.jpeg",
+      "caption": "Internal"
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d013fdb60/96854196/d013fdb60f427b464dea3401443bf97a_max_476x317.jpeg",
+      "url": "property-photo/d013fdb60/96854196/d013fdb60f427b464dea3401443bf97a.jpeg",
+      "caption": "External"
+    }
+  ],
+  "propertySubType": "Apartment",
+  "tenure": {
+    "tenureType": null
+  },
+  "letAvailableDate": "2026-12-30T00:00:00Z",
+  "listingUpdate": {
+    "listingUpdateReason": "new",
+    "listingUpdateDate": "2026-12-30T15:07:05Z"
+  },
+  "price": {
+    "amount": 2800,
+    "frequency": "monthly",
+    "currencyCode": "GBP",
+    "displayPrices": [
+      {
+        "displayPrice": "\u00a32,800 pcm",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32.8k"
+      },
+      {
+        "displayPrice": "\u00a3646 pw",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32.8k"
+      }
+    ]
+  },
+  "premiumListing": false,
+  "featuredProperty": false,
+  "commercialSearchProminenceSelected": false,
+  "customer": {
+    "branchId": 49012,
+    "brandPlusLogoURI": "/partner-logo/13328-PRODUCTS_LOGO-1766064025.jpeg",
+    "contactTelephone": "020 3835 4523",
+    "branchDisplayName": "Savills Lettings, Islington",
+    "branchName": "Islington",
+    "brandTradingName": "Savills Lettings",
+    "branchLandingPageUrl": "/estate-agents/agent/Savills-Lettings/Islington-49012.html",
+    "development": false,
+    "mediaServerUrl": "https://media.rightmove.co.uk:443",
+    "showReducedProperties": true,
+    "hasBrandPlus": true,
+    "commercial": false,
+    "showOnMap": true,
+    "enhancedListing": false,
+    "buildToRentListing": false,
+    "developmentContent": null,
+    "buildToRent": false,
+    "buildToRentBenefits": [],
+    "updateDate": "2026-04-08T16:16:00Z",
+    "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/13328-PRODUCTS_LOGO-1766064025.jpeg",
+    "primaryBrandColour": "#ffdf00",
+    "premiumListingFeatures": [
+      "KEY_FEATURES",
+      "VIDEO",
+      "LARGER_LISTING",
+      "MAP"
+    ]
+  },
+  "distance": null,
+  "transactionType": "rent",
+  "productLabel": {
+    "productLabelText": null,
+    "spotlightLabel": false
+  },
+  "commercial": false,
+  "development": false,
+  "residential": true,
+  "students": false,
+  "auction": false,
+  "feesApply": true,
+  "feesApplyText": "Tenancy Information <br /><br /><br />Client money protection (CMP) provided by RICS: Savills.co.uk/client-money-protection <br /><br />Ombudsman services provided by PRS: theprs.co.uk/contactus <br /><br />Rules for how fees will be charged for Housing Act Tenancies are different to how fees will be charged for Non-Housing Act Tenancies (NHA). All our fees and charges are shown including VAT.<br /><br />HOUSING ACT TENANCIES <br /><br />Holding deposit Equivalent of one weeks rent<br /><br />Changing tenancy documents once signed \u00a350, or any reasonable costs incurred if these are higher than \u00a350<br /><br />Deposit: annual rent less than \u00a350,000 Equivalent to five weeks' rent / annual rent \u00a350,000 or more Equivalent to six weeks' rent<br /><br />Change of sharer \u00a350 for one reference and a new tenancy agreement, or any reasonable costs incurred if these are higher than \u00a350<br /><br />Early termination (at landlord s discretion) All costs incurred by the landlord for allowing early termination including the agent's existing or re-letting fees<br /><br />Stamp Duty Land Tax  Payable on tenancies where the rent exceeds \u00a3125,000<br /><br />Bank charges if you ask us to pay an overseas account we ll charge \u00a330 per payment<br /><br />Late, unpaid, returned rent payments 3% above the base rate of Bank of England per annum, calculated daily<br /><br />Lost keys Any cost for the replacement of keys, fobs, security devices or associated items<br /><br />NON-HOUSING ACT TENANCIES (NHA)<br /><br />Pre Tenancy Application Charge (PTAC) Equivalent of one weeks rent or \u00a3600. If you withdraw from the tenancy: Private tenancies - minimum of \u00a3300 per person. Company tenancies - minimum of \u00a3600<br /><br />Tenancy paperwork \u00a3385<br /><br />Company reference checks \u00a3120 per reference<br /><br />Deposit Usually equivalent to six weeks rent / with pet eight weeks<br /><br />Check-in and/or out From \u00a3120 to \u00a3620 approx. Check your tenancy agreement to confirm who is responsible for paying this charge<br /><br />Call out services (inc out of hours)  \u00a360 per hour and/or the contractors invoice where your actions or lack of actions result in us or a contractor attending the property to remedy the situation<br /><br />Last minute cancellation of pre-arranged visits  \u00a360 per visit and any contractor invoice<br /><br />Hourly rate  \u00a360 plus any replacement costs if we or the landlord have to replace any damaged items, or return any fixtures or fittings to their original position, as per the inventory<br /><br />Any overseas payment charges  \u00a330 per payment<br /><br />Late/unpaid/returned rent payments  \u00a360 late payment charge and 3% above the base rate of Bank of England per annum, calculated daily<br /><br />Change of sharer  \u00a3475 / Additional sharer (at the same time)  \u00a3100<br /><br />Renewal negotiation  \u00a3285 for each renewal. If additional referencing is required \u00a345 per reference<br /><br />Changing tenancy documents once signed \u00a3180<br /><br />Early termination (at landlord s discretion)  All costs incurred by the landlord for allowing early termination including the agent's existing or re-letting fees<br /><br />Stamp Duty Land Tax  payable on tenancies where the rent exceeds \u00a3125,000<br /><br />Bank charges if you ask us to pay an overseas account we ll charge \u00a330 per payment",
+  "displaySize": "450 sq. ft.",
+  "showOnMap": true,
+  "propertyUrl": "/properties/96854196#/?channel=RES_LET",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=96854196",
+  "staticMapUrl": null,
+  "channel": "RENT",
+  "firstVisibleDate": "2026-12-30T15:01:12Z",
+  "keywords": [],
+  "tags": [],
+  "keywordMatchType": "no_keyword",
+  "saved": false,
+  "hidden": false,
+  "onlineViewingsAvailable": false,
+  "lozengeModel": {
+    "matchingLozenges": []
+  },
+  "streetView": {
+    "showStreetView": true
+  },
+  "enquiredTimestamp": null,
+  "updateDate": "2026-12-30T23:35:55Z",
+  "enquiryAddedTimestamp": null,
+  "enquiryCalledTimestamp": null,
+  "reviews": null,
+  "keyFeatures": [
+    {
+      "order": 1,
+      "description": "1 bedroom, 1 bathroom",
+      "htmlDescription": "1 bedroom, 1 bathroom"
+    },
+    {
+      "order": 2,
+      "description": "Period property",
+      "htmlDescription": "Period property"
+    },
+    {
+      "order": 3,
+      "description": "High ceilings",
+      "htmlDescription": "High ceilings"
+    },
+    {
+      "order": 4,
+      "description": "Thoughtfully furnished",
+      "htmlDescription": "Thoughtfully furnished"
+    },
+    {
+      "order": 5,
+      "description": "Central Barnsbury",
+      "htmlDescription": "Central Barnsbury"
+    },
+    {
+      "order": 6,
+      "description": "Available now",
+      "htmlDescription": "Available now"
+    },
+    {
+      "order": 7,
+      "description": "EPC Rating = C",
+      "htmlDescription": "EPC Rating = C"
+    }
+  ],
+  "enhancedListing": false,
+  "propertyImages": {
+    "images": [
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1eab1341f/96854196/1eab1341f46777ed45eb24ca43ceaf8f_max_476x317.jpeg",
+        "url": "property-photo/1eab1341f/96854196/1eab1341f46777ed45eb24ca43ceaf8f.jpeg",
+        "caption": "Reception"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ddb0ca8c9/96854196/ddb0ca8c9e57f5674d2384f37a85e2ec_max_476x317.jpeg",
+        "url": "property-photo/ddb0ca8c9/96854196/ddb0ca8c9e57f5674d2384f37a85e2ec.jpeg",
+        "caption": "Reception"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7fc828e01/96854196/7fc828e0147a03fe5a4ef69c68596af7_max_476x317.jpeg",
+        "url": "property-photo/7fc828e01/96854196/7fc828e0147a03fe5a4ef69c68596af7.jpeg",
+        "caption": "Reception"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a6a20bb55/96854196/a6a20bb55ff744eb70d6a497a5db8988_max_476x317.jpeg",
+        "url": "property-photo/a6a20bb55/96854196/a6a20bb55ff744eb70d6a497a5db8988.jpeg",
+        "caption": "Kitchen"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6a0b12f82/96854196/6a0b12f82937c79066ea079d9d9322ef_max_476x317.jpeg",
+        "url": "property-photo/6a0b12f82/96854196/6a0b12f82937c79066ea079d9d9322ef.jpeg",
+        "caption": "Bathroom"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7b0e320e7/96854196/7b0e320e7d927297712019dc7c8bd505_max_476x317.jpeg",
+        "url": "property-photo/7b0e320e7/96854196/7b0e320e7d927297712019dc7c8bd505.jpeg",
+        "caption": "Bedroom"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1e1675bb0/96854196/1e1675bb07390b86fb9c43983e135a0c_max_476x317.jpeg",
+        "url": "property-photo/1e1675bb0/96854196/1e1675bb07390b86fb9c43983e135a0c.jpeg",
+        "caption": "Bedroom"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b12fe024f/96854196/b12fe024fdaf1c25d427dda720c777ac_max_476x317.jpeg",
+        "url": "property-photo/b12fe024f/96854196/b12fe024fdaf1c25d427dda720c777ac.jpeg",
+        "caption": "Bedroom"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/410e1fd9a/96854196/410e1fd9aadab472f686e403f41cbf84_max_476x317.jpeg",
+        "url": "property-photo/410e1fd9a/96854196/410e1fd9aadab472f686e403f41cbf84.jpeg",
+        "caption": "Internal"
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d013fdb60/96854196/d013fdb60f427b464dea3401443bf97a_max_476x317.jpeg",
+        "url": "property-photo/d013fdb60/96854196/d013fdb60f427b464dea3401443bf97a.jpeg",
+        "caption": "External"
+      }
+    ],
+    "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1eab1341f/96854196/1eab1341f46777ed45eb24ca43ceaf8f_max_476x317.jpeg",
+    "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1eab1341f/96854196/1eab1341f46777ed45eb24ca43ceaf8f_max_296x197.jpeg"
+  },
+  "formattedBranchName": " by Savills Lettings, Islington",
+  "addedOrReduced": "Added on 30/12/2026",
+  "formattedDistance": "",
+  "heading": "",
+  "propertyTypeFullDescription": "1 bedroom apartment",
+  "displayStatus": "",
+  "isRecent": false,
+  "hasBrandPlus": true
+}
