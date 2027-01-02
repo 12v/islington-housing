@@ -1,0 +1,233 @@
+{
+  "source": "rightmove",
+  "scraped_at": "2027-01-02T04:49:57.183878+00:00",
+  "postcode": "N7 7BJ",
+  "id": 96898971,
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "numberOfImages": 7,
+  "numberOfFloorplans": 1,
+  "numberOfVirtualTours": 0,
+  "summary": "One bedroom flat in a great location, ideally situated within walking distance to Drayton Park & Holloway Road station. The flat features a light and airy living area along with a separate kitchen, modern bathroom and a large double bedroom with built-in wardrobes.",
+  "displayAddress": "Benwell Road, London, N7",
+  "countryCode": "GB",
+  "ukCountry": "England",
+  "location": {
+    "latitude": 51.552197,
+    "longitude": -0.109065
+  },
+  "images": [
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d7f1c563b/96898971/d7f1c563b09289bb9513e2d54562b284_max_476x317.jpeg",
+      "url": "property-photo/d7f1c563b/96898971/d7f1c563b09289bb9513e2d54562b284.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ef45349e0/96898971/ef45349e0c30ad72df83eccd05c048aa_max_476x317.jpeg",
+      "url": "property-photo/ef45349e0/96898971/ef45349e0c30ad72df83eccd05c048aa.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b7b7031d6/96898971/b7b7031d6a17b57d3a4d75d21895f6cb_max_476x317.jpeg",
+      "url": "property-photo/b7b7031d6/96898971/b7b7031d6a17b57d3a4d75d21895f6cb.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/43ea91d6d/96898971/43ea91d6d7540c30f965bd48ab9c82a1_max_476x317.jpeg",
+      "url": "property-photo/43ea91d6d/96898971/43ea91d6d7540c30f965bd48ab9c82a1.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/abd75d57e/96898971/abd75d57ea5a71ca07365c455dab7cee_max_476x317.jpeg",
+      "url": "property-photo/abd75d57e/96898971/abd75d57ea5a71ca07365c455dab7cee.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1ee46cad9/96898971/1ee46cad9bdd4de95d793b3c5752439a_max_476x317.jpeg",
+      "url": "property-photo/1ee46cad9/96898971/1ee46cad9bdd4de95d793b3c5752439a.jpeg",
+      "caption": null
+    },
+    {
+      "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/34893fe8f/96898971/34893fe8f65cbc6fea46a8d7c8b3cf92_max_476x317.jpeg",
+      "url": "property-photo/34893fe8f/96898971/34893fe8f65cbc6fea46a8d7c8b3cf92.jpeg",
+      "caption": null
+    }
+  ],
+  "propertySubType": "Flat",
+  "tenure": {
+    "tenureType": null
+  },
+  "letAvailableDate": "2027-02-01T00:00:00Z",
+  "listingUpdate": {
+    "listingUpdateReason": "new",
+    "listingUpdateDate": "2027-01-02T00:59:04Z"
+  },
+  "price": {
+    "amount": 1950,
+    "frequency": "monthly",
+    "currencyCode": "GBP",
+    "displayPrices": [
+      {
+        "displayPrice": "\u00a31,950 pcm",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32k"
+      },
+      {
+        "displayPrice": "\u00a3450 pw",
+        "displayPriceQualifier": "",
+        "abbreviatedPrice": "\u00a32k"
+      }
+    ]
+  },
+  "premiumListing": false,
+  "featuredProperty": false,
+  "commercialSearchProminenceSelected": false,
+  "customer": {
+    "branchId": 153164,
+    "brandPlusLogoURI": "/partner-logo/16851143-PRODUCTS_LOGO-1766058911.png",
+    "contactTelephone": "020 3897 0856",
+    "branchDisplayName": "NowProperty, London",
+    "branchName": "London",
+    "brandTradingName": "NowProperty",
+    "branchLandingPageUrl": "/estate-agents/agent/NowProperty/London-153164.html",
+    "development": false,
+    "mediaServerUrl": "https://media.rightmove.co.uk:443",
+    "showReducedProperties": true,
+    "hasBrandPlus": true,
+    "commercial": false,
+    "showOnMap": true,
+    "enhancedListing": false,
+    "buildToRentListing": false,
+    "developmentContent": null,
+    "buildToRent": false,
+    "buildToRentBenefits": [],
+    "updateDate": "2026-10-15T15:15:48Z",
+    "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/16851143-PRODUCTS_LOGO-1766058911.png",
+    "primaryBrandColour": null,
+    "premiumListingFeatures": [
+      "KEY_FEATURES",
+      "VIDEO",
+      "LARGER_LISTING",
+      "MAP"
+    ]
+  },
+  "distance": null,
+  "transactionType": "rent",
+  "productLabel": {
+    "productLabelText": null,
+    "spotlightLabel": false
+  },
+  "commercial": false,
+  "development": false,
+  "residential": true,
+  "students": false,
+  "auction": false,
+  "feesApply": true,
+  "feesApplyText": "Letting Information<br />When renting a property, there are various costs that you will need to take into consideration when making an offer<br /><br />Prior to your Tenancy:<br />- Advance Rent: As a minimum, the first months rent is payable before your tenancy commences, (may differ dependent on the terms of your tenancy).<br />- Tenancy Deposit: Equivalent of 5 weeks rent (if annual rent is less than \u00a350,000) or 6 weeks rent (if annual rent is \u00a350,000 or more), payable before your tenancy commences.<br /><br />During your Tenancy:<br />- Late rental payment. Interest will be charged at 3% per annum over The Bank of England base rate.<br />- Lost keys or other security devices: The costs of replacing them plus if required, the costs of a locksmith, new lock and replacement keys for anyone requiring keys.<br /><br />Other fees that may apply:<br />- Tenancy Swap: \u00a350 (inc. VAT) plus any reasonable costs incurred if higher, will be payable by the tenant subject to the landlords consent and reference approval.<br />- Variation of Contract: \u00a350 (inc. VAT) per variation will be payable by the tenant subject to the landlords consent.<br />- Early Termination of Tenancy: All landlords costs in re-letting the property plus all rent, council tax and utilities due under the tenancy until the start date of the replacement tenancy. The costs will be no more than the maximum amount of rent outstanding on the tenancy.<br /><br />Additional Information<br />- Independent Redress: NowProperty is a member of The Property Ombudsman (TPO) scheme and subscribes to the TPO Code of Practice for Residential Lettings Agents.<br />- Client Money Protection: NowProperty is a member of the SafeAgent Money Protection Scheme, ensuring the security and protection of client funds.",
+  "displaySize": "",
+  "showOnMap": true,
+  "propertyUrl": "/properties/96898971#/?channel=RES_LET",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=96898971",
+  "staticMapUrl": null,
+  "channel": "RENT",
+  "firstVisibleDate": "2027-01-02T00:53:32Z",
+  "keywords": [],
+  "tags": [],
+  "keywordMatchType": "no_keyword",
+  "saved": false,
+  "hidden": false,
+  "onlineViewingsAvailable": false,
+  "lozengeModel": {
+    "matchingLozenges": []
+  },
+  "streetView": {
+    "showStreetView": true
+  },
+  "enquiredTimestamp": null,
+  "updateDate": "2027-01-02T00:59:04Z",
+  "enquiryAddedTimestamp": null,
+  "enquiryCalledTimestamp": null,
+  "reviews": null,
+  "keyFeatures": [
+    {
+      "order": 1,
+      "description": "Wooden floor throughout",
+      "htmlDescription": "Wooden floor throughout"
+    },
+    {
+      "order": 2,
+      "description": "Close to public transport",
+      "htmlDescription": "Close to public transport"
+    },
+    {
+      "order": 3,
+      "description": "Street parking",
+      "htmlDescription": "Street parking"
+    },
+    {
+      "order": 4,
+      "description": "Shops and amenities nearby",
+      "htmlDescription": "Shops and amenities nearby"
+    },
+    {
+      "order": 5,
+      "description": "Separate kitchen",
+      "htmlDescription": "Separate kitchen"
+    },
+    {
+      "order": 6,
+      "description": "Furnished or unfurnished",
+      "htmlDescription": "Furnished or unfurnished"
+    }
+  ],
+  "propertyImages": {
+    "images": [
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d7f1c563b/96898971/d7f1c563b09289bb9513e2d54562b284_max_476x317.jpeg",
+        "url": "property-photo/d7f1c563b/96898971/d7f1c563b09289bb9513e2d54562b284.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ef45349e0/96898971/ef45349e0c30ad72df83eccd05c048aa_max_476x317.jpeg",
+        "url": "property-photo/ef45349e0/96898971/ef45349e0c30ad72df83eccd05c048aa.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b7b7031d6/96898971/b7b7031d6a17b57d3a4d75d21895f6cb_max_476x317.jpeg",
+        "url": "property-photo/b7b7031d6/96898971/b7b7031d6a17b57d3a4d75d21895f6cb.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/43ea91d6d/96898971/43ea91d6d7540c30f965bd48ab9c82a1_max_476x317.jpeg",
+        "url": "property-photo/43ea91d6d/96898971/43ea91d6d7540c30f965bd48ab9c82a1.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/abd75d57e/96898971/abd75d57ea5a71ca07365c455dab7cee_max_476x317.jpeg",
+        "url": "property-photo/abd75d57e/96898971/abd75d57ea5a71ca07365c455dab7cee.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1ee46cad9/96898971/1ee46cad9bdd4de95d793b3c5752439a_max_476x317.jpeg",
+        "url": "property-photo/1ee46cad9/96898971/1ee46cad9bdd4de95d793b3c5752439a.jpeg",
+        "caption": null
+      },
+      {
+        "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/34893fe8f/96898971/34893fe8f65cbc6fea46a8d7c8b3cf92_max_476x317.jpeg",
+        "url": "property-photo/34893fe8f/96898971/34893fe8f65cbc6fea46a8d7c8b3cf92.jpeg",
+        "caption": null
+      }
+    ],
+    "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d7f1c563b/96898971/d7f1c563b09289bb9513e2d54562b284_max_476x317.jpeg",
+    "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d7f1c563b/96898971/d7f1c563b09289bb9513e2d54562b284_max_296x197.jpeg"
+  },
+  "formattedBranchName": " by NowProperty, London",
+  "addedOrReduced": "Added today",
+  "formattedDistance": "",
+  "heading": "",
+  "propertyTypeFullDescription": "1 bedroom flat",
+  "displayStatus": "",
+  "isRecent": true,
+  "hasBrandPlus": true,
+  "enhancedListing": false
+}
